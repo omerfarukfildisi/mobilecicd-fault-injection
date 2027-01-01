@@ -1,0 +1,12 @@
+default_platform(:ios)
+
+platform :ios do
+  lane :latest_build do
+    app_store_connect_api_key(
+      key_id: ENV["FI_ASC_KEY_ID"],
+      issuer_id: ENV["FI_ASC_ISSUER_ID"],
+      key_filepath: ENV["FI_ASC_KEY_PATH"]
+    )
+    latest_testflight_build_number(app_identifier: "com.example.fi.app")
+  end
+end

@@ -1,0 +1,124 @@
+name: Fault injection
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["run-*"]
+
+permissions:
+  contents: read
+
+jobs:
+  ios:
+    name: ${{ matrix.id }}
+    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { id: ios-baseline, stage: Build }
+          - { id: ios-sig-01, stage: Archive }
+          - { id: ios-sig-02, stage: Archive }
+          - { id: ios-sig-03, stage: Export IPA }
+          - { id: ios-sig-04, stage: Install Certificate }
+          - { id: ios-auth-01, stage: Resolve Packages }
+          - { id: ios-auth-02, stage: Resolve Packages }
+          - { id: ios-auth-03, stage: TestFlight Check }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare project
+        run: bash scripts/ios/prepare.sh
+      - name: Prepare scenario
+        run: |
+          if [ -f "scripts/ios/${{ matrix.id }}.prep.sh" ]; then bash "scripts/ios/${{ matrix.id }}.prep.sh"; fi
+      - name: ${{ matrix.stage }}
+        run: bash scripts/capture.sh "${{ matrix.id }}" "scripts/ios/${{ matrix.id }}.sh"
+      - name: Save log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.id }}
+          path: out/
+          if-no-files-found: ignore
+
+  android:
+    name: ${{ matrix.id }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { id: and-baseline, stage: Build }
+          - { id: and-sig-01, stage: Assemble Release }
+          - { id: and-sig-02, stage: Assemble Release }
+          - { id: and-sig-03, stage: Assemble Release }
+          - { id: and-sig-04, stage: Assemble Release }
+          - { id: and-sig-05, stage: Assemble Release }
+          - { id: and-auth-01, stage: Build }
+          - { id: and-auth-02, stage: Build }
+          - { id: and-auth-03, stage: Play Store Check }
+          - { id: and-auth-04, stage: Push Version Bump }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+      - name: Prepare keystore
+        run: bash scripts/android/prepare.sh
+      - name: Prepare scenario
+        run: |
+          if [ -f "scripts/android/${{ matrix.id }}.prep.sh" ]; then bash "scripts/android/${{ matrix.id }}.prep.sh"; fi
+      - name: ${{ matrix.stage }}
+        run: bash scripts/capture.sh "${{ matrix.id }}" "scripts/android/${{ matrix.id }}.sh"
+      - name: Save log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.id }}
+          path: out/
+          if-no-files-found: ignore
+
+  collect:
+    name: Collect logs
+    needs: [ios, android]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/out
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Commit logs to the logs branch
+        env:
+          RUN_DIR: runs/${{ github.run_id }}
+          SRC: ${{ runner.temp }}/out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin logs >/dev/null; then
+            git fetch origin logs
+            git checkout -B logs origin/logs
+          else
+            git checkout --orphan logs
+            git rm -rf -q .
+          fi
+          mkdir -p "$RUN_DIR"
+          cp "$SRC"/* "$RUN_DIR"/
+          echo "${{ github.sha }}" > "$RUN_DIR/COMMIT"
+          git add runs
+          git commit -q -m "Add fault injection logs for run ${{ github.run_id }}"
+          git push origin logs

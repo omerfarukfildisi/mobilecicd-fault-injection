@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ios-baseline",
+    "platform": "ios",
+    "stage": "Build",
+    "category": "control",
+    "error_type": null,
+    "root_cause": null,
+    "ground_truth_rca": null,
+    "fix": null,
+    "expect": "BUILD SUCCEEDED",
+    "downstream_skipped": []
+  },
+  {
+    "id": "ios-sig-01",
+    "platform": "ios",
+    "stage": "Archive",
+    "category": "signing",
+    "error_type": "provisioning_profile_not_found",
+    "root_cause": "manual_signing_profile_not_installed_on_agent",
+    "ground_truth_rca": "The Release archive uses manual signing with the provisioning profile 'FI AppStore Profile', but the profile and its Apple Distribution certificate are not installed on the build agent, so Xcode cannot sign the app target.",
+    "fix": {
+      "type": "config",
+      "description": "Install the distribution certificate and the 'FI AppStore Profile' provisioning profile on the agent (e.g. via fastlane match) before archiving."
+    },
+    "expect": "No profiles? for|No signing certificate|doesn't include signing certificate|Provisioning profile .* can't be found",
+    "downstream_skipped": [
+      "Export IPA",
+      "Upload to TestFlight"
+    ]
+  },
+  {
+    "id": "ios-sig-02",
+    "platform": "ios",
+    "stage": "Archive",
+    "category": "signing",
+    "error_type": "automatic_signing_no_account",
+    "root_cause": "automatic_signing_without_developer_account_on_agent",
+    "ground_truth_rca": "The archive uses automatic signing for team ABCDE12345, but no Apple developer account is signed in on the CI agent and provisioning updates are not allowed, so Xcode cannot create or find a profile.",
+    "fix": {
+      "type": "config",
+      "description": "Switch CI to manual signing with installed profiles, or pass -allowProvisioningUpdates with an App Store Connect API key for automatic signing."
+    },
+    "expect": "No Accounts|No profiles for|requires a provisioning profile|Signing for .* requires a development team",
+    "downstream_skipped": [
+      "Export IPA",
+      "Upload to TestFlight"
+    ]
+  },
+  {
+    "id": "ios-sig-03",
+    "platform": "ios",
+    "stage": "Export IPA",
+    "category": "signing",
+    "error_type": "export_failed",
+    "root_cause": "app_store_export_without_distribution_identity",
+    "ground_truth_rca": "exportArchive for app-store-connect distribution requires an Apple Distribution certificate and the 'FI AppStore Profile' provisioning profile, neither of which exists on the agent, so the export step fails after a successful unsigned archive.",
+    "fix": {
+      "type": "config",
+      "description": "Install the distribution certificate and provisioning profile on the agent, or export with an App Store Connect API key and automatic signing."
+    },
+    "expect": "exportArchive|No signing certificate|No profiles for|Error Domain=IDEProvisioningErrorDomain|error: exportArchive",
+    "downstream_skipped": [
+      "Upload to TestFlight"
+    ]
+  },
+  {
+    "id": "ios-sig-04",
+    "platform": "ios",
+    "stage": "Install Certificate",
+    "category": "signing",
+    "error_type": "certificate_import_failed",
+    "root_cause": "p12_password_secret_mismatch",
+    "ground_truth_rca": "The P12 distribution certificate could not be imported into the build keychain because the P12 password stored in CI secrets no longer matches the file.",
+    "fix": {
+      "type": "config",
+      "description": "Update the P12 password secret to match the certificate file, or re-export the P12 with the stored password."
+    },
+    "expect": "MAC verification failed|incorrect|The user name or passphrase you entered is not correct",
+    "downstream_skipped": [
+      "Archive",
+      "Export IPA",
+      "Upload to TestFlight"
+    ]
+  },
+  {
+    "id": "ios-auth-01",
+    "platform": "ios",
+    "stage": "Resolve Packages",
+    "category": "authentication",
+    "error_type": "spm_credential_error",
+    "root_cause": "spm_private_repo_no_git_credentials_on_agent",
+    "ground_truth_rca": "Swift Package Manager tries to clone the private fi-private-sdk repository over HTTPS, but the agent has no git credentials and terminal prompts are disabled, so authentication fails.",
+    "fix": {
+      "type": "config",
+      "description": "Configure a git credential (access token or SSH key) for the private package host on the agent before resolving packages."
+    },
+    "expect": "could not read Username|terminal prompts disabled|Authentication failed",
+    "downstream_skipped": [
+      "Build",
+      "Archive",
+      "Export IPA",
+      "Upload to TestFlight"
+    ]
+  },
+  {
+    "id": "ios-auth-02",
+    "platform": "ios",
+    "stage": "Resolve Packages",
+    "category": "authentication",
+    "error_type": "spm_invalid_token",
+    "root_cause": "spm_private_repo_revoked_access_token",
+    "ground_truth_rca": "Swift Package Manager authenticates to the private package host with an access token that has been revoked, and the remote rejects the credentials.",
+    "fix": {
+      "type": "config",
+      "description": "Rotate the access token secret used for private package resolution and update the agent's git credential configuration."
+    },
+    "expect": "Invalid username or token|Authentication failed|could not read|returned error: 40[13]",
+    "downstream_skipped": [
+      "Build",
+      "Archive",
+      "Export IPA",
+      "Upload to TestFlight"
+    ]
+  },
+  {
+    "id": "ios-auth-03",
+    "platform": "ios",
+    "stage": "TestFlight Check",
+    "category": "authentication",
+    "error_type": "app_store_connect_api_unauthorized",
+    "root_cause": "asc_api_key_revoked_or_unregistered",
+    "ground_truth_rca": "fastlane authenticates to the App Store Connect API with key ID FI3K7Q2M9X, which is not registered for the issuer (revoked key), so the API returns an authorization error.",
+    "fix": {
+      "type": "config",
+      "description": "Create a new App Store Connect API key, update the key ID, issuer ID and .p8 secret in CI."
+    },
+    "expect": "401|NOT_AUTHORIZED|Authentication credentials are missing or invalid|Unauthorized",
+    "downstream_skipped": [
+      "Upload to TestFlight"
+    ]
+  },
+  {
+    "id": "and-baseline",
+    "platform": "android",
+    "stage": "Build",
+    "category": "control",
+    "error_type": null,
+    "root_cause": null,
+    "ground_truth_rca": null,
+    "fix": null,
+    "expect": "BUILD SUCCESSFUL",
+    "downstream_skipped": []
+  },
+  {
+    "id": "and-sig-01",
+    "platform": "android",
+    "stage": "Assemble Release",
+    "category": "signing",
+    "error_type": "keystore_not_found",
+    "root_cause": "release_keystore_path_missing_on_agent",
+    "ground_truth_rca": "The release signing config points to a keystore file that does not exist on the agent (the keystore secret was never written to disk), so validateSigningRelease fails.",
+    "fix": {
+      "type": "config",
+      "description": "Decode the keystore secret to the configured path before the build, or fix the FI_KEYSTORE path."
+    },
+    "expect": "Keystore file .* not found|not found for signing config",
+    "downstream_skipped": [
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-sig-02",
+    "platform": "android",
+    "stage": "Assemble Release",
+    "category": "signing",
+    "error_type": "keystore_wrong_store_password",
+    "root_cause": "keystore_store_password_secret_outdated",
+    "ground_truth_rca": "The keystore password secret no longer matches the release keystore, so Gradle cannot open the keystore to sign the APK.",
+    "fix": {
+      "type": "config",
+      "description": "Update the store password secret to the keystore's current password."
+    },
+    "expect": "Keystore was tampered with, or password was incorrect|password was incorrect|Failed to read key",
+    "downstream_skipped": [
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-sig-03",
+    "platform": "android",
+    "stage": "Assemble Release",
+    "category": "signing",
+    "error_type": "keystore_alias_not_found",
+    "root_cause": "signing_config_key_alias_missing_in_keystore",
+    "ground_truth_rca": "The signing config uses key alias 'upload-key', which does not exist in the release keystore (the keystore only contains 'fi-release').",
+    "fix": {
+      "type": "config",
+      "description": "Set the key alias secret to the alias present in the keystore ('fi-release')."
+    },
+    "expect": "No key with alias|Failed to read key upload-key",
+    "downstream_skipped": [
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-sig-04",
+    "platform": "android",
+    "stage": "Assemble Release",
+    "category": "signing",
+    "error_type": "keystore_wrong_key_password",
+    "root_cause": "key_entry_password_secret_outdated",
+    "ground_truth_rca": "The keystore opens, but the key password secret does not match the 'fi-release' key entry, so the private key cannot be recovered for signing.",
+    "fix": {
+      "type": "config",
+      "description": "Update the key password secret to the key entry's password."
+    },
+    "expect": "Cannot recover key|Failed to read key fi-release|password was incorrect|Given final block not properly padded",
+    "downstream_skipped": [
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-sig-05",
+    "platform": "android",
+    "stage": "Assemble Release",
+    "category": "signing",
+    "error_type": "keystore_corrupted",
+    "root_cause": "keystore_file_corrupted_during_secret_decode",
+    "ground_truth_rca": "The keystore file restored from CI secrets is corrupted (not a valid keystore), so Gradle cannot load it for signing.",
+    "fix": {
+      "type": "config",
+      "description": "Re-encode the keystore secret (base64) and verify the decoded file with keytool -list before the build."
+    },
+    "expect": "Invalid keystore format|Failed to read key|Tag number over 30|Keystore was tampered",
+    "downstream_skipped": [
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-auth-01",
+    "platform": "android",
+    "stage": "Build",
+    "category": "authentication",
+    "error_type": "maven_registry_unauthorized",
+    "root_cause": "private_maven_registry_revoked_token",
+    "ground_truth_rca": "Gradle resolves com.example.fi:private-lib from the private GitHub Packages registry with a revoked token, and the registry answers 401 Unauthorized.",
+    "fix": {
+      "type": "config",
+      "description": "Rotate the registry token secret (read:packages scope) and update the FI_MAVEN_TOKEN credential."
+    },
+    "expect": "401|Unauthorized|Could not resolve com.example.fi:private-lib",
+    "downstream_skipped": [
+      "Assemble Release",
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-auth-02",
+    "platform": "android",
+    "stage": "Build",
+    "category": "authentication",
+    "error_type": "maven_registry_missing_credentials",
+    "root_cause": "private_maven_registry_no_credentials_configured",
+    "ground_truth_rca": "The private GitHub Packages repository is declared without credentials on the agent, so the registry rejects the anonymous request for com.example.fi:private-lib.",
+    "fix": {
+      "type": "config",
+      "description": "Provide registry credentials (FI_MAVEN_USER / FI_MAVEN_TOKEN) to the build."
+    },
+    "expect": "401|Unauthorized|Could not resolve com.example.fi:private-lib",
+    "downstream_skipped": [
+      "Assemble Release",
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-auth-03",
+    "platform": "android",
+    "stage": "Play Store Check",
+    "category": "authentication",
+    "error_type": "play_service_account_invalid",
+    "root_cause": "play_service_account_key_deleted",
+    "ground_truth_rca": "fastlane authenticates to the Google Play Developer API with a service account key that no longer exists, so Google's token endpoint rejects the signed JWT.",
+    "fix": {
+      "type": "config",
+      "description": "Create a new service account key in Google Cloud, grant it Play Console access and update the JSON key secret."
+    },
+    "expect": "invalid_grant|Invalid JWT|invalid_client|Unauthorized|could not|error",
+    "downstream_skipped": [
+      "Upload to Play Store"
+    ]
+  },
+  {
+    "id": "and-auth-04",
+    "platform": "android",
+    "stage": "Push Version Bump",
+    "category": "authentication",
+    "error_type": "git_push_unauthorized",
+    "root_cause": "git_push_revoked_token",
+    "ground_truth_rca": "The pipeline pushes the version bump commit back to the repository with a revoked access token, and the git remote rejects the credentials.",
+    "fix": {
+      "type": "config",
+      "description": "Rotate the CI push token (contents:write) and update the secret used for git push."
+    },
+    "expect": "Invalid username or token|Authentication failed|returned error: 40[13]|Permission to .* denied",
+    "downstream_skipped": []
+  }
+]
