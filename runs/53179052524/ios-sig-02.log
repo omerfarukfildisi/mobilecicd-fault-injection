@@ -1,0 +1,42 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project FIApp.xcodeproj -scheme FIApp -configuration Release -destination generic/platform=iOS -archivePath build/FIApp.xcarchive archive CODE_SIGN_STYLE=Automatic DEVELOPMENT_TEAM=ABCDE12345
+
+Build settings from command line:
+    CODE_SIGN_STYLE = Automatic
+    DEVELOPMENT_TEAM = ABCDE12345
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'FIApp' in project 'FIApp' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 59d8a372e8988726982132a47a9c0937
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/XCBuildData/59d8a372e8988726982132a47a9c0937.xcbuilddata
+/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj: error: No profiles for 'com.example.fi.app' were found: Xcode couldn't find any iOS App Development provisioning profiles matching 'com.example.fi.app'. Automatic signing is disabled and unable to generate a profile. To enable automatic signing, pass -allowProvisioningUpdates to xcodebuild. (in target 'FIApp' from project 'FIApp')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'FIApp' from project 'FIApp')
+** ARCHIVE FAILED **
+
+
+The following build commands failed:
+	Archiving project FIApp with scheme FIApp
+(1 failure)
