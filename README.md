@@ -17,7 +17,7 @@ All credentials in this repository are fake or generated at run time.
 
 ## Running
 
-Start the **Fault injection** workflow from the Actions tab, or push a tag that starts with `run-`. When the jobs finish, the `collect` job commits every scenario's log and exit code to the `logs` branch under `runs/<run_id>/`.
+Start the **Fault injection** workflow from the Actions tab, or push a branch whose name starts with `run/`. When the jobs finish, the `collect` job commits every scenario's log and exit code to the `logs` branch under `runs/<run_id>/`.
 
 ## Converting to MobileCICD-Bench entries
 

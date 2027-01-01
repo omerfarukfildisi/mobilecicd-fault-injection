@@ -3,7 +3,7 @@ name: Fault injection
 on:
   workflow_dispatch:
   push:
-    tags: ["run-*"]
+    branches: ["run/**"]
 
 permissions:
   contents: read
