@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
 # Google Play service account whose key was deleted in the cloud console.
 cd "$GITHUB_WORKSPACE/android"
-fastlane run google_play_track_version_codes package_name:com.example.fi.app track:internal json_key:"$RUNNER_TEMP/play-service-account.json"
+head -c 1024 /dev/urandom > "$RUNNER_TEMP/fake.aab"
+fastlane run upload_to_play_store package_name:com.example.fi.app track:internal aab:"$RUNNER_TEMP/fake.aab" \
+  validate_only:true json_key:"$RUNNER_TEMP/play-service-account.json"
