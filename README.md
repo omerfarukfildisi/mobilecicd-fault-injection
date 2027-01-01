@@ -10,8 +10,8 @@ The apps are minimal template projects (an iOS SwiftUI app generated with XcodeG
 
 | Category | iOS | Android |
 | --- | --- | --- |
-| signing | missing provisioning profile, automatic signing without account, App Store export without identity, P12 password mismatch | missing keystore, wrong store password, wrong key alias, wrong key password, corrupted keystore |
-| authentication | private SPM package without credentials, private SPM package with revoked token, revoked App Store Connect API key | private Maven registry with revoked token, private Maven registry without credentials, deleted Play service account key, git push with revoked token |
+| signing | missing provisioning profile, automatic signing with provisioning updates disabled, App Store export without identity, P12 password mismatch | missing keystore, wrong store password, wrong key alias, wrong key password, corrupted keystore |
+| authentication | private SPM package without credentials, private SPM package with revoked token, revoked App Store Connect API key | private Maven registry with revoked token, deleted Play service account key, git push with revoked token |
 
 All credentials in this repository are fake or generated at run time.
 

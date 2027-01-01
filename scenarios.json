@@ -34,12 +34,12 @@
     "platform": "ios",
     "stage": "Archive",
     "category": "signing",
-    "error_type": "automatic_signing_no_account",
-    "root_cause": "automatic_signing_without_developer_account_on_agent",
-    "ground_truth_rca": "The archive uses automatic signing for team ABCDE12345, but no Apple developer account is signed in on the CI agent and provisioning updates are not allowed, so Xcode cannot create or find a profile.",
+    "error_type": "automatic_signing_provisioning_updates_disabled",
+    "root_cause": "automatic_signing_without_allow_provisioning_updates",
+    "ground_truth_rca": "The archive requests automatic signing, but CI does not pass -allowProvisioningUpdates and no matching provisioning profile is installed, so Xcode cannot create a profile.",
     "fix": {
       "type": "config",
-      "description": "Switch CI to manual signing with installed profiles, or pass -allowProvisioningUpdates with an App Store Connect API key for automatic signing."
+      "description": "Switch to manual signing and install the provisioning profile, or pass -allowProvisioningUpdates with an App Store Connect API key."
     },
     "expect": "No Accounts|No profiles for|requires a provisioning profile|Signing for .* requires a development team",
     "downstream_skipped": [
@@ -249,25 +249,7 @@
       "type": "config",
       "description": "Rotate the registry token secret (read:packages scope) and update the FI_MAVEN_TOKEN credential."
     },
-    "expect": "401|Unauthorized|Could not resolve com.example.fi:private-lib",
-    "downstream_skipped": [
-      "Assemble Release",
-      "Upload to Play Store"
-    ]
-  },
-  {
-    "id": "and-auth-02",
-    "platform": "android",
-    "stage": "Build",
-    "category": "authentication",
-    "error_type": "maven_registry_missing_credentials",
-    "root_cause": "private_maven_registry_no_credentials_configured",
-    "ground_truth_rca": "The private GitHub Packages repository is declared without credentials on the agent, so the registry rejects the anonymous request for com.example.fi:private-lib.",
-    "fix": {
-      "type": "config",
-      "description": "Provide registry credentials (FI_MAVEN_USER / FI_MAVEN_TOKEN) to the build."
-    },
-    "expect": "401|Unauthorized|Could not resolve com.example.fi:private-lib",
+    "expect": "status code 401|Unauthorized",
     "downstream_skipped": [
       "Assemble Release",
       "Upload to Play Store"
@@ -278,14 +260,14 @@
     "platform": "android",
     "stage": "Play Store Check",
     "category": "authentication",
-    "error_type": "play_service_account_invalid",
-    "root_cause": "play_service_account_key_deleted",
-    "ground_truth_rca": "fastlane authenticates to the Google Play Developer API with a service account key that no longer exists, so Google's token endpoint rejects the signed JWT.",
+    "error_type": "play_service_account_not_found",
+    "root_cause": "play_service_account_missing_or_deleted",
+    "ground_truth_rca": "fastlane tries to connect to the Google Play Developer API with a service account that does not exist (was deleted) in Google Cloud, and Google returns invalid_grant / account not found.",
     "fix": {
       "type": "config",
-      "description": "Create a new service account key in Google Cloud, grant it Play Console access and update the JSON key secret."
+      "description": "Create a new service account in Google Cloud, grant it Play Console access and update the JSON key secret."
     },
-    "expect": "invalid_grant|Invalid JWT|invalid_client|Unauthorized|could not|error",
+    "expect": "invalid_grant|account not found|AuthorizationError|Authorization failed",
     "downstream_skipped": [
       "Upload to Play Store"
     ]

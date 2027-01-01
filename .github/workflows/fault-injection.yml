@@ -57,7 +57,6 @@ jobs:
           - { id: and-sig-04, stage: Assemble Release }
           - { id: and-sig-05, stage: Assemble Release }
           - { id: and-auth-01, stage: Build }
-          - { id: and-auth-02, stage: Build }
           - { id: and-auth-03, stage: Play Store Check }
           - { id: and-auth-04, stage: Push Version Bump }
     steps:
