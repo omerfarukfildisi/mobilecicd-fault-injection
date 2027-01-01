@@ -1,0 +1,20 @@
+[17:40:37]: [33mGet started using a Gemfile for fastlane https://docs.fastlane.tools/getting-started/ios/setup/#use-a-gemfile[0m
+[17:40:37]: fastlane 2.243.1 (Ruby 3.3.8, gem)
+[17:40:37]: [33mWARNING: Support for your Ruby version (3.3.8) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
+[17:40:37]: Sending anonymous analytics information
+[17:40:37]: Learn more at https://docs.fastlane.tools/#metrics
+[17:40:37]: No personal or sensitive data is sent.
+[17:40:37]: You can disable this by adding `opt_out_usage` at the top of your Fastfile
+[17:40:37]: [32m------------------------------------------[0m
+[17:40:37]: [32m--- Step: validate_play_store_json_key ---[0m
+[17:40:37]: [32m------------------------------------------[0m
+
++--------------------------------------------------------------+
+|           [32mSummary for validate_play_store_json_key[0m           |
++----------+---------------------------------------------------+
+| json_key | /home/runner/work/_temp/play-service-account.json |
+| timeout  | 300                                               |
++----------+---------------------------------------------------+
+
+[17:40:37]: [31mCould not establish a connection to Google Play Store with this json key file.[0m
+[17:40:37]: [33mWARNING: Support for your Ruby version (3.3.8) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
