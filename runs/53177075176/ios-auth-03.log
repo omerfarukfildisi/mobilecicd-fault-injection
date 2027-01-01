@@ -1,0 +1,60 @@
+[18:07:17]: [33mGet started using a Gemfile for fastlane https://docs.fastlane.tools/getting-started/ios/setup/#use-a-gemfile[0m
+[18:07:17]: fastlane 2.243.0 (Ruby 3.3.14, gem)
+[18:07:17]: [33mWARNING: Support for your Ruby version (3.3.14) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
+[18:07:18]: Sending anonymous analytics information
+[18:07:18]: Learn more at https://docs.fastlane.tools/#metrics
+[18:07:18]: No personal or sensitive data is sent.
+[18:07:18]: You can disable this by adding `opt_out_usage` at the top of your Fastfile
+[18:07:18]: [32m------------------------------[0m
+[18:07:18]: [32m--- Step: default_platform ---[0m
+[18:07:18]: [32m------------------------------[0m
+[18:07:18]: [32mDriving the lane 'ios latest_build' 🚀[0m
+[18:07:18]: [32m---------------------------------------[0m
+[18:07:18]: [32m--- Step: app_store_connect_api_key ---[0m
+[18:07:18]: [32m---------------------------------------[0m
+[18:07:18]: [32m--------------------------------------------[0m
+[18:07:18]: [32m--- Step: latest_testflight_build_number ---[0m
+[18:07:18]: [32m--------------------------------------------[0m
+[18:07:18]: Using existing authorization token for App Store Connect API
++-------------------------------------+
+|            [33mLane Context[0m             |
++------------------+------------------+
+| DEFAULT_PLATFORM | ios              |
+| PLATFORM_NAME    | ios              |
+| LANE_NAME        | ios latest_build |
++------------------+------------------+
+[18:07:19]: [31mCalled from Fastfile at line 10[0m
+[18:07:19]: [31m```[0m
+[18:07:19]: [31m     8:	      key_filepath: ENV["FI_ASC_KEY_PATH"][0m
+[18:07:19]: [31m     9:	    )[0m
+[18:07:19]: [31m => 10:	    latest_testflight_build_number(app_identifier: "com.example.fi.app")[0m
+[18:07:19]: [31m    11:	  end[0m
+[18:07:19]: [31m    12:	end[0m
+[18:07:19]: [31m```[0m
+
++-----------------------------------------------------+
+|                  [32mfastlane summary[0m                   |
++------+--------------------------------+-------------+
+| Step | Action                         | Time (in s) |
++------+--------------------------------+-------------+
+| 1    | default_platform               | 0           |
+| 2    | app_store_connect_api_key      | 0           |
+| 💥   | [31mlatest_testflight_build_number[0m | 1           |
++------+--------------------------------+-------------+
+
+[18:07:19]: [31mfastlane finished with errors[0m
+
+Looking for related GitHub issues on fastlane/fastlane...
+
+[31m
+[!] The request could not be completed because:
+	Authentication credentials are missing or invalid. - Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens[0m
+
+#######################################################################
+# fastlane 2.243.1 is available. You are on 2.243.0.
+# You should use the latest version.
+# Please update using `gem install fastlane`.
+#######################################################################
+# Run `gem cleanup` from time to time to speed up fastlane
+#######################################################################
+[18:07:20]: [33mWARNING: Support for your Ruby version (3.3.14) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m

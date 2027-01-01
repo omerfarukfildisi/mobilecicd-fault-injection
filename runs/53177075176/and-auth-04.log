@@ -1,0 +1,5 @@
+Switched to a new branch 'ci/version-bump'
+[ci/version-bump 4899ad9] Bump versionCode to 2
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/omerfarukfildisi/mobilecicd-fault-injection.git/'

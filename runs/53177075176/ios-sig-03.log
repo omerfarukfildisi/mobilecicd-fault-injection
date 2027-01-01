@@ -1,0 +1,5 @@
+2027-01-01 18:07:57.861 xcodebuild[1634:7734] [MT] IDEDistribution: -[IDEDistributionLogging _createLoggingBundleAtPath:]: Created bundle at path "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/FIApp_2027-01-01_18-07-57.849.xcdistributionlogs".
+error: exportArchive No "iOS App Store" profiles for team 'ABCDE12345' matching 'FI AppStore Profile' are installed.
+
+** EXPORT FAILED **
+

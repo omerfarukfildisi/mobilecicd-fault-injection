@@ -1,0 +1,11 @@
+Fetching https://github.com/omerfarukfildisi/fi-private-sdk.git
+warning: 'fi-private-sdk': skipping cache due to an error: Failed to clone repository https://github.com/omerfarukfildisi/fi-private-sdk.git:
+    Cloning into bare repository '/Users/runner/Library/Caches/org.swift.swiftpm/repositories/fi-private-sdk-97028c06'...
+    fatal: could not read Username for 'https://github.com': terminal prompts disabled
+Fetching https://github.com/omerfarukfildisi/fi-private-sdk.git
+warning: 'fi-private-sdk': skipping cache due to an error: Failed to clone repository https://github.com/omerfarukfildisi/fi-private-sdk.git:
+    Cloning into bare repository '/Users/runner/Library/Caches/org.swift.swiftpm/repositories/fi-private-sdk-97028c06'...
+    fatal: could not read Username for 'https://github.com': terminal prompts disabled
+error: Failed to clone repository https://github.com/omerfarukfildisi/fi-private-sdk.git:
+    Cloning into bare repository '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/PrivateDep/.build/repositories/fi-private-sdk-97028c06'...
+    fatal: could not read Username for 'https://github.com': terminal prompts disabled
