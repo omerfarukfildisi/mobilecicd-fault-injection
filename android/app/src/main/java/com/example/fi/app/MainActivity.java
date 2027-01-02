@@ -9,7 +9,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         TextView view = new TextView(this);
-        view.setText("MobileCICD fault injection");
+        view.setText("Mobile App");
         setContentView(view);
     }
 }

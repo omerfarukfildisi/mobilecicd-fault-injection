@@ -2,63 +2,72 @@ name: Fault injection
 
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: Comma-separated scenario ids (empty runs all of them)
+        required: false
+        default: ""
   push:
     branches: ["run/**"]
 
 permissions:
   contents: read
 
+# Case jobs must not mention scenario ids anywhere they can be logged: job
+# names, commands, step inputs, environment variables and matrix values.
+
 jobs:
-  ios:
-    name: ${{ matrix.id }}
-    runs-on: macos-15
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - { id: ios-baseline, stage: Build }
-          - { id: ios-sig-01, stage: Archive }
-          - { id: ios-sig-02, stage: Archive }
-          - { id: ios-sig-03, stage: Export IPA }
-          - { id: ios-sig-04, stage: Install Certificate }
-          - { id: ios-auth-01, stage: Resolve Packages }
-          - { id: ios-auth-02, stage: Resolve Packages }
-          - { id: ios-auth-03, stage: TestFlight Check }
+  plan:
+    name: Plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      ios: ${{ steps.plan.outputs.ios }}
+      android: ${{ steps.plan.outputs.android }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Prepare project
-        run: bash scripts/ios/prepare.sh
-      - name: Prepare scenario
-        run: |
-          if [ -f "scripts/ios/${{ matrix.id }}.prep.sh" ]; then bash "scripts/ios/${{ matrix.id }}.prep.sh"; fi
-      - name: ${{ matrix.stage }}
-        run: bash scripts/capture.sh "${{ matrix.id }}" "scripts/ios/${{ matrix.id }}.sh"
-      - name: Save log
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: out-${{ matrix.id }}
-          path: out/
-          if-no-files-found: ignore
+      - name: Build the matrices
+        id: plan
+        env:
+          ONLY: ${{ inputs.only }}
+        run: python3 tools/plan.py >> "$GITHUB_OUTPUT"
 
-  android:
-    name: ${{ matrix.id }}
-    runs-on: ubuntu-latest
+  ios:
+    name: ${{ matrix.case }}
+    needs: plan
+    if: needs.plan.outputs.ios != '[]'
+    runs-on: macos-15
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { id: and-baseline, stage: Build }
-          - { id: and-sig-01, stage: Assemble Release }
-          - { id: and-sig-02, stage: Assemble Release }
-          - { id: and-sig-03, stage: Assemble Release }
-          - { id: and-sig-04, stage: Assemble Release }
-          - { id: and-sig-05, stage: Assemble Release }
-          - { id: and-auth-01, stage: Build }
-          - { id: and-auth-03, stage: Play Store Check }
-          - { id: and-auth-04, stage: Push Version Bump }
+        include: ${{ fromJSON(needs.plan.outputs.ios) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up project
+        id: setup
+        run: bash scripts/setup.sh "${{ matrix.case }}"
+      - name: ${{ matrix.previous_stage || 'Previous stage' }}
+        if: matrix.previous_stage != ''
+        run: bash "$RUNNER_TEMP/previous.sh" 2>&1
+      - name: ${{ matrix.stage }}
+        timeout-minutes: ${{ fromJSON(steps.setup.outputs.limit) }}
+        run: bash "$RUNNER_TEMP/step.sh" 2>&1
+
+  android:
+    name: ${{ matrix.case }}
+    needs: plan
+    if: needs.plan.outputs.android != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.android) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -70,37 +79,30 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.10.2"
-      - name: Prepare keystore
-        run: bash scripts/android/prepare.sh
-      - name: Prepare scenario
-        run: |
-          if [ -f "scripts/android/${{ matrix.id }}.prep.sh" ]; then bash "scripts/android/${{ matrix.id }}.prep.sh"; fi
+      - name: Set up project
+        id: setup
+        run: bash scripts/setup.sh "${{ matrix.case }}"
       - name: ${{ matrix.stage }}
-        run: bash scripts/capture.sh "${{ matrix.id }}" "scripts/android/${{ matrix.id }}.sh"
-      - name: Save log
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: out-${{ matrix.id }}
-          path: out/
-          if-no-files-found: ignore
+        timeout-minutes: ${{ fromJSON(steps.setup.outputs.limit) }}
+        run: bash "$RUNNER_TEMP/step.sh" 2>&1
 
   collect:
     name: Collect logs
-    needs: [ios, android]
+    needs: [plan, ios, android]
     if: always()
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
+      actions: read
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: out-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/out
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Download job logs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/collect_logs.py "$RUNNER_TEMP/out"
       - name: Commit logs to the logs branch
         env:
           RUN_DIR: runs/${{ github.run_id }}
@@ -115,9 +117,10 @@ jobs:
             git checkout --orphan logs
             git rm -rf -q .
           fi
+          rm -rf "$RUN_DIR"
           mkdir -p "$RUN_DIR"
           cp "$SRC"/* "$RUN_DIR"/
           echo "${{ github.sha }}" > "$RUN_DIR/COMMIT"
-          git add runs
-          git commit -q -m "Add fault injection logs for run ${{ github.run_id }}"
-          git push origin logs
+          git add -A "$RUN_DIR"
+          git commit -q -m "Add job logs for run ${{ github.run_id }}"
+          git push origin logs || { git pull --rebase origin logs && git push origin logs; }

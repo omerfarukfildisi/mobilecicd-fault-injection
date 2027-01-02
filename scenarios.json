@@ -1,6 +1,7 @@
 [
   {
     "id": "ios-baseline",
+    "case": "case-12",
     "platform": "ios",
     "stage": "Build",
     "category": "control",
@@ -13,6 +14,7 @@
   },
   {
     "id": "ios-sig-01",
+    "case": "case-11",
     "platform": "ios",
     "stage": "Archive",
     "category": "signing",
@@ -31,6 +33,7 @@
   },
   {
     "id": "ios-sig-02",
+    "case": "case-13",
     "platform": "ios",
     "stage": "Archive",
     "category": "signing",
@@ -49,6 +52,7 @@
   },
   {
     "id": "ios-sig-03",
+    "case": "case-02",
     "platform": "ios",
     "stage": "Export IPA",
     "category": "signing",
@@ -59,13 +63,15 @@
       "type": "config",
       "description": "Install the distribution certificate and provisioning profile on the agent, or export with an App Store Connect API key and automatic signing."
     },
-    "expect": "exportArchive|No signing certificate|No profiles for|Error Domain=IDEProvisioningErrorDomain|error: exportArchive",
+    "expect": "error: exportArchive ",
     "downstream_skipped": [
       "Upload to TestFlight"
-    ]
+    ],
+    "previous_stage": "Archive"
   },
   {
     "id": "ios-sig-04",
+    "case": "case-07",
     "platform": "ios",
     "stage": "Install Certificate",
     "category": "signing",
@@ -76,7 +82,7 @@
       "type": "config",
       "description": "Update the P12 password secret to match the certificate file, or re-export the P12 with the stored password."
     },
-    "expect": "MAC verification failed|incorrect|The user name or passphrase you entered is not correct",
+    "expect": "MAC verification failed|The user name or passphrase you entered is not correct",
     "downstream_skipped": [
       "Archive",
       "Export IPA",
@@ -85,6 +91,7 @@
   },
   {
     "id": "ios-auth-01",
+    "case": "case-17",
     "platform": "ios",
     "stage": "Resolve Packages",
     "category": "authentication",
@@ -95,7 +102,7 @@
       "type": "config",
       "description": "Configure a git credential (access token or SSH key) for the private package host on the agent before resolving packages."
     },
-    "expect": "could not read Username|terminal prompts disabled|Authentication failed",
+    "expect": "could not read Username for .*terminal prompts disabled",
     "downstream_skipped": [
       "Build",
       "Archive",
@@ -105,6 +112,7 @@
   },
   {
     "id": "ios-auth-02",
+    "case": "case-08",
     "platform": "ios",
     "stage": "Resolve Packages",
     "category": "authentication",
@@ -115,7 +123,7 @@
       "type": "config",
       "description": "Rotate the access token secret used for private package resolution and update the agent's git credential configuration."
     },
-    "expect": "Invalid username or token|Authentication failed|could not read|returned error: 40[13]",
+    "expect": "Invalid username or token|Authentication failed for",
     "downstream_skipped": [
       "Build",
       "Archive",
@@ -125,6 +133,7 @@
   },
   {
     "id": "ios-auth-03",
+    "case": "case-10",
     "platform": "ios",
     "stage": "TestFlight Check",
     "category": "authentication",
@@ -135,13 +144,14 @@
       "type": "config",
       "description": "Create a new App Store Connect API key, update the key ID, issuer ID and .p8 secret in CI."
     },
-    "expect": "401|NOT_AUTHORIZED|Authentication credentials are missing or invalid|Unauthorized",
+    "expect": "Authentication credentials are missing or invalid|NOT_AUTHORIZED",
     "downstream_skipped": [
       "Upload to TestFlight"
     ]
   },
   {
     "id": "and-baseline",
+    "case": "case-04",
     "platform": "android",
     "stage": "Build",
     "category": "control",
@@ -154,6 +164,7 @@
   },
   {
     "id": "and-sig-01",
+    "case": "case-15",
     "platform": "android",
     "stage": "Assemble Release",
     "category": "signing",
@@ -164,13 +175,14 @@
       "type": "config",
       "description": "Decode the keystore secret to the configured path before the build, or fix the FI_KEYSTORE path."
     },
-    "expect": "Keystore file .* not found|not found for signing config",
+    "expect": "Keystore file .* not found for signing config",
     "downstream_skipped": [
       "Upload to Play Store"
     ]
   },
   {
     "id": "and-sig-02",
+    "case": "case-09",
     "platform": "android",
     "stage": "Assemble Release",
     "category": "signing",
@@ -181,13 +193,14 @@
       "type": "config",
       "description": "Update the store password secret to the keystore's current password."
     },
-    "expect": "Keystore was tampered with, or password was incorrect|password was incorrect|Failed to read key",
+    "expect": "Keystore was tampered with, or password was incorrect",
     "downstream_skipped": [
       "Upload to Play Store"
     ]
   },
   {
     "id": "and-sig-03",
+    "case": "case-03",
     "platform": "android",
     "stage": "Assemble Release",
     "category": "signing",
@@ -198,13 +211,14 @@
       "type": "config",
       "description": "Set the key alias secret to the alias present in the keystore ('fi-release')."
     },
-    "expect": "No key with alias|Failed to read key upload-key",
+    "expect": "No key with alias",
     "downstream_skipped": [
       "Upload to Play Store"
     ]
   },
   {
     "id": "and-sig-04",
+    "case": "case-14",
     "platform": "android",
     "stage": "Assemble Release",
     "category": "signing",
@@ -215,13 +229,14 @@
       "type": "config",
       "description": "Update the key password secret to the key entry's password."
     },
-    "expect": "Cannot recover key|Failed to read key fi-release|password was incorrect|Given final block not properly padded",
+    "expect": "Cannot recover key|Given final block not properly padded",
     "downstream_skipped": [
       "Upload to Play Store"
     ]
   },
   {
     "id": "and-sig-05",
+    "case": "case-01",
     "platform": "android",
     "stage": "Assemble Release",
     "category": "signing",
@@ -232,13 +247,14 @@
       "type": "config",
       "description": "Re-encode the keystore secret (base64) and verify the decoded file with keytool -list before the build."
     },
-    "expect": "Invalid keystore format|Failed to read key|Tag number over 30|Keystore was tampered",
+    "expect": "from store \\\".*app-release\\.jks\\\": (?!No key with alias|Cannot recover key|Keystore was tampered)",
     "downstream_skipped": [
       "Upload to Play Store"
     ]
   },
   {
     "id": "and-auth-01",
+    "case": "case-05",
     "platform": "android",
     "stage": "Build",
     "category": "authentication",
@@ -249,7 +265,7 @@
       "type": "config",
       "description": "Rotate the registry token secret (read:packages scope) and update the FI_MAVEN_TOKEN credential."
     },
-    "expect": "status code 401|Unauthorized",
+    "expect": "status code 401 from server: Unauthorized",
     "downstream_skipped": [
       "Assemble Release",
       "Upload to Play Store"
@@ -257,6 +273,7 @@
   },
   {
     "id": "and-auth-03",
+    "case": "case-06",
     "platform": "android",
     "stage": "Play Store Check",
     "category": "authentication",
@@ -267,13 +284,14 @@
       "type": "config",
       "description": "Create a new service account in Google Cloud, grant it Play Console access and update the JSON key secret."
     },
-    "expect": "invalid_grant|account not found|AuthorizationError|Authorization failed",
+    "expect": "invalid_grant|account not found|Google::Auth::AuthorizationError",
     "downstream_skipped": [
       "Upload to Play Store"
     ]
   },
   {
     "id": "and-auth-04",
+    "case": "case-16",
     "platform": "android",
     "stage": "Push Version Bump",
     "category": "authentication",
@@ -284,7 +302,7 @@
       "type": "config",
       "description": "Rotate the CI push token (contents:write) and update the secret used for git push."
     },
-    "expect": "Invalid username or token|Authentication failed|returned error: 40[13]|Permission to .* denied",
+    "expect": "Invalid username or token|Authentication failed for|returned error: 40[13]",
     "downstream_skipped": []
   }
 ]

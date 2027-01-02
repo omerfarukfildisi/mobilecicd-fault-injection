@@ -4,7 +4,7 @@ import SwiftUI
 struct FIApp: App {
     var body: some Scene {
         WindowGroup {
-            Text("MobileCICD fault injection")
+            Text("Mobile App")
         }
     }
 }
