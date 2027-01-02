@@ -1,0 +1,367 @@
+﻿2027-01-02T19:08:05.3903860Z Current runner version: '2.338.2'
+2027-01-02T19:08:05.3934620Z ##[group]Runner Image Provisioner
+2027-01-02T19:08:05.3936140Z Hosted Compute Agent
+2027-01-02T19:08:05.3937130Z Version: 20261207.648
+2027-01-02T19:08:05.3938230Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2027-01-02T19:08:05.3939520Z Build Date: 2026-12-07T12:11:09Z
+2027-01-02T19:08:05.3940720Z Worker ID: {e0a5dc61-91fb-4c31-8934-bf298c310bf8}
+2027-01-02T19:08:05.3941990Z Region: westus
+2027-01-02T19:08:05.3943000Z Cloud: MacCloud
+2027-01-02T19:08:05.3943970Z ##[endgroup]
+2027-01-02T19:08:05.3947070Z ##[group]Operating System
+2027-01-02T19:08:05.3948140Z macOS
+2027-01-02T19:08:05.3948990Z 15.8.3
+2027-01-02T19:08:05.3949840Z 24H241
+2027-01-02T19:08:05.3950700Z ##[endgroup]
+2027-01-02T19:08:05.3951630Z ##[group]Runner Image
+2027-01-02T19:08:05.3952640Z Image: macos-15-arm64
+2027-01-02T19:08:05.3953680Z Version: 20261215.0602.1
+2027-01-02T19:08:05.3956080Z Included Software: https://github.com/actions/runner-images/blob/macos-15-arm64/20261215.0602/images/macos/macos-15-arm64-Readme.md
+2027-01-02T19:08:05.3959070Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-15-arm64%2F20261215.0602
+2027-01-02T19:08:05.3960980Z ##[endgroup]
+2027-01-02T19:08:05.3963000Z ##[group]GITHUB_TOKEN Permissions
+2027-01-02T19:08:05.3966430Z Contents: read
+2027-01-02T19:08:05.3967470Z Metadata: read
+2027-01-02T19:08:05.3968480Z ##[endgroup]
+2027-01-02T19:08:05.3972190Z Secret source: Actions
+2027-01-02T19:08:05.3973780Z Cache mode: write
+2027-01-02T19:08:05.3975040Z Prepare workflow directory
+2027-01-02T19:08:05.4298900Z Prepare all required actions
+2027-01-02T19:08:05.4383530Z Getting action download info
+2027-01-02T19:08:05.7167970Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2027-01-02T19:08:06.0401770Z Complete job name: case-02
+2027-01-02T19:08:06.1020700Z ##[group]Run actions/checkout@v4
+2027-01-02T19:08:06.1021340Z with:
+2027-01-02T19:08:06.1021680Z   persist-credentials: false
+2027-01-02T19:08:06.1022160Z   repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:08:06.1025020Z   token: ***
+2027-01-02T19:08:06.1025360Z   ssh-strict: true
+2027-01-02T19:08:06.1025690Z   ssh-user: git
+2027-01-02T19:08:06.1026000Z   clean: true
+2027-01-02T19:08:06.1026340Z   sparse-checkout-cone-mode: true
+2027-01-02T19:08:06.1026720Z   fetch-depth: 1
+2027-01-02T19:08:06.1027040Z   fetch-tags: false
+2027-01-02T19:08:06.1027380Z   show-progress: true
+2027-01-02T19:08:06.1027710Z   lfs: false
+2027-01-02T19:08:06.1028020Z   submodules: false
+2027-01-02T19:08:06.1028360Z   set-safe-directory: true
+2027-01-02T19:08:06.1028740Z   allow-unsafe-pr-checkout: false
+2027-01-02T19:08:06.1029360Z ##[endgroup]
+2027-01-02T19:08:06.5284570Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:08:06.5286500Z ##[group]Getting Git version info
+2027-01-02T19:08:06.5287440Z Working directory is '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:08:06.5288760Z [command]/opt/homebrew/bin/git version
+2027-01-02T19:08:06.5727260Z git version 2.56.1
+2027-01-02T19:08:06.5762860Z ##[endgroup]
+2027-01-02T19:08:06.5791730Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/0b659b56-6cbe-4b64-ac93-82a51f05b86f/.gitconfig'
+2027-01-02T19:08:06.5796100Z Temporarily overriding HOME='/Users/runner/work/_temp/0b659b56-6cbe-4b64-ac93-82a51f05b86f' before making global git config changes
+2027-01-02T19:08:06.5803140Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:08:06.5804820Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:08:06.5945620Z Deleting the contents of '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:08:06.5952440Z ##[group]Initializing the repository
+2027-01-02T19:08:06.5953610Z [command]/opt/homebrew/bin/git init /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:08:06.6351060Z hint: Using 'master' as the name for the initial branch. This default branch name
+2027-01-02T19:08:06.6353950Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2027-01-02T19:08:06.6356390Z hint: to use in all of your new repositories, which will suppress this warning,
+2027-01-02T19:08:06.6358500Z hint: call:
+2027-01-02T19:08:06.6359590Z hint:
+2027-01-02T19:08:06.6360970Z hint: 	git config --global init.defaultBranch <name>
+2027-01-02T19:08:06.6362670Z hint:
+2027-01-02T19:08:06.6364350Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2027-01-02T19:08:06.6366860Z hint: 'development'. The just-created branch can be renamed via this command:
+2027-01-02T19:08:06.6368670Z hint:
+2027-01-02T19:08:06.6369850Z hint: 	git branch -m <name>
+2027-01-02T19:08:06.6372870Z hint:
+2027-01-02T19:08:06.6374520Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2027-01-02T19:08:06.6401820Z Initialized empty Git repository in /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
+2027-01-02T19:08:06.6404450Z [command]/opt/homebrew/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:08:06.6459830Z ##[endgroup]
+2027-01-02T19:08:06.6460690Z ##[group]Disabling automatic garbage collection
+2027-01-02T19:08:06.6463000Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+2027-01-02T19:08:06.6531580Z ##[endgroup]
+2027-01-02T19:08:06.6533700Z ##[group]Setting up auth
+2027-01-02T19:08:06.6550290Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:08:06.6598310Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:08:06.7873400Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:08:06.7977640Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:08:06.9385550Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:08:06.9696310Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:08:07.1211150Z [command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2027-01-02T19:08:07.1517900Z ##[endgroup]
+2027-01-02T19:08:07.1621910Z ##[group]Fetching the repository
+2027-01-02T19:08:07.1735280Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
+2027-01-02T19:08:07.7911050Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:08:07.7912380Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
+2027-01-02T19:08:07.7914730Z ##[endgroup]
+2027-01-02T19:08:07.7915250Z ##[group]Determining the checkout info
+2027-01-02T19:08:07.7915750Z ##[endgroup]
+2027-01-02T19:08:07.7917690Z [command]/opt/homebrew/bin/git sparse-checkout disable
+2027-01-02T19:08:07.7988090Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+2027-01-02T19:08:07.8055380Z ##[group]Checking out the ref
+2027-01-02T19:08:07.8062980Z [command]/opt/homebrew/bin/git checkout --progress --force -B next refs/remotes/origin/next
+2027-01-02T19:08:07.8241160Z Switched to a new branch 'next'
+2027-01-02T19:08:07.8251800Z branch 'next' set up to track 'origin/next'.
+2027-01-02T19:08:07.8254060Z ##[endgroup]
+2027-01-02T19:08:07.8328190Z [command]/opt/homebrew/bin/git log -1 --format=%H
+2027-01-02T19:08:07.8386790Z 47ad85808b5b08dc897ac8950c231d144a3f9915
+2027-01-02T19:08:07.8392630Z ##[group]Removing auth
+2027-01-02T19:08:07.8395860Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:08:07.8468510Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:08:07.9304550Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:08:07.9348650Z http.https://github.com/.extraheader
+2027-01-02T19:08:07.9352490Z [command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-02T19:08:07.9411120Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:08:08.0111540Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:08:08.0160600Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:08:08.0889370Z ##[endgroup]
+2027-01-02T19:08:08.1168340Z ##[group]Run bash scripts/setup.sh "case-02"
+2027-01-02T19:08:08.1168660Z [36;1mbash scripts/setup.sh "case-02"[0m
+2027-01-02T19:08:08.1208500Z shell: /bin/bash -e {0}
+2027-01-02T19:08:08.1208700Z ##[endgroup]
+2027-01-02T19:08:13.9197690Z ##[group]Run bash "$RUNNER_TEMP/previous.sh" 2>&1
+2027-01-02T19:08:13.9198790Z [36;1mbash "$RUNNER_TEMP/previous.sh" 2>&1[0m
+2027-01-02T19:08:13.9281860Z shell: /bin/bash -e {0}
+2027-01-02T19:08:13.9282260Z ##[endgroup]
+2027-01-02T19:08:15.5031030Z Command line invocation:
+2027-01-02T19:08:15.5032260Z     /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project FIApp.xcodeproj -scheme FIApp -configuration Release -destination generic/platform=iOS -archivePath build/FIApp.xcarchive archive CODE_SIGNING_ALLOWED=NO
+2027-01-02T19:08:15.5034490Z 
+2027-01-02T19:08:15.5034600Z Build settings from command line:
+2027-01-02T19:08:15.5034960Z     CODE_SIGNING_ALLOWED = NO
+2027-01-02T19:08:15.5035190Z 
+2027-01-02T19:08:18.7327220Z ComputePackagePrebuildTargetDependencyGraph
+2027-01-02T19:08:18.8062780Z 
+2027-01-02T19:08:18.8164170Z Prepare packages
+2027-01-02T19:08:18.8266080Z 
+2027-01-02T19:08:18.8378490Z CreateBuildRequest
+2027-01-02T19:08:18.8486200Z 
+2027-01-02T19:08:18.8588330Z SendProjectDescription
+2027-01-02T19:08:18.8688110Z 
+2027-01-02T19:08:18.8792320Z CreateBuildOperation
+2027-01-02T19:08:18.8894500Z 
+2027-01-02T19:08:18.9024080Z ComputeTargetDependencyGraph
+2027-01-02T19:08:18.9125040Z note: Building targets in dependency order
+2027-01-02T19:08:18.9226290Z note: Target dependency graph (1 target)
+2027-01-02T19:08:18.9328110Z     Target 'FIApp' in project 'FIApp' (no dependencies)
+2027-01-02T19:08:18.9428880Z 
+2027-01-02T19:08:18.9535170Z GatherProvisioningInputs
+2027-01-02T19:08:18.9644520Z 
+2027-01-02T19:08:18.9746510Z CreateBuildDescription
+2027-01-02T19:08:18.9850820Z 
+2027-01-02T19:08:18.9989790Z ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+2027-01-02T19:08:20.0560080Z 
+2027-01-02T19:08:20.0574800Z ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+2027-01-02T19:08:20.0583600Z 
+2027-01-02T19:08:20.0679660Z ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+2027-01-02T19:08:20.3511950Z 
+2027-01-02T19:08:20.3727940Z Build description signature: 431f5aec13a95c8c40a18dd1d2d45fd8
+2027-01-02T19:08:20.3759290Z Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/XCBuildData/431f5aec13a95c8c40a18dd1d2d45fd8.xcbuilddata
+2027-01-02T19:08:20.4129320Z CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation
+2027-01-02T19:08:20.4233800Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj
+2027-01-02T19:08:20.4349120Z     builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation
+2027-01-02T19:08:20.4460580Z 
+2027-01-02T19:08:20.4537420Z CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath
+2027-01-02T19:08:20.4538990Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj
+2027-01-02T19:08:20.4541010Z     builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath
+2027-01-02T19:08:20.4542770Z 
+2027-01-02T19:08:20.4544340Z CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath
+2027-01-02T19:08:20.4546040Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj
+2027-01-02T19:08:20.4547260Z     builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath
+2027-01-02T19:08:20.4548300Z 
+2027-01-02T19:08:20.4549510Z ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+2027-01-02T19:08:20.4551510Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj
+2027-01-02T19:08:20.4553580Z     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+2027-01-02T19:08:23.1349970Z 
+2027-01-02T19:08:23.1455250Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp-1a79b9f57a884e2de6fd5759b73e9c10-VFS-iphoneos/all-product-headers.yaml
+2027-01-02T19:08:23.1560390Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj
+2027-01-02T19:08:23.1663400Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp-1a79b9f57a884e2de6fd5759b73e9c10-VFS-iphoneos/all-product-headers.yaml
+2027-01-02T19:08:23.1771040Z 
+2027-01-02T19:08:23.1873790Z CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos
+2027-01-02T19:08:23.1979200Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj
+2027-01-02T19:08:23.2082110Z     builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos
+2027-01-02T19:08:23.2195530Z 
+2027-01-02T19:08:23.2297310Z CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos
+2027-01-02T19:08:23.2408920Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/FIApp.xcodeproj
+2027-01-02T19:08:23.2516290Z     builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos
+2027-01-02T19:08:23.2634300Z 
+2027-01-02T19:08:23.2740460Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/empty-FIApp.plist (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.2884210Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3003250Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/empty-FIApp.plist
+2027-01-02T19:08:23.3120660Z 
+2027-01-02T19:08:23.3197490Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_const_extract_protocols.json (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3299750Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3385240Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_const_extract_protocols.json
+2027-01-02T19:08:23.3462850Z 
+2027-01-02T19:08:23.3565930Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftFileList (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3669890Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3731250Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftFileList
+2027-01-02T19:08:23.3737780Z 
+2027-01-02T19:08:23.3739720Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftConstValuesFileList (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3812890Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3815850Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftConstValuesFileList
+2027-01-02T19:08:23.3822240Z 
+2027-01-02T19:08:23.3827180Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.LinkFileList (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3845030Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3846790Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.LinkFileList
+2027-01-02T19:08:23.3852040Z 
+2027-01-02T19:08:23.3859120Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-OutputFileMap.json (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3880020Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3882610Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-OutputFileMap.json
+2027-01-02T19:08:23.3915110Z 
+2027-01-02T19:08:23.3919020Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.hmap (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3922880Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3926250Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.hmap
+2027-01-02T19:08:23.3927190Z 
+2027-01-02T19:08:23.3929790Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.DependencyStaticMetadataFileList (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3931720Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3940220Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.DependencyStaticMetadataFileList
+2027-01-02T19:08:23.3941210Z 
+2027-01-02T19:08:23.3942450Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.DependencyMetadataFileList (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3945230Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3951100Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.DependencyMetadataFileList
+2027-01-02T19:08:23.3955500Z 
+2027-01-02T19:08:23.3962720Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-project-headers.hmap (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.3964940Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.3971330Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-project-headers.hmap
+2027-01-02T19:08:23.3973520Z 
+2027-01-02T19:08:23.3982260Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-own-target-headers.hmap (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4046460Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4056670Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-own-target-headers.hmap
+2027-01-02T19:08:23.4062930Z 
+2027-01-02T19:08:23.4098050Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-generated-files.hmap (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4102550Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4108080Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-generated-files.hmap
+2027-01-02T19:08:23.4114430Z 
+2027-01-02T19:08:23.4115570Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-all-target-headers.hmap (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4117130Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4120910Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-all-target-headers.hmap
+2027-01-02T19:08:23.4123320Z 
+2027-01-02T19:08:23.4124470Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-all-non-framework-target-headers.hmap (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4127300Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4128730Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-all-non-framework-target-headers.hmap
+2027-01-02T19:08:23.4130170Z 
+2027-01-02T19:08:23.4131210Z SymLink /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.app ../../InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4136310Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4137680Z     /bin/ln -sfh ../../InstallationBuildProductsLocation/Applications/FIApp.app /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.app
+2027-01-02T19:08:23.4139220Z 
+2027-01-02T19:08:23.4140140Z MkDir /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4144310Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4163590Z     /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app
+2027-01-02T19:08:23.4167070Z 
+2027-01-02T19:08:23.4172170Z ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/Info.plist /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/empty-FIApp.plist (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4190080Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4201710Z     builtin-infoPlistUtility /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/empty-FIApp.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/Info.plist
+2027-01-02T19:08:23.4217880Z 
+2027-01-02T19:08:23.4219100Z SwiftDriver FIApp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4223690Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4255830Z     builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name FIApp -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -F /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -parse-as-library -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-Swift.h -working-directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios -no-emit-module-separately-wmo
+2027-01-02T19:08:23.4303110Z 
+2027-01-02T19:08:23.4306350Z SwiftCompile normal arm64 Compiling\ FIApp.swift /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/App/FIApp.swift (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4310170Z 
+2027-01-02T19:08:23.4312080Z SwiftCompile normal arm64 /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/App/FIApp.swift (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:23.4320990Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:23.4324020Z     
+2027-01-02T19:08:33.2709710Z 
+2027-01-02T19:08:33.2823940Z SwiftDriver\ Compilation FIApp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.2928130Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:33.3055790Z     builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name FIApp -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -F /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -parse-as-library -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-Swift.h -working-directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios -no-emit-module-separately-wmo
+2027-01-02T19:08:33.3100930Z 
+2027-01-02T19:08:33.3196520Z SwiftDriverJobDiscovery normal arm64 Compiling FIApp.swift (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.3267010Z 
+2027-01-02T19:08:33.3306260Z SwiftDriver\ Compilation\ Requirements FIApp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.3325280Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:33.3457270Z     builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name FIApp -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -F /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -parse-as-library -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-Swift.h -working-directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios -no-emit-module-separately-wmo
+2027-01-02T19:08:33.3477770Z 
+2027-01-02T19:08:33.3617300Z SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources/FIApp-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-Swift.h (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.3726340Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:33.3831740Z     builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/DerivedSources/FIApp-Swift.h
+2027-01-02T19:08:33.3940780Z 
+2027-01-02T19:08:33.4047680Z Copy /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftmodule (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.4162260Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:33.4278600Z     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.swiftmodule/arm64-apple-ios.swiftmodule
+2027-01-02T19:08:33.4390130Z 
+2027-01-02T19:08:33.4403890Z Copy /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftdoc (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.4410630Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:33.4415790Z     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.swiftmodule/arm64-apple-ios.swiftdoc
+2027-01-02T19:08:33.4518220Z 
+2027-01-02T19:08:33.4544120Z Copy /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.swiftmodule/arm64-apple-ios.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.abi.json (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.4652030Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:33.4721760Z     builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.swiftmodule/arm64-apple-ios.abi.json
+2027-01-02T19:08:33.4741000Z 
+2027-01-02T19:08:33.4746170Z Ld /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp normal (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:33.4860740Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:33.5047760Z     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -Os -L/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -F/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos -filelist /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_lto.o -Xlinker -final_output -Xlinker /Applications/FIApp.app/FIApp -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.swiftmodule -o /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp
+2027-01-02T19:08:34.2006810Z 
+2027-01-02T19:08:34.2112440Z GenerateDSYMFile /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.app.dSYM /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:34.2244190Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:34.2318610Z     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp -o /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/Release-iphoneos/FIApp.app.dSYM
+2027-01-02T19:08:34.6850800Z 
+2027-01-02T19:08:34.6951920Z ExtractAppIntentsMetadata (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:34.6977630Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:34.7106660Z     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name FIApp --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.example.fi.app --output /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/Objects-normal/arm64/FIApp.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2027-01-02T19:08:34.7239560Z 2027-01-02 19:08:34.679 appintentsmetadataprocessor[1739:7992] Starting appintentsmetadataprocessor export
+2027-01-02T19:08:34.7343810Z 2027-01-02 19:08:34.685 appintentsmetadataprocessor[1739:7992] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2027-01-02T19:08:34.7447200Z 
+2027-01-02T19:08:34.7551380Z CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:34.7658220Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:34.7783430Z     builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/Extensions --platform iphoneos --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/Frameworks --unsigned-destination /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/BuildProductsPath/SwiftSupport --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+2027-01-02T19:08:34.7896240Z Ignoring --strip-bitcode because --sign was not passed
+2027-01-02T19:08:34.7911670Z 
+2027-01-02T19:08:34.8013290Z AppIntentsSSUTraining (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:34.8120940Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:34.8227980Z     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/ssu --bundle-id com.example.fi.app --product-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/Metadata.appintents --deployment-postprocessing --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/IntermediateBuildFilesPath/FIApp.build/Release-iphoneos/FIApp.build/FIApp.DependencyMetadataFileList --archive-ssu-assets
+2027-01-02T19:08:34.8334430Z 2027-01-02 19:08:34.739 appintentsnltrainingprocessor[1740:8005] Parsing options for appintentsnltrainingprocessor
+2027-01-02T19:08:34.8454980Z 2027-01-02 19:08:34.740 appintentsnltrainingprocessor[1740:8005] No AppShortcuts found - Skipping.
+2027-01-02T19:08:34.8549820Z 
+2027-01-02T19:08:34.8682920Z Strip /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:34.8800920Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:34.8908900Z     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -D /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app/FIApp
+2027-01-02T19:08:34.8926180Z 
+2027-01-02T19:08:34.9199890Z SetOwnerAndGroup runner:staff /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:34.9302320Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:34.9405710Z     /usr/sbin/chown -RH runner:staff /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app
+2027-01-02T19:08:34.9478200Z 
+2027-01-02T19:08:34.9580740Z SetMode u+w,go-w,a+rX /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:34.9682500Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:34.9786160Z     /bin/chmod -RH u+w,go-w,a+rX /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app
+2027-01-02T19:08:34.9887160Z 
+2027-01-02T19:08:34.9974950Z RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:35.0004650Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:35.0098950Z     builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app
+2027-01-02T19:08:35.0192830Z 
+2027-01-02T19:08:35.0261210Z Validate /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:35.0324760Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:35.0346290Z     builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app -infoplist-subpath Info.plist
+2027-01-02T19:08:35.0383270Z warning: All interface orientations must be supported unless the app requires full screen. (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:35.0411540Z 
+2027-01-02T19:08:35.0437020Z Touch /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:35.0460960Z     cd /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios
+2027-01-02T19:08:35.0483720Z     /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/FIApp-fvriezbflvwwmcdqoviiitjdpolo/Build/Intermediates.noindex/ArchiveIntermediates/FIApp/InstallationBuildProductsLocation/Applications/FIApp.app
+2027-01-02T19:08:35.0496200Z 
+2027-01-02T19:08:35.0505290Z note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'FIApp' from project 'FIApp')
+2027-01-02T19:08:35.0513970Z ** ARCHIVE SUCCEEDED **
+2027-01-02T19:08:35.0519930Z 
+2027-01-02T19:08:35.0668490Z ##[group]Run bash "$RUNNER_TEMP/step.sh" 2>&1
+2027-01-02T19:08:35.0668920Z [36;1mbash "$RUNNER_TEMP/step.sh" 2>&1[0m
+2027-01-02T19:08:35.2966990Z shell: /bin/bash -e {0}
+2027-01-02T19:08:35.2967630Z ##[endgroup]
+2027-01-02T19:08:37.5965280Z 2027-01-02 19:08:37.591 xcodebuild[1749:8032] [MT] IDEDistribution: -[IDEDistributionLogging _createLoggingBundleAtPath:]: Created bundle at path "/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/FIApp_2027-01-02_19-08-37.578.xcdistributionlogs".
+2027-01-02T19:08:37.9277560Z error: exportArchive No "iOS App Store" profiles for team 'ABCDE12345' matching 'FI AppStore Profile' are installed.
+2027-01-02T19:08:37.9329380Z 
+2027-01-02T19:08:37.9329770Z ** EXPORT FAILED **
+2027-01-02T19:08:37.9330080Z 
+2027-01-02T19:08:37.9340450Z ##[error]Process completed with exit code 70.
+2027-01-02T19:08:37.9525150Z Post job cleanup.
+2027-01-02T19:08:38.4058980Z [command]/opt/homebrew/bin/git version
+2027-01-02T19:08:38.4437880Z git version 2.56.1
+2027-01-02T19:08:38.4517950Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/8baf1b03-ffa1-4480-9450-ce96ad2d96e8/.gitconfig'
+2027-01-02T19:08:38.4588190Z Temporarily overriding HOME='/Users/runner/work/_temp/8baf1b03-ffa1-4480-9450-ce96ad2d96e8' before making global git config changes
+2027-01-02T19:08:38.4589540Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:08:38.4591790Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:08:38.4812530Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:08:38.4884810Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:08:38.6409450Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:08:38.6506210Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:08:38.8025480Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:08:38.8168900Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:08:39.0314550Z Cleaning up orphan processes
+2027-01-02T19:08:40.1579980Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

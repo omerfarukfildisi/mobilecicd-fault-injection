@@ -1,0 +1,138 @@
+﻿2027-01-02T19:02:46.1001146Z Current runner version: '2.338.2'
+2027-01-02T19:02:46.1025046Z ##[group]Runner Image Provisioner
+2027-01-02T19:02:46.1026129Z Hosted Compute Agent
+2027-01-02T19:02:46.1026708Z Version: 20261207.648
+2027-01-02T19:02:46.1027399Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2027-01-02T19:02:46.1028081Z Build Date: 2026-12-07T12:11:09Z
+2027-01-02T19:02:46.1028769Z Worker ID: {fb9378ba-2859-4388-bd99-3a411b55fec6}
+2027-01-02T19:02:46.1029446Z Region: us-east-1
+2027-01-02T19:02:46.1030009Z Cloud: AWS
+2027-01-02T19:02:46.1030518Z ##[endgroup]
+2027-01-02T19:02:46.1032030Z ##[group]Operating System
+2027-01-02T19:02:46.1032671Z Ubuntu
+2027-01-02T19:02:46.1033155Z 26.04.1
+2027-01-02T19:02:46.1033699Z LTS
+2027-01-02T19:02:46.1034226Z ##[endgroup]
+2027-01-02T19:02:46.1034784Z ##[group]Runner Image
+2027-01-02T19:02:46.1035354Z Image: ubuntu-26.04
+2027-01-02T19:02:46.1036402Z Version: 20261214.36.1
+2027-01-02T19:02:46.1037677Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2027-01-02T19:02:46.1039165Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2027-01-02T19:02:46.1040160Z ##[endgroup]
+2027-01-02T19:02:46.1041237Z ##[group]GITHUB_TOKEN Permissions
+2027-01-02T19:02:46.1043523Z Contents: read
+2027-01-02T19:02:46.1044093Z Metadata: read
+2027-01-02T19:02:46.1044762Z ##[endgroup]
+2027-01-02T19:02:46.1047288Z Secret source: Actions
+2027-01-02T19:02:46.1048269Z Cache mode: write
+2027-01-02T19:02:46.1049093Z Prepare workflow directory
+2027-01-02T19:02:46.1381141Z Prepare all required actions
+2027-01-02T19:02:46.1444746Z Getting action download info
+2027-01-02T19:02:46.3607698Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2027-01-02T19:02:47.4268295Z Complete job name: Plan
+2027-01-02T19:02:47.4865038Z ##[group]Run actions/checkout@v4
+2027-01-02T19:02:47.4865927Z with:
+2027-01-02T19:02:47.4866348Z   persist-credentials: false
+2027-01-02T19:02:47.4867006Z   repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:02:47.4869529Z   token: ***
+2027-01-02T19:02:47.4869916Z   ssh-strict: true
+2027-01-02T19:02:47.4870312Z   ssh-user: git
+2027-01-02T19:02:47.4870750Z   clean: true
+2027-01-02T19:02:47.4871152Z   sparse-checkout-cone-mode: true
+2027-01-02T19:02:47.4871613Z   fetch-depth: 1
+2027-01-02T19:02:47.4871996Z   fetch-tags: false
+2027-01-02T19:02:47.4872381Z   show-progress: true
+2027-01-02T19:02:47.4872797Z   lfs: false
+2027-01-02T19:02:47.4873207Z   submodules: false
+2027-01-02T19:02:47.4873628Z   set-safe-directory: true
+2027-01-02T19:02:47.4874056Z   allow-unsafe-pr-checkout: false
+2027-01-02T19:02:47.4874627Z ##[endgroup]
+2027-01-02T19:02:47.5600822Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:02:47.5602495Z ##[group]Getting Git version info
+2027-01-02T19:02:47.5603131Z Working directory is '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:02:47.5604409Z [command]/usr/bin/git version
+2027-01-02T19:02:47.5620933Z git version 2.56.1
+2027-01-02T19:02:47.5636012Z ##[endgroup]
+2027-01-02T19:02:47.5649517Z Temporarily overriding HOME='/home/runner/work/_temp/dd5c6676-a712-456f-bd0d-a795372fa607' before making global git config changes
+2027-01-02T19:02:47.5650565Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:02:47.5653439Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:02:47.6063592Z Deleting the contents of '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:02:47.6068064Z ##[group]Initializing the repository
+2027-01-02T19:02:47.6077414Z [command]/usr/bin/git init /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:02:47.7154922Z hint: Using 'master' as the name for the initial branch. This default branch name
+2027-01-02T19:02:47.7155891Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2027-01-02T19:02:47.7157037Z hint: to use in all of your new repositories, which will suppress this warning,
+2027-01-02T19:02:47.7157600Z hint: call:
+2027-01-02T19:02:47.7157971Z hint:
+2027-01-02T19:02:47.7158497Z hint: 	git config --global init.defaultBranch <name>
+2027-01-02T19:02:47.7158961Z hint:
+2027-01-02T19:02:47.7159468Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2027-01-02T19:02:47.7160138Z hint: 'development'. The just-created branch can be renamed via this command:
+2027-01-02T19:02:47.7160656Z hint:
+2027-01-02T19:02:47.7161049Z hint: 	git branch -m <name>
+2027-01-02T19:02:47.7161443Z hint:
+2027-01-02T19:02:47.7161919Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2027-01-02T19:02:47.7174680Z Initialized empty Git repository in /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
+2027-01-02T19:02:47.7183142Z [command]/usr/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:02:47.7239099Z ##[endgroup]
+2027-01-02T19:02:47.7242456Z ##[group]Disabling automatic garbage collection
+2027-01-02T19:02:47.7243371Z [command]/usr/bin/git config --local gc.auto 0
+2027-01-02T19:02:47.7262728Z ##[endgroup]
+2027-01-02T19:02:47.7263614Z ##[group]Setting up auth
+2027-01-02T19:02:47.7267965Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:02:47.7288887Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:02:48.0343273Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:02:48.0366423Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:02:48.0539400Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:02:48.0560346Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:02:48.0734461Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2027-01-02T19:02:48.0757851Z ##[endgroup]
+2027-01-02T19:02:48.0758472Z ##[group]Fetching the repository
+2027-01-02T19:02:48.0763298Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
+2027-01-02T19:02:48.3652171Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:02:48.3652825Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
+2027-01-02T19:02:48.3662223Z ##[endgroup]
+2027-01-02T19:02:48.3662881Z ##[group]Determining the checkout info
+2027-01-02T19:02:48.3663431Z ##[endgroup]
+2027-01-02T19:02:48.3664993Z [command]/usr/bin/git sparse-checkout disable
+2027-01-02T19:02:48.3712138Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2027-01-02T19:02:48.3731761Z ##[group]Checking out the ref
+2027-01-02T19:02:48.3734887Z [command]/usr/bin/git checkout --progress --force -B next refs/remotes/origin/next
+2027-01-02T19:02:48.3809987Z Switched to a new branch 'next'
+2027-01-02T19:02:48.3817755Z branch 'next' set up to track 'origin/next'.
+2027-01-02T19:02:48.3821057Z ##[endgroup]
+2027-01-02T19:02:48.3858013Z [command]/usr/bin/git log -1 --format=%H
+2027-01-02T19:02:48.3873358Z 47ad85808b5b08dc897ac8950c231d144a3f9915
+2027-01-02T19:02:48.3879969Z ##[group]Removing auth
+2027-01-02T19:02:48.3882636Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:02:48.3901957Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:02:48.4080441Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:02:48.4094907Z http.https://github.com/.extraheader
+2027-01-02T19:02:48.4099642Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-02T19:02:48.4119457Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:02:48.4285105Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:02:48.4305018Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:02:48.4466355Z ##[endgroup]
+2027-01-02T19:02:48.4608252Z ##[group]Run python3 tools/plan.py >> "$GITHUB_OUTPUT"
+2027-01-02T19:02:48.4608748Z [36;1mpython3 tools/plan.py >> "$GITHUB_OUTPUT"[0m
+2027-01-02T19:02:48.7832804Z shell: /usr/bin/bash -e {0}
+2027-01-02T19:02:48.7833146Z env:
+2027-01-02T19:02:48.7833380Z   ONLY: 
+2027-01-02T19:02:48.7833644Z ##[endgroup]
+2027-01-02T19:02:48.8200469Z Post job cleanup.
+2027-01-02T19:02:48.8836449Z [command]/usr/bin/git version
+2027-01-02T19:02:48.8856737Z git version 2.56.1
+2027-01-02T19:02:48.8880847Z Temporarily overriding HOME='/home/runner/work/_temp/3765f41c-0fb1-491c-b3d0-86d6a722bf98' before making global git config changes
+2027-01-02T19:02:48.8882444Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:02:48.8883813Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:02:48.8911124Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:02:48.8932863Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:02:48.9113214Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:02:48.9150658Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:02:48.9319885Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:02:48.9347516Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:02:48.9632015Z Evaluate and set job outputs
+2027-01-02T19:02:48.9638467Z Set output 'ios'
+2027-01-02T19:02:48.9640682Z Set output 'android'
+2027-01-02T19:02:48.9641438Z Cleaning up orphan processes
+2027-01-02T19:02:48.9893829Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

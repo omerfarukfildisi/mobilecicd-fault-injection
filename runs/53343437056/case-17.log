@@ -1,0 +1,151 @@
+﻿2027-01-02T19:19:08.1503170Z Current runner version: '2.338.2'
+2027-01-02T19:19:08.1547930Z ##[group]Runner Image Provisioner
+2027-01-02T19:19:08.1548590Z Hosted Compute Agent
+2027-01-02T19:19:08.1548960Z Version: 20261207.648
+2027-01-02T19:19:08.1549380Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2027-01-02T19:19:08.1549890Z Build Date: 2026-12-07T12:11:09Z
+2027-01-02T19:19:08.1550330Z Worker ID: {1886d2f1-e9e2-41cf-beec-e8cfc49dd383}
+2027-01-02T19:19:08.1550840Z Region: westus
+2027-01-02T19:19:08.1551230Z Cloud: MacCloud
+2027-01-02T19:19:08.1551580Z ##[endgroup]
+2027-01-02T19:19:08.1552540Z ##[group]Operating System
+2027-01-02T19:19:08.1552920Z macOS
+2027-01-02T19:19:08.1553240Z 15.8.3
+2027-01-02T19:19:08.1553550Z 24H241
+2027-01-02T19:19:08.1554310Z ##[endgroup]
+2027-01-02T19:19:08.1554660Z ##[group]Runner Image
+2027-01-02T19:19:08.1555070Z Image: macos-15-arm64
+2027-01-02T19:19:08.1555470Z Version: 20261215.0602.1
+2027-01-02T19:19:08.1556460Z Included Software: https://github.com/actions/runner-images/blob/macos-15-arm64/20261215.0602/images/macos/macos-15-arm64-Readme.md
+2027-01-02T19:19:08.1557590Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-15-arm64%2F20261215.0602
+2027-01-02T19:19:08.1558290Z ##[endgroup]
+2027-01-02T19:19:08.1559060Z ##[group]GITHUB_TOKEN Permissions
+2027-01-02T19:19:08.1560550Z Contents: read
+2027-01-02T19:19:08.1560930Z Metadata: read
+2027-01-02T19:19:08.1561290Z ##[endgroup]
+2027-01-02T19:19:08.1562830Z Secret source: Actions
+2027-01-02T19:19:08.1563560Z Cache mode: write
+2027-01-02T19:19:08.1564040Z Prepare workflow directory
+2027-01-02T19:19:08.1869930Z Prepare all required actions
+2027-01-02T19:19:08.1923950Z Getting action download info
+2027-01-02T19:19:08.7404700Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2027-01-02T19:19:09.3400640Z Complete job name: case-17
+2027-01-02T19:19:09.4525430Z ##[group]Run actions/checkout@v4
+2027-01-02T19:19:09.4526120Z with:
+2027-01-02T19:19:09.4526470Z   persist-credentials: false
+2027-01-02T19:19:09.4526940Z   repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:19:09.4529710Z   token: ***
+2027-01-02T19:19:09.4530120Z   ssh-strict: true
+2027-01-02T19:19:09.4530440Z   ssh-user: git
+2027-01-02T19:19:09.4530760Z   clean: true
+2027-01-02T19:19:09.4531090Z   sparse-checkout-cone-mode: true
+2027-01-02T19:19:09.4531480Z   fetch-depth: 1
+2027-01-02T19:19:09.4531800Z   fetch-tags: false
+2027-01-02T19:19:09.4532130Z   show-progress: true
+2027-01-02T19:19:09.4532460Z   lfs: false
+2027-01-02T19:19:09.4532800Z   submodules: false
+2027-01-02T19:19:09.4533150Z   set-safe-directory: true
+2027-01-02T19:19:09.4533520Z   allow-unsafe-pr-checkout: false
+2027-01-02T19:19:09.4534080Z ##[endgroup]
+2027-01-02T19:19:10.0025050Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:19:10.0027600Z ##[group]Getting Git version info
+2027-01-02T19:19:10.0028360Z Working directory is '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:19:10.0029500Z [command]/opt/homebrew/bin/git version
+2027-01-02T19:19:10.0374480Z git version 2.56.1
+2027-01-02T19:19:10.0400200Z ##[endgroup]
+2027-01-02T19:19:10.0413770Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/b68e1ffc-4d83-407c-bb72-f608e0c7cd71/.gitconfig'
+2027-01-02T19:19:10.0420850Z Temporarily overriding HOME='/Users/runner/work/_temp/b68e1ffc-4d83-407c-bb72-f608e0c7cd71' before making global git config changes
+2027-01-02T19:19:10.0422070Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:19:10.0429160Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:19:10.0552780Z Deleting the contents of '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:19:10.0559220Z ##[group]Initializing the repository
+2027-01-02T19:19:10.0561210Z [command]/opt/homebrew/bin/git init /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:19:10.0829440Z hint: Using 'master' as the name for the initial branch. This default branch name
+2027-01-02T19:19:10.0833070Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2027-01-02T19:19:10.0835230Z hint: to use in all of your new repositories, which will suppress this warning,
+2027-01-02T19:19:10.0836190Z hint: call:
+2027-01-02T19:19:10.0836630Z hint:
+2027-01-02T19:19:10.0837120Z hint: 	git config --global init.defaultBranch <name>
+2027-01-02T19:19:10.0837750Z hint:
+2027-01-02T19:19:10.0838270Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2027-01-02T19:19:10.0839080Z hint: 'development'. The just-created branch can be renamed via this command:
+2027-01-02T19:19:10.0839720Z hint:
+2027-01-02T19:19:10.0840090Z hint: 	git branch -m <name>
+2027-01-02T19:19:10.0840550Z hint:
+2027-01-02T19:19:10.0841080Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2027-01-02T19:19:10.0842210Z Initialized empty Git repository in /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
+2027-01-02T19:19:10.0844760Z [command]/opt/homebrew/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:19:10.0945410Z ##[endgroup]
+2027-01-02T19:19:10.0947600Z ##[group]Disabling automatic garbage collection
+2027-01-02T19:19:10.0949510Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+2027-01-02T19:19:10.1026830Z ##[endgroup]
+2027-01-02T19:19:10.1037070Z ##[group]Setting up auth
+2027-01-02T19:19:10.1045020Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:19:10.1123170Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:19:10.3736510Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:19:10.3823540Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:19:10.5790740Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:19:10.5830420Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:19:10.6861740Z [command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2027-01-02T19:19:10.6944050Z ##[endgroup]
+2027-01-02T19:19:10.6946300Z ##[group]Fetching the repository
+2027-01-02T19:19:10.6949750Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
+2027-01-02T19:19:11.1126280Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:19:11.1154100Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
+2027-01-02T19:19:11.1795610Z ##[endgroup]
+2027-01-02T19:19:11.1902920Z ##[group]Determining the checkout info
+2027-01-02T19:19:11.2041790Z ##[endgroup]
+2027-01-02T19:19:11.2151260Z [command]/opt/homebrew/bin/git sparse-checkout disable
+2027-01-02T19:19:11.2333280Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+2027-01-02T19:19:11.2337150Z ##[group]Checking out the ref
+2027-01-02T19:19:11.2338640Z [command]/opt/homebrew/bin/git checkout --progress --force -B next refs/remotes/origin/next
+2027-01-02T19:19:11.2340870Z Switched to a new branch 'next'
+2027-01-02T19:19:11.2341810Z branch 'next' set up to track 'origin/next'.
+2027-01-02T19:19:11.2344310Z ##[endgroup]
+2027-01-02T19:19:11.2346710Z [command]/opt/homebrew/bin/git log -1 --format=%H
+2027-01-02T19:19:11.2448180Z 47ad85808b5b08dc897ac8950c231d144a3f9915
+2027-01-02T19:19:11.2469020Z ##[group]Removing auth
+2027-01-02T19:19:11.2470780Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:19:11.2550000Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:19:11.3603560Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:19:11.3709970Z http.https://github.com/.extraheader
+2027-01-02T19:19:11.4018750Z [command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-02T19:19:11.4054680Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:19:11.5249580Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:19:11.5469260Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:19:11.6375600Z ##[endgroup]
+2027-01-02T19:19:11.6596570Z ##[group]Run bash scripts/setup.sh "case-17"
+2027-01-02T19:19:11.6597690Z [36;1mbash scripts/setup.sh "case-17"[0m
+2027-01-02T19:19:11.6635350Z shell: /bin/bash -e {0}
+2027-01-02T19:19:11.6636210Z ##[endgroup]
+2027-01-02T19:19:18.6632330Z ##[group]Run bash "$RUNNER_TEMP/step.sh" 2>&1
+2027-01-02T19:19:18.6632990Z [36;1mbash "$RUNNER_TEMP/step.sh" 2>&1[0m
+2027-01-02T19:19:18.6668680Z shell: /bin/bash -e {0}
+2027-01-02T19:19:18.6668970Z ##[endgroup]
+2027-01-02T19:19:23.9016070Z Fetching https://github.com/omerfarukfildisi/fi-private-sdk.git
+2027-01-02T19:19:24.1390570Z warning: 'fi-private-sdk': skipping cache due to an error: Failed to clone repository https://github.com/omerfarukfildisi/fi-private-sdk.git:
+2027-01-02T19:19:24.1393770Z     Cloning into bare repository '/Users/runner/Library/Caches/org.swift.swiftpm/repositories/fi-private-sdk-97028c06'...
+2027-01-02T19:19:24.1396100Z     fatal: could not read Username for 'https://github.com': terminal prompts disabled
+2027-01-02T19:19:24.3271790Z Fetching https://github.com/omerfarukfildisi/fi-private-sdk.git
+2027-01-02T19:19:24.5002490Z warning: 'fi-private-sdk': skipping cache due to an error: Failed to clone repository https://github.com/omerfarukfildisi/fi-private-sdk.git:
+2027-01-02T19:19:24.5010260Z     Cloning into bare repository '/Users/runner/Library/Caches/org.swift.swiftpm/repositories/fi-private-sdk-97028c06'...
+2027-01-02T19:19:24.5028130Z     fatal: could not read Username for 'https://github.com': terminal prompts disabled
+2027-01-02T19:19:24.7054220Z error: Failed to clone repository https://github.com/omerfarukfildisi/fi-private-sdk.git:
+2027-01-02T19:19:24.7086530Z     Cloning into bare repository '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/ios/PrivateDep/.build/repositories/fi-private-sdk-97028c06'...
+2027-01-02T19:19:24.7091740Z     fatal: could not read Username for 'https://github.com': terminal prompts disabled
+2027-01-02T19:19:24.7102490Z ##[error]Process completed with exit code 1.
+2027-01-02T19:19:24.7284690Z Post job cleanup.
+2027-01-02T19:19:25.0695370Z [command]/opt/homebrew/bin/git version
+2027-01-02T19:19:25.0818180Z git version 2.56.1
+2027-01-02T19:19:25.0846950Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/b83b3485-7aae-4d87-a2ed-7917634fe24e/.gitconfig'
+2027-01-02T19:19:25.0856320Z Temporarily overriding HOME='/Users/runner/work/_temp/b83b3485-7aae-4d87-a2ed-7917634fe24e' before making global git config changes
+2027-01-02T19:19:25.0858780Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:19:25.0863090Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:19:25.0967300Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:19:25.1088840Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:19:25.2028350Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:19:25.2123730Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:19:25.3261510Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:19:25.3364260Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:19:25.4570820Z Cleaning up orphan processes
+2027-01-02T19:19:26.2110900Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,219 @@
+﻿2027-01-02T19:13:44.4483060Z Current runner version: '2.338.2'
+2027-01-02T19:13:44.4501460Z ##[group]Runner Image Provisioner
+2027-01-02T19:13:44.4502050Z Hosted Compute Agent
+2027-01-02T19:13:44.4502440Z Version: 20261207.648
+2027-01-02T19:13:44.4502860Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2027-01-02T19:13:44.4503340Z Build Date: 2026-12-07T12:11:09Z
+2027-01-02T19:13:44.4503780Z Worker ID: {48092b9b-6e99-4b3e-b270-3c1c738e332d}
+2027-01-02T19:13:44.4504250Z Region: westus
+2027-01-02T19:13:44.4504600Z Cloud: MacCloud
+2027-01-02T19:13:44.4505010Z ##[endgroup]
+2027-01-02T19:13:44.4505950Z ##[group]Operating System
+2027-01-02T19:13:44.4506350Z macOS
+2027-01-02T19:13:44.4506690Z 15.8.3
+2027-01-02T19:13:44.4507080Z 24H241
+2027-01-02T19:13:44.4507450Z ##[endgroup]
+2027-01-02T19:13:44.4507800Z ##[group]Runner Image
+2027-01-02T19:13:44.4508260Z Image: macos-15-arm64
+2027-01-02T19:13:44.4508660Z Version: 20261215.0602.1
+2027-01-02T19:13:44.4509540Z Included Software: https://github.com/actions/runner-images/blob/macos-15-arm64/20261215.0602/images/macos/macos-15-arm64-Readme.md
+2027-01-02T19:13:44.4510570Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-15-arm64%2F20261215.0602
+2027-01-02T19:13:44.4511240Z ##[endgroup]
+2027-01-02T19:13:44.4511990Z ##[group]GITHUB_TOKEN Permissions
+2027-01-02T19:13:44.4513220Z Contents: read
+2027-01-02T19:13:44.4513590Z Metadata: read
+2027-01-02T19:13:44.4513960Z ##[endgroup]
+2027-01-02T19:13:44.4515360Z Secret source: Actions
+2027-01-02T19:13:44.4515940Z Cache mode: write
+2027-01-02T19:13:44.4516400Z Prepare workflow directory
+2027-01-02T19:13:44.4863910Z Prepare all required actions
+2027-01-02T19:13:44.4969480Z Getting action download info
+2027-01-02T19:13:44.8950170Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2027-01-02T19:13:45.2249800Z Complete job name: case-10
+2027-01-02T19:13:45.2869080Z ##[group]Run actions/checkout@v4
+2027-01-02T19:13:45.2869790Z with:
+2027-01-02T19:13:45.2870130Z   persist-credentials: false
+2027-01-02T19:13:45.2870600Z   repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:13:45.2873550Z   token: ***
+2027-01-02T19:13:45.2873880Z   ssh-strict: true
+2027-01-02T19:13:45.2874200Z   ssh-user: git
+2027-01-02T19:13:45.2874530Z   clean: true
+2027-01-02T19:13:45.2874860Z   sparse-checkout-cone-mode: true
+2027-01-02T19:13:45.2875240Z   fetch-depth: 1
+2027-01-02T19:13:45.2875570Z   fetch-tags: false
+2027-01-02T19:13:45.2875900Z   show-progress: true
+2027-01-02T19:13:45.2876230Z   lfs: false
+2027-01-02T19:13:45.2876540Z   submodules: false
+2027-01-02T19:13:45.2876880Z   set-safe-directory: true
+2027-01-02T19:13:45.2877260Z   allow-unsafe-pr-checkout: false
+2027-01-02T19:13:45.2877770Z ##[endgroup]
+2027-01-02T19:13:46.1861670Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:13:46.1863340Z ##[group]Getting Git version info
+2027-01-02T19:13:46.1864460Z Working directory is '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:13:46.1865540Z [command]/opt/homebrew/bin/git version
+2027-01-02T19:13:46.2116290Z git version 2.56.1
+2027-01-02T19:13:46.2127690Z ##[endgroup]
+2027-01-02T19:13:46.2133910Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/63cadd51-2cbd-4c42-971e-f1c9ad463ece/.gitconfig'
+2027-01-02T19:13:46.2140920Z Temporarily overriding HOME='/Users/runner/work/_temp/63cadd51-2cbd-4c42-971e-f1c9ad463ece' before making global git config changes
+2027-01-02T19:13:46.2142260Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:13:46.2143450Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:13:46.2267850Z Deleting the contents of '/Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:13:46.2271930Z ##[group]Initializing the repository
+2027-01-02T19:13:46.2273930Z [command]/opt/homebrew/bin/git init /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:13:46.2486470Z hint: Using 'master' as the name for the initial branch. This default branch name
+2027-01-02T19:13:46.2488900Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2027-01-02T19:13:46.2489720Z hint: to use in all of your new repositories, which will suppress this warning,
+2027-01-02T19:13:46.2491060Z hint: call:
+2027-01-02T19:13:46.2492670Z hint:
+2027-01-02T19:13:46.2493960Z hint: 	git config --global init.defaultBranch <name>
+2027-01-02T19:13:46.2519730Z hint:
+2027-01-02T19:13:46.2520610Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2027-01-02T19:13:46.2521420Z hint: 'development'. The just-created branch can be renamed via this command:
+2027-01-02T19:13:46.2522430Z hint:
+2027-01-02T19:13:46.2524450Z hint: 	git branch -m <name>
+2027-01-02T19:13:46.2524990Z hint:
+2027-01-02T19:13:46.2525570Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2027-01-02T19:13:46.2526790Z Initialized empty Git repository in /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
+2027-01-02T19:13:46.2529000Z [command]/opt/homebrew/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:13:46.2743050Z ##[endgroup]
+2027-01-02T19:13:46.2906240Z ##[group]Disabling automatic garbage collection
+2027-01-02T19:13:46.2915610Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+2027-01-02T19:13:46.3005700Z ##[endgroup]
+2027-01-02T19:13:46.3014570Z ##[group]Setting up auth
+2027-01-02T19:13:46.3015620Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:13:46.3026570Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:13:46.5015490Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:13:46.5100710Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:13:46.6702850Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:13:46.7178250Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:13:46.8107940Z [command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2027-01-02T19:13:46.8178840Z ##[endgroup]
+2027-01-02T19:13:46.8181940Z ##[group]Fetching the repository
+2027-01-02T19:13:46.8183720Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
+2027-01-02T19:13:47.2629710Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:13:47.2630560Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
+2027-01-02T19:13:47.2636700Z ##[endgroup]
+2027-01-02T19:13:47.2638020Z ##[group]Determining the checkout info
+2027-01-02T19:13:47.2639480Z ##[endgroup]
+2027-01-02T19:13:47.2640390Z [command]/opt/homebrew/bin/git sparse-checkout disable
+2027-01-02T19:13:47.2733000Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+2027-01-02T19:13:47.2949470Z ##[group]Checking out the ref
+2027-01-02T19:13:47.2953740Z [command]/opt/homebrew/bin/git checkout --progress --force -B next refs/remotes/origin/next
+2027-01-02T19:13:47.3192260Z Switched to a new branch 'next'
+2027-01-02T19:13:47.3207290Z branch 'next' set up to track 'origin/next'.
+2027-01-02T19:13:47.3347450Z ##[endgroup]
+2027-01-02T19:13:47.3409670Z [command]/opt/homebrew/bin/git log -1 --format=%H
+2027-01-02T19:13:47.3532440Z 47ad85808b5b08dc897ac8950c231d144a3f9915
+2027-01-02T19:13:47.3548950Z ##[group]Removing auth
+2027-01-02T19:13:47.3588130Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:13:47.3623180Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:13:47.4932140Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:13:47.5143260Z http.https://github.com/.extraheader
+2027-01-02T19:13:47.5251860Z [command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-02T19:13:47.5256440Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:13:47.6722890Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:13:47.6925700Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:13:47.7976840Z ##[endgroup]
+2027-01-02T19:13:47.8397030Z ##[group]Run bash scripts/setup.sh "case-10"
+2027-01-02T19:13:47.8397460Z [36;1mbash scripts/setup.sh "case-10"[0m
+2027-01-02T19:13:47.8461390Z shell: /bin/bash -e {0}
+2027-01-02T19:13:47.8461760Z ##[endgroup]
+2027-01-02T19:13:53.7090500Z ##[group]Run bash "$RUNNER_TEMP/step.sh" 2>&1
+2027-01-02T19:13:53.7091020Z [36;1mbash "$RUNNER_TEMP/step.sh" 2>&1[0m
+2027-01-02T19:13:53.7125980Z shell: /bin/bash -e {0}
+2027-01-02T19:13:53.7126270Z ##[endgroup]
+2027-01-02T19:13:54.7672080Z [19:13:54]: [33mGet started using a Gemfile for fastlane https://docs.fastlane.tools/getting-started/ios/setup/#use-a-gemfile[0m
+2027-01-02T19:13:54.7673580Z [19:13:54]: fastlane 2.243.0 (Ruby 3.3.14, gem)
+2027-01-02T19:13:54.7674630Z [19:13:54]: [33mWARNING: Support for your Ruby version (3.3.14) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
+2027-01-02T19:13:55.5764820Z [19:13:55]: Sending anonymous analytics information
+2027-01-02T19:13:55.5766000Z [19:13:55]: Learn more at https://docs.fastlane.tools/#metrics
+2027-01-02T19:13:55.5767250Z [19:13:55]: No personal or sensitive data is sent.
+2027-01-02T19:13:55.5768440Z [19:13:55]: You can disable this by adding `opt_out_usage` at the top of your Fastfile
+2027-01-02T19:13:55.5862060Z [19:13:55]: [32m------------------------------[0m
+2027-01-02T19:13:55.5864560Z [19:13:55]: [32m--- Step: default_platform ---[0m
+2027-01-02T19:13:55.5865670Z [19:13:55]: [32m------------------------------[0m
+2027-01-02T19:13:55.5866930Z [19:13:55]: [32mDriving the lane 'ios latest_build' 🚀[0m
+2027-01-02T19:13:55.5868030Z [19:13:55]: [32m---------------------------------------[0m
+2027-01-02T19:13:55.5868970Z [19:13:55]: [32m--- Step: app_store_connect_api_key ---[0m
+2027-01-02T19:13:55.5871710Z [19:13:55]: [32m---------------------------------------[0m
+2027-01-02T19:13:55.5910730Z [19:13:55]: [32m--------------------------------------------[0m
+2027-01-02T19:13:55.5912250Z [19:13:55]: [32m--- Step: latest_testflight_build_number ---[0m
+2027-01-02T19:13:55.5913280Z [19:13:55]: [32m--------------------------------------------[0m
+2027-01-02T19:13:55.5914410Z [19:13:55]: Using existing authorization token for App Store Connect API
+2027-01-02T19:13:56.6836610Z +-------------------------------------+
+2027-01-02T19:13:56.6846050Z |            [33mLane Context[0m             |
+2027-01-02T19:13:56.6846670Z +------------------+------------------+
+2027-01-02T19:13:56.6847460Z | DEFAULT_PLATFORM | ios              |
+2027-01-02T19:13:56.6849760Z | PLATFORM_NAME    | ios              |
+2027-01-02T19:13:56.6862150Z | LANE_NAME        | ios latest_build |
+2027-01-02T19:13:56.6862810Z +------------------+------------------+
+2027-01-02T19:13:56.6870730Z [19:13:56]: [31mCalled from Fastfile at line 10[0m
+2027-01-02T19:13:56.6871200Z [19:13:56]: [31m```[0m
+2027-01-02T19:13:56.6871720Z [19:13:56]: [31m     8:	      key_filepath: ENV["FI_ASC_KEY_PATH"][0m
+2027-01-02T19:13:56.6872090Z [19:13:56]: [31m     9:	    )[0m
+2027-01-02T19:13:56.6872580Z [19:13:56]: [31m => 10:	    latest_testflight_build_number(app_identifier: "com.example.fi.app")[0m
+2027-01-02T19:13:56.6876120Z [19:13:56]: [31m    11:	  end[0m
+2027-01-02T19:13:56.6876530Z [19:13:56]: [31m    12:	end[0m
+2027-01-02T19:13:56.6876950Z [19:13:56]: [31m```[0m
+2027-01-02T19:13:56.6896930Z 
+2027-01-02T19:13:56.6939660Z +-----------------------------------------------------+
+2027-01-02T19:13:56.6940380Z |                  [32mfastlane summary[0m                   |
+2027-01-02T19:13:56.6940860Z +------+--------------------------------+-------------+
+2027-01-02T19:13:56.6941360Z | Step | Action                         | Time (in s) |
+2027-01-02T19:13:56.6941680Z +------+--------------------------------+-------------+
+2027-01-02T19:13:56.6942070Z | 1    | default_platform               | 0           |
+2027-01-02T19:13:56.6942620Z | 2    | app_store_connect_api_key      | 0           |
+2027-01-02T19:13:56.6943110Z | 💥   | [31mlatest_testflight_build_number[0m | 1           |
+2027-01-02T19:13:56.6943550Z +------+--------------------------------+-------------+
+2027-01-02T19:13:56.6943770Z 
+2027-01-02T19:13:56.6944220Z [19:13:56]: [31mfastlane finished with errors[0m
+2027-01-02T19:13:56.6983310Z 
+2027-01-02T19:13:56.7008630Z Looking for related GitHub issues on fastlane/fastlane...
+2027-01-02T19:13:56.7009250Z 
+2027-01-02T19:13:56.8819700Z [31m
+2027-01-02T19:13:56.8820070Z [!] The request could not be completed because:
+2027-01-02T19:13:56.8821240Z 	Authentication credentials are missing or invalid. - Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens[0m
+2027-01-02T19:13:57.0768500Z 
+2027-01-02T19:13:57.0769520Z #######################################################################
+2027-01-02T19:13:57.0770400Z # fastlane 2.243.1 is available. You are on 2.243.0.
+2027-01-02T19:13:57.0771070Z # You should use the latest version.
+2027-01-02T19:13:57.0771670Z # Please update using `gem install fastlane`.
+2027-01-02T19:13:57.0772510Z #######################################################################
+2027-01-02T19:13:57.2219020Z 
+2027-01-02T19:13:57.2223470Z [32m2.243.1 Improvements[0m
+2027-01-02T19:13:57.2226820Z * [precheck] fix submitting for review despite a blocking violation (#30934) via jinwovo (@jinwovo)
+2027-01-02T19:13:57.2230490Z * [fastlane_core] Keep altool platform when retrying after app-specific password prompt (#30897) via Sanket Patel (@sanketpatel32)
+2027-01-02T19:13:57.2233830Z * [ci] test Ruby 4.1 (#30942) via Jerome Lacoste (@lacostej)
+2027-01-02T19:13:57.2236400Z * Bump SonicGarden/rspec-report-action from 9.0.0 to 10.0.0 (#30930) via dependabot[bot] (@dependabot[bot])
+2027-01-02T19:13:57.2240140Z * [fastlane_core] transporter: remove the API key file after verify, as upload does (#30915) via Jerome Lacoste (@lacostej)
+2027-01-02T19:13:57.2244280Z * [deliver] let sync_screenshots retry a screenshot whose upload failed (#30918) via Haluk Demirhan (@ohalukdemirhan)
+2027-01-02T19:13:57.2249560Z * [spaceship] read a profile's expiry date as a Time from the Xcode API (#30917) via Haluk Demirhan (@ohalukdemirhan)
+2027-01-02T19:13:57.2253250Z * [deliver] download_metadata: fail clearly when the platform has no version (#30899) via Roman Vasilyev (@theromis)
+2027-01-02T19:13:57.2257280Z * [pilot] compose decomposed accents in the changelog before sending it (#30904) via Haluk Demirhan (@ohalukdemirhan)
+2027-01-02T19:13:57.2260750Z * [ci] fix: run doc generation on mac (#30910) via Connor Tumbleson (@iBotPeaches)
+2027-01-02T19:13:57.2263560Z * [ci] fix: harden plugin_scores template (#30909) via Connor Tumbleson (@iBotPeaches)
+2027-01-02T19:13:57.2268400Z * Bump gradle/actions/wrapper-validation from 6.4.1 to 6.5.0 (#30905) via dependabot[bot] (@dependabot[bot])
+2027-01-02T19:13:57.2271290Z * Bump github/codeql-action/upload-sarif from 4.39.5 to 4.39.7 (#30906) via dependabot[bot] (@dependabot[bot])
+2027-01-02T19:13:57.2274270Z * [spaceship] wait for an app preview to finish processing before setting its frame time code (#30895) via Tim Morgan (@RISCfuture)
+2027-01-02T19:13:57.2276790Z * [docs] correct broken code samples (#30903) via Connor Tumbleson (@iBotPeaches)
+2027-01-02T19:13:57.2279260Z * [ci] chore: allow part 3 to survive a 4xx error on a plugin pull (#30902) via Connor Tumbleson (@iBotPeaches)
+2027-01-02T19:13:57.2281550Z * chore: improve logging for docs (part 3 ci) job (#30854) via Connor Tumbleson (@iBotPeaches)
+2027-01-02T19:13:57.2282840Z 
+2027-01-02T19:13:57.2283800Z [32mPlease update using `gem install fastlane`[0m
+2027-01-02T19:13:57.3503730Z [19:13:57]: [33mWARNING: Support for your Ruby version (3.3.14) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
+2027-01-02T19:13:57.3637130Z ##[error]Process completed with exit code 1.
+2027-01-02T19:13:57.3750280Z Post job cleanup.
+2027-01-02T19:13:57.4908020Z [command]/opt/homebrew/bin/git version
+2027-01-02T19:13:57.4990960Z git version 2.56.1
+2027-01-02T19:13:57.5011980Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/aebd3951-cc83-45d6-a30d-9ec037be6449/.gitconfig'
+2027-01-02T19:13:57.5021300Z Temporarily overriding HOME='/Users/runner/work/_temp/aebd3951-cc83-45d6-a30d-9ec037be6449' before making global git config changes
+2027-01-02T19:13:57.5022340Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:13:57.5025970Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:13:57.5108720Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:13:57.5176430Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:13:57.5977990Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:13:57.6034530Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:13:57.6761690Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:13:57.6838300Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:13:57.7950800Z Cleaning up orphan processes
+2027-01-02T19:13:58.3366230Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
