@@ -3,107 +3,22 @@
   "run_id": "53343437056",
   "jobs": [
     {
-      "id": 165215700662,
-      "name": "case-12",
+      "id": 165216323388,
+      "name": "case-17",
       "status": "completed",
-      "conclusion": "success",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:40:41Z",
-      "completed_at": "2027-01-02T19:41:15Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Previous stage",
-          "status": "completed",
-          "conclusion": "skipped"
-        },
-        {
-          "number": 5,
-          "name": "Build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 10,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-12.log"
+      "conclusion": "cancelled",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:42:16Z",
+      "completed_at": "2027-01-02T19:57:16Z",
+      "steps": [],
+      "log": null
     },
     {
-      "id": 165215701061,
-      "name": "Plan",
-      "status": "completed",
-      "conclusion": "success",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:02:45Z",
-      "completed_at": "2027-01-02T19:02:50Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Build the matrices",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 6,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 7,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "plan.log"
-    },
-    {
-      "id": 165215701551,
+      "id": 165216323800,
       "name": "case-04",
       "status": "completed",
       "conclusion": "success",
-      "run_attempt": 3,
+      "run_attempt": 4,
       "started_at": "2027-01-02T19:02:52Z",
       "completed_at": "2027-01-02T19:03:48Z",
       "steps": [
@@ -171,13 +86,13 @@
       "log": "case-04.log"
     },
     {
-      "id": 165215701813,
-      "name": "case-10",
+      "id": 165216324245,
+      "name": "Plan",
       "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:29:27Z",
-      "completed_at": "2027-01-02T19:29:44Z",
+      "conclusion": "success",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:02:45Z",
+      "completed_at": "2027-01-02T19:02:50Z",
       "steps": [
         {
           "number": 1,
@@ -193,313 +108,31 @@
         },
         {
           "number": 3,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Previous stage",
-          "status": "completed",
-          "conclusion": "skipped"
-        },
-        {
-          "number": 5,
-          "name": "TestFlight Check",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-10.log"
-    },
-    {
-      "id": 165215702038,
-      "name": "case-06",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:24:26Z",
-      "completed_at": "2027-01-02T19:25:08Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 5,
-          "name": "Set up project",
+          "name": "Build the matrices",
           "status": "completed",
           "conclusion": "success"
         },
         {
           "number": 6,
-          "name": "Play Store Check",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Post Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 12,
           "name": "Post Run actions/checkout@v4",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "number": 13,
+          "number": 7,
           "name": "Complete job",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "log": "case-06.log"
+      "log": "plan.log"
     },
     {
-      "id": 165215702045,
-      "name": "case-07",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:25:18Z",
-      "completed_at": "2027-01-02T19:25:32Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Previous stage",
-          "status": "completed",
-          "conclusion": "skipped"
-        },
-        {
-          "number": 5,
-          "name": "Install Certificate",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-07.log"
-    },
-    {
-      "id": 165215702059,
-      "name": "case-05",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:24:40Z",
-      "completed_at": "2027-01-02T19:25:31Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 5,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 6,
-          "name": "Build",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Post Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 12,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 13,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-05.log"
-    },
-    {
-      "id": 165215702328,
-      "name": "case-16",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:24:25Z",
-      "completed_at": "2027-01-02T19:24:36Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 5,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 6,
-          "name": "Push Version Bump",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Post Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 12,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 13,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-16.log"
-    },
-    {
-      "id": 165215702349,
+      "id": 165216324566,
       "name": "case-15",
       "status": "completed",
       "conclusion": "failure",
-      "run_attempt": 3,
+      "run_attempt": 4,
       "started_at": "2027-01-02T19:24:26Z",
       "completed_at": "2027-01-02T19:25:46Z",
       "steps": [
@@ -567,96 +200,13 @@
       "log": "case-15.log"
     },
     {
-      "id": 165215702375,
-      "name": "case-14",
+      "id": 165216324641,
+      "name": "case-10",
       "status": "completed",
       "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:24:25Z",
-      "completed_at": "2027-01-02T19:25:30Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 5,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 6,
-          "name": "Assemble Release",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Post Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 12,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 13,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-14.log"
-    },
-    {
-      "id": 165215702570,
-      "name": "case-17",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:40:38Z",
-      "completed_at": "2027-01-02T19:39:24Z",
-      "steps": [],
-      "log": null
-    },
-    {
-      "id": 165215736730,
-      "name": "case-11",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:24:28Z",
-      "completed_at": "2027-01-02T19:24:53Z",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:29:27Z",
+      "completed_at": "2027-01-02T19:29:44Z",
       "steps": [
         {
           "number": 1,
@@ -684,7 +234,7 @@
         },
         {
           "number": 5,
-          "name": "Archive",
+          "name": "TestFlight Check",
           "status": "completed",
           "conclusion": "failure"
         },
@@ -701,86 +251,14 @@
           "conclusion": "success"
         }
       ],
-      "log": "case-11.log"
+      "log": "case-10.log"
     },
     {
-      "id": 165215738696,
-      "name": "case-01",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:24:25Z",
-      "completed_at": "2027-01-02T19:25:34Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 5,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 6,
-          "name": "Assemble Release",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run gradle/actions/setup-gradle@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Post Run actions/setup-java@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 12,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 13,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-01.log"
-    },
-    {
-      "id": 165215743510,
+      "id": 165216324654,
       "name": "case-09",
       "status": "completed",
       "conclusion": "failure",
-      "run_attempt": 3,
+      "run_attempt": 4,
       "started_at": "2027-01-02T19:24:26Z",
       "completed_at": "2027-01-02T19:25:44Z",
       "steps": [
@@ -848,22 +326,652 @@
       "log": "case-09.log"
     },
     {
-      "id": 165215749508,
+      "id": 165216324667,
+      "name": "case-05",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:24:40Z",
+      "completed_at": "2027-01-02T19:25:31Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-05.log"
+    },
+    {
+      "id": 165216324799,
+      "name": "case-11",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:24:28Z",
+      "completed_at": "2027-01-02T19:24:53Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Previous stage",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 5,
+          "name": "Archive",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-11.log"
+    },
+    {
+      "id": 165216324811,
+      "name": "case-16",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:24:25Z",
+      "completed_at": "2027-01-02T19:24:36Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Push Version Bump",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-16.log"
+    },
+    {
+      "id": 165216325038,
+      "name": "case-12",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:40:41Z",
+      "completed_at": "2027-01-02T19:41:15Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Previous stage",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 5,
+          "name": "Build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-12.log"
+    },
+    {
+      "id": 165216325186,
+      "name": "case-14",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:24:25Z",
+      "completed_at": "2027-01-02T19:25:30Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Assemble Release",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-14.log"
+    },
+    {
+      "id": 165216325223,
+      "name": "case-13",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:25:35Z",
+      "completed_at": "2027-01-02T19:25:55Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Previous stage",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 5,
+          "name": "Archive",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-13.log"
+    },
+    {
+      "id": 165216325797,
+      "name": "case-06",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:24:26Z",
+      "completed_at": "2027-01-02T19:25:08Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Play Store Check",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-06.log"
+    },
+    {
+      "id": 165216357929,
       "name": "case-02",
       "status": "completed",
       "conclusion": "cancelled",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:40:45Z",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:42:21Z",
       "completed_at": "2027-01-02T19:39:24Z",
       "steps": [],
       "log": null
     },
     {
-      "id": 165215753799,
+      "id": 165216359316,
+      "name": "case-01",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:24:25Z",
+      "completed_at": "2027-01-02T19:25:34Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Assemble Release",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-01.log"
+    },
+    {
+      "id": 165216365492,
+      "name": "case-07",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:25:18Z",
+      "completed_at": "2027-01-02T19:25:32Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Previous stage",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 5,
+          "name": "Install Certificate",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-07.log"
+    },
+    {
+      "id": 165216379076,
+      "name": "case-08",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 4,
+      "started_at": "2027-01-02T19:24:56Z",
+      "completed_at": "2027-01-02T19:25:15Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Set up project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Previous stage",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 5,
+          "name": "Resolve Packages",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "log": "case-08.log"
+    },
+    {
+      "id": 165216381439,
       "name": "case-03",
       "status": "completed",
       "conclusion": "failure",
-      "run_attempt": 3,
+      "run_attempt": 4,
       "started_at": "2027-01-02T19:24:26Z",
       "completed_at": "2027-01-02T19:25:37Z",
       "steps": [
@@ -929,114 +1037,6 @@
         }
       ],
       "log": "case-03.log"
-    },
-    {
-      "id": 165215757015,
-      "name": "case-13",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:25:35Z",
-      "completed_at": "2027-01-02T19:25:55Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Previous stage",
-          "status": "completed",
-          "conclusion": "skipped"
-        },
-        {
-          "number": 5,
-          "name": "Archive",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-13.log"
-    },
-    {
-      "id": 165215759473,
-      "name": "case-08",
-      "status": "completed",
-      "conclusion": "failure",
-      "run_attempt": 3,
-      "started_at": "2027-01-02T19:24:56Z",
-      "completed_at": "2027-01-02T19:25:15Z",
-      "steps": [
-        {
-          "number": 1,
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 2,
-          "name": "Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 3,
-          "name": "Set up project",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 4,
-          "name": "Previous stage",
-          "status": "completed",
-          "conclusion": "skipped"
-        },
-        {
-          "number": 5,
-          "name": "Resolve Packages",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "number": 10,
-          "name": "Post Run actions/checkout@v4",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "number": 11,
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "log": "case-08.log"
     }
   ]
 }
