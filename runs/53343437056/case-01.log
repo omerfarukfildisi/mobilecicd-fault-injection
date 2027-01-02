@@ -1,319 +1,319 @@
-﻿2027-01-02T19:03:08.4932061Z Current runner version: '2.338.2'
-2027-01-02T19:03:08.4950144Z ##[group]Runner Image Provisioner
-2027-01-02T19:03:08.4950851Z Hosted Compute Agent
-2027-01-02T19:03:08.4951303Z Version: 20261207.648
-2027-01-02T19:03:08.4951793Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
-2027-01-02T19:03:08.4952333Z Build Date: 2026-12-07T12:11:09Z
-2027-01-02T19:03:08.4952831Z Worker ID: {44982aef-2c46-42ba-9a85-8be6a57ffa30}
-2027-01-02T19:03:08.4953362Z Region: us-west-2
-2027-01-02T19:03:08.4953760Z Cloud: AWS
-2027-01-02T19:03:08.4954163Z ##[endgroup]
-2027-01-02T19:03:08.4955101Z ##[group]Operating System
-2027-01-02T19:03:08.4955545Z Ubuntu
-2027-01-02T19:03:08.4955962Z 26.04.1
-2027-01-02T19:03:08.4956308Z LTS
-2027-01-02T19:03:08.4956708Z ##[endgroup]
-2027-01-02T19:03:08.4957093Z ##[group]Runner Image
-2027-01-02T19:03:08.4957512Z Image: ubuntu-26.04
-2027-01-02T19:03:08.4957941Z Version: 20261214.36.1
-2027-01-02T19:03:08.4958824Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
-2027-01-02T19:03:08.4960089Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
-2027-01-02T19:03:08.4960763Z ##[endgroup]
-2027-01-02T19:03:08.4961573Z ##[group]GITHUB_TOKEN Permissions
-2027-01-02T19:03:08.4963143Z Contents: read
-2027-01-02T19:03:08.4963552Z Metadata: read
-2027-01-02T19:03:08.4963934Z ##[endgroup]
-2027-01-02T19:03:08.4965384Z Secret source: Actions
-2027-01-02T19:03:08.4965998Z Cache mode: write
-2027-01-02T19:03:08.4966830Z Prepare workflow directory
-2027-01-02T19:03:08.5192352Z Prepare all required actions
-2027-01-02T19:03:08.5243260Z Getting action download info
-2027-01-02T19:03:08.9480428Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
-2027-01-02T19:03:10.1101213Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
-2027-01-02T19:03:10.4683014Z Download action repository 'gradle/actions@v4' (SHA:ed408507eac070d1f99cc633dbcf757c94c7933a)
-2027-01-02T19:03:11.2693589Z Complete job name: case-01
-2027-01-02T19:03:11.3241538Z ##[group]Run actions/checkout@v4
-2027-01-02T19:03:11.3242096Z with:
-2027-01-02T19:03:11.3242375Z   persist-credentials: false
-2027-01-02T19:03:11.3242724Z   repository: omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:03:11.3244902Z   token: ***
-2027-01-02T19:03:11.3245165Z   ssh-strict: true
-2027-01-02T19:03:11.3245438Z   ssh-user: git
-2027-01-02T19:03:11.3245727Z   clean: true
-2027-01-02T19:03:11.3246001Z   sparse-checkout-cone-mode: true
-2027-01-02T19:03:11.3246336Z   fetch-depth: 1
-2027-01-02T19:03:11.3246604Z   fetch-tags: false
-2027-01-02T19:03:11.3246880Z   show-progress: true
-2027-01-02T19:03:11.3247153Z   lfs: false
-2027-01-02T19:03:11.3247401Z   submodules: false
-2027-01-02T19:03:11.3247695Z   set-safe-directory: true
-2027-01-02T19:03:11.3247993Z   allow-unsafe-pr-checkout: false
-2027-01-02T19:03:11.3248369Z ##[endgroup]
-2027-01-02T19:03:11.4021427Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:03:11.4023227Z ##[group]Getting Git version info
-2027-01-02T19:03:11.4023794Z Working directory is '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
-2027-01-02T19:03:11.4024531Z [command]/usr/bin/git version
-2027-01-02T19:03:11.4030721Z git version 2.56.1
-2027-01-02T19:03:11.4056421Z ##[endgroup]
-2027-01-02T19:03:11.4064025Z Temporarily overriding HOME='/home/runner/work/_temp/939e11f8-5e6a-4c61-a186-d7879d6bb377' before making global git config changes
-2027-01-02T19:03:11.4065376Z Adding repository directory to the temporary git global config as a safe directory
-2027-01-02T19:03:11.4067103Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
-2027-01-02T19:03:11.4480567Z Deleting the contents of '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
-2027-01-02T19:03:11.4484311Z ##[group]Initializing the repository
-2027-01-02T19:03:11.4488840Z [command]/usr/bin/git init /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
-2027-01-02T19:03:11.5510331Z hint: Using 'master' as the name for the initial branch. This default branch name
-2027-01-02T19:03:11.5511173Z hint: will change to "main" in Git 3.0. To configure the initial branch name
-2027-01-02T19:03:11.5511670Z hint: to use in all of your new repositories, which will suppress this warning,
-2027-01-02T19:03:11.5512049Z hint: call:
-2027-01-02T19:03:11.5512347Z hint:
-2027-01-02T19:03:11.5512709Z hint: 	git config --global init.defaultBranch <name>
-2027-01-02T19:03:11.5513039Z hint:
-2027-01-02T19:03:11.5513378Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-2027-01-02T19:03:11.5513838Z hint: 'development'. The just-created branch can be renamed via this command:
-2027-01-02T19:03:11.5514297Z hint:
-2027-01-02T19:03:11.5514558Z hint: 	git branch -m <name>
-2027-01-02T19:03:11.5514832Z hint:
-2027-01-02T19:03:11.5515186Z hint: Disable this message with "git config set advice.defaultBranchName false"
-2027-01-02T19:03:11.5548252Z Initialized empty Git repository in /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
-2027-01-02T19:03:11.5551534Z [command]/usr/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:03:11.5619510Z ##[endgroup]
-2027-01-02T19:03:11.5620771Z ##[group]Disabling automatic garbage collection
-2027-01-02T19:03:11.5623886Z [command]/usr/bin/git config --local gc.auto 0
-2027-01-02T19:03:11.5647075Z ##[endgroup]
-2027-01-02T19:03:11.5647649Z ##[group]Setting up auth
-2027-01-02T19:03:11.5652678Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-2027-01-02T19:03:11.5676581Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-2027-01-02T19:03:11.8747685Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-2027-01-02T19:03:11.8771252Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-2027-01-02T19:03:11.8950977Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2027-01-02T19:03:11.8973543Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2027-01-02T19:03:11.9147175Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
-2027-01-02T19:03:11.9171883Z ##[endgroup]
-2027-01-02T19:03:11.9172488Z ##[group]Fetching the repository
-2027-01-02T19:03:11.9177234Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
-2027-01-02T19:03:12.3266430Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:03:12.3282947Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
-2027-01-02T19:03:12.3284687Z ##[endgroup]
-2027-01-02T19:03:12.3285186Z ##[group]Determining the checkout info
-2027-01-02T19:03:12.3286130Z ##[endgroup]
-2027-01-02T19:03:12.3286612Z [command]/usr/bin/git sparse-checkout disable
-2027-01-02T19:03:12.3338998Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
-2027-01-02T19:03:12.3360437Z ##[group]Checking out the ref
-2027-01-02T19:03:12.3363432Z [command]/usr/bin/git checkout --progress --force -B next refs/remotes/origin/next
-2027-01-02T19:03:12.3459193Z Switched to a new branch 'next'
-2027-01-02T19:03:12.3469508Z branch 'next' set up to track 'origin/next'.
-2027-01-02T19:03:12.3472787Z ##[endgroup]
-2027-01-02T19:03:12.3514322Z [command]/usr/bin/git log -1 --format=%H
-2027-01-02T19:03:12.3530210Z 47ad85808b5b08dc897ac8950c231d144a3f9915
-2027-01-02T19:03:12.3535852Z ##[group]Removing auth
-2027-01-02T19:03:12.3537964Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-2027-01-02T19:03:12.3558539Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-2027-01-02T19:03:12.3736531Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-2027-01-02T19:03:12.3751293Z http.https://github.com/.extraheader
-2027-01-02T19:03:12.3755310Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
-2027-01-02T19:03:12.3774559Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-2027-01-02T19:03:12.3941873Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2027-01-02T19:03:12.3969222Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2027-01-02T19:03:12.4147091Z ##[endgroup]
-2027-01-02T19:03:12.4334627Z ##[group]Run actions/setup-java@v4
-2027-01-02T19:03:12.4334844Z with:
-2027-01-02T19:03:12.4335010Z   distribution: temurin
-2027-01-02T19:03:12.4335176Z   java-version: 17
-2027-01-02T19:03:12.4335340Z   java-package: jdk
-2027-01-02T19:03:12.4335502Z   check-latest: false
-2027-01-02T19:03:12.4335665Z   server-id: github
-2027-01-02T19:03:12.4335843Z   server-username: GITHUB_ACTOR
-2027-01-02T19:03:12.4336040Z   server-password: GITHUB_TOKEN
-2027-01-02T19:03:12.4336340Z   overwrite-settings: true
-2027-01-02T19:03:12.4336570Z   job-status: success
-2027-01-02T19:03:12.4338387Z   token: ***
-2027-01-02T19:03:12.4338548Z ##[endgroup]
-2027-01-02T19:03:12.5582346Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
-2027-01-02T19:03:12.5588196Z ##[group]Installed distributions
-2027-01-02T19:03:12.5919238Z Resolved Java 17.0.21+2 from tool-cache
-2027-01-02T19:03:12.5919962Z Setting Java 17.0.21+2 as the default
-2027-01-02T19:03:12.5926016Z (node:2365) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-2027-01-02T19:03:12.5926679Z (Use `node --trace-deprecation ...` to show where the warning was created)
-2027-01-02T19:03:12.5927631Z Creating toolchains.xml for JDK version 17 from temurin
-2027-01-02T19:03:12.5996596Z Writing to /home/runner/.m2/toolchains.xml
-2027-01-02T19:03:12.5996940Z 
-2027-01-02T19:03:12.5997064Z Java configuration:
-2027-01-02T19:03:12.5997310Z   Distribution: temurin
-2027-01-02T19:03:12.5997561Z   Version: 17.0.21+2
-2027-01-02T19:03:12.5997929Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:12.5998227Z 
-2027-01-02T19:03:12.5998715Z ##[endgroup]
-2027-01-02T19:03:12.6017310Z Creating settings.xml with server-id: github
-2027-01-02T19:03:12.6017678Z Writing to /home/runner/.m2/settings.xml
-2027-01-02T19:03:12.6260711Z ##[group]Run gradle/actions/setup-gradle@v4
-2027-01-02T19:03:12.6261036Z with:
-2027-01-02T19:03:12.6261249Z   gradle-version: 8.10.2
-2027-01-02T19:03:12.6261489Z   cache-disabled: false
-2027-01-02T19:03:12.6261746Z   cache-read-only: true
-2027-01-02T19:03:12.6262002Z   cache-write-only: false
-2027-01-02T19:03:12.6262290Z   cache-overwrite-existing: false
-2027-01-02T19:03:12.6262592Z   cache-cleanup: on-success
-2027-01-02T19:03:12.6262930Z   gradle-home-cache-includes: caches
+﻿2027-01-02T19:24:26.0605054Z Current runner version: '2.338.2'
+2027-01-02T19:24:26.0632433Z ##[group]Runner Image Provisioner
+2027-01-02T19:24:26.0633623Z Hosted Compute Agent
+2027-01-02T19:24:26.0634462Z Version: 20261216.650
+2027-01-02T19:24:26.0635293Z Commit: 986ba954cf47196e0e30b8eb79190c7831863610
+2027-01-02T19:24:26.0636235Z Build Date: 2026-12-16T19:58:31Z
+2027-01-02T19:24:26.0637248Z Worker ID: {ba84465d-399c-4b80-8a91-6ef925e61299}
+2027-01-02T19:24:26.0638197Z Region: eastus
+2027-01-02T19:24:26.0638892Z Cloud: Azure
+2027-01-02T19:24:26.0639520Z ##[endgroup]
+2027-01-02T19:24:26.0641283Z ##[group]Operating System
+2027-01-02T19:24:26.0642068Z Ubuntu
+2027-01-02T19:24:26.0642797Z 26.04.1
+2027-01-02T19:24:26.0643452Z LTS
+2027-01-02T19:24:26.0644069Z ##[endgroup]
+2027-01-02T19:24:26.0644831Z ##[group]Runner Image
+2027-01-02T19:24:26.0645523Z Image: ubuntu-26.04
+2027-01-02T19:24:26.0646227Z Version: 20261220.41.1
+2027-01-02T19:24:26.0647879Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261220.41/images/ubuntu/Ubuntu2604-Readme.md
+2027-01-02T19:24:26.0649833Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261220.41
+2027-01-02T19:24:26.0651012Z ##[endgroup]
+2027-01-02T19:24:26.0652513Z ##[group]GITHUB_TOKEN Permissions
+2027-01-02T19:24:26.0655161Z Contents: read
+2027-01-02T19:24:26.0656071Z Metadata: read
+2027-01-02T19:24:26.0656992Z ##[endgroup]
+2027-01-02T19:24:26.0659799Z Secret source: Actions
+2027-01-02T19:24:26.0660831Z Cache mode: write
+2027-01-02T19:24:26.0661660Z Prepare workflow directory
+2027-01-02T19:24:26.1027701Z Prepare all required actions
+2027-01-02T19:24:26.1108514Z Getting action download info
+2027-01-02T19:24:26.4128375Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2027-01-02T19:24:26.5159397Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2027-01-02T19:24:26.7623180Z Download action repository 'gradle/actions@v4' (SHA:ed408507eac070d1f99cc633dbcf757c94c7933a)
+2027-01-02T19:24:27.5619928Z Complete job name: case-01
+2027-01-02T19:24:27.6376420Z ##[group]Run actions/checkout@v4
+2027-01-02T19:24:27.6377557Z with:
+2027-01-02T19:24:27.6378286Z   persist-credentials: false
+2027-01-02T19:24:27.6379290Z   repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:27.6385687Z   token: ***
+2027-01-02T19:24:27.6386637Z   ssh-strict: true
+2027-01-02T19:24:27.6387536Z   ssh-user: git
+2027-01-02T19:24:27.6388268Z   clean: true
+2027-01-02T19:24:27.6389033Z   sparse-checkout-cone-mode: true
+2027-01-02T19:24:27.6389893Z   fetch-depth: 1
+2027-01-02T19:24:27.6390628Z   fetch-tags: false
+2027-01-02T19:24:27.6391385Z   show-progress: true
+2027-01-02T19:24:27.6392140Z   lfs: false
+2027-01-02T19:24:27.6392868Z   submodules: false
+2027-01-02T19:24:27.6393645Z   set-safe-directory: true
+2027-01-02T19:24:27.6394503Z   allow-unsafe-pr-checkout: false
+2027-01-02T19:24:27.6395775Z ##[endgroup]
+2027-01-02T19:24:27.7260967Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:27.7263478Z ##[group]Getting Git version info
+2027-01-02T19:24:27.7264966Z Working directory is '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:24:27.7267975Z [command]/usr/bin/git version
+2027-01-02T19:24:27.7279120Z git version 2.56.1
+2027-01-02T19:24:27.7297078Z ##[endgroup]
+2027-01-02T19:24:27.7309613Z Temporarily overriding HOME='/home/runner/work/_temp/d4cee397-cada-47d7-894b-f3b99996501b' before making global git config changes
+2027-01-02T19:24:27.7313077Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:24:27.7316672Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:24:27.7364775Z Deleting the contents of '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:24:27.7367764Z ##[group]Initializing the repository
+2027-01-02T19:24:27.7371490Z [command]/usr/bin/git init /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:24:27.7442553Z hint: Using 'master' as the name for the initial branch. This default branch name
+2027-01-02T19:24:27.7444934Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2027-01-02T19:24:27.7447425Z hint: to use in all of your new repositories, which will suppress this warning,
+2027-01-02T19:24:27.7449540Z hint: call:
+2027-01-02T19:24:27.7450721Z hint:
+2027-01-02T19:24:27.7452183Z hint: 	git config --global init.defaultBranch <name>
+2027-01-02T19:24:27.7453809Z hint:
+2027-01-02T19:24:27.7455356Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2027-01-02T19:24:27.7457784Z hint: 'development'. The just-created branch can be renamed via this command:
+2027-01-02T19:24:27.7459997Z hint:
+2027-01-02T19:24:27.7461239Z hint: 	git branch -m <name>
+2027-01-02T19:24:27.7462657Z hint:
+2027-01-02T19:24:27.7464342Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2027-01-02T19:24:27.7467779Z Initialized empty Git repository in /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
+2027-01-02T19:24:27.7473158Z [command]/usr/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:27.7510550Z ##[endgroup]
+2027-01-02T19:24:27.7512460Z ##[group]Disabling automatic garbage collection
+2027-01-02T19:24:27.7514205Z [command]/usr/bin/git config --local gc.auto 0
+2027-01-02T19:24:27.7558491Z ##[endgroup]
+2027-01-02T19:24:27.7560406Z ##[group]Setting up auth
+2027-01-02T19:24:27.7562176Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:24:27.7582188Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:24:27.8011282Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:24:27.8043732Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:24:27.8275853Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:24:27.8305303Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:24:27.8540482Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2027-01-02T19:24:27.8579634Z ##[endgroup]
+2027-01-02T19:24:27.8580918Z ##[group]Fetching the repository
+2027-01-02T19:24:27.8587532Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
+2027-01-02T19:24:28.0197141Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:28.0199933Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
+2027-01-02T19:24:28.0205100Z ##[endgroup]
+2027-01-02T19:24:28.0207032Z ##[group]Determining the checkout info
+2027-01-02T19:24:28.0209017Z ##[endgroup]
+2027-01-02T19:24:28.0210493Z [command]/usr/bin/git sparse-checkout disable
+2027-01-02T19:24:28.0355169Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2027-01-02T19:24:28.0387171Z ##[group]Checking out the ref
+2027-01-02T19:24:28.0390763Z [command]/usr/bin/git checkout --progress --force -B next refs/remotes/origin/next
+2027-01-02T19:24:28.0471381Z Switched to a new branch 'next'
+2027-01-02T19:24:28.0475550Z branch 'next' set up to track 'origin/next'.
+2027-01-02T19:24:28.0483088Z ##[endgroup]
+2027-01-02T19:24:28.0522782Z [command]/usr/bin/git log -1 --format=%H
+2027-01-02T19:24:28.0549956Z 47ad85808b5b08dc897ac8950c231d144a3f9915
+2027-01-02T19:24:28.0560119Z ##[group]Removing auth
+2027-01-02T19:24:28.0564188Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:24:28.0595758Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:24:28.0854068Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:24:28.0876721Z http.https://github.com/.extraheader
+2027-01-02T19:24:28.0882792Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-02T19:24:28.0912673Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:24:28.1157116Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:24:28.1187154Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:24:28.1429661Z ##[endgroup]
+2027-01-02T19:24:28.1758208Z ##[group]Run actions/setup-java@v4
+2027-01-02T19:24:28.1759044Z with:
+2027-01-02T19:24:28.1759714Z   distribution: temurin
+2027-01-02T19:24:28.1760446Z   java-version: 17
+2027-01-02T19:24:28.1761138Z   java-package: jdk
+2027-01-02T19:24:28.1761847Z   check-latest: false
+2027-01-02T19:24:28.1762554Z   server-id: github
+2027-01-02T19:24:28.1763272Z   server-username: GITHUB_ACTOR
+2027-01-02T19:24:28.1764076Z   server-password: GITHUB_TOKEN
+2027-01-02T19:24:28.1764872Z   overwrite-settings: true
+2027-01-02T19:24:28.1765626Z   job-status: success
+2027-01-02T19:24:28.1771569Z   token: ***
+2027-01-02T19:24:28.1772235Z ##[endgroup]
+2027-01-02T19:24:28.3165255Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2027-01-02T19:24:28.3174151Z ##[group]Installed distributions
+2027-01-02T19:24:28.3291195Z Resolved Java 17.0.21+2 from tool-cache
+2027-01-02T19:24:28.3292467Z Setting Java 17.0.21+2 as the default
+2027-01-02T19:24:28.3300125Z (node:2206) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2027-01-02T19:24:28.3301839Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2027-01-02T19:24:28.3303189Z Creating toolchains.xml for JDK version 17 from temurin
+2027-01-02T19:24:28.3358498Z Writing to /home/runner/.m2/toolchains.xml
+2027-01-02T19:24:28.3359347Z 
+2027-01-02T19:24:28.3359731Z Java configuration:
+2027-01-02T19:24:28.3360468Z   Distribution: temurin
+2027-01-02T19:24:28.3361199Z   Version: 17.0.21+2
+2027-01-02T19:24:28.3362322Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:28.3363102Z 
+2027-01-02T19:24:28.3364220Z ##[endgroup]
+2027-01-02T19:24:28.3380426Z Creating settings.xml with server-id: github
+2027-01-02T19:24:28.3412017Z Writing to /home/runner/.m2/settings.xml
+2027-01-02T19:24:28.3874572Z ##[group]Run gradle/actions/setup-gradle@v4
+2027-01-02T19:24:28.3875454Z with:
+2027-01-02T19:24:28.3876111Z   gradle-version: 8.10.2
+2027-01-02T19:24:28.3876961Z   cache-disabled: false
+2027-01-02T19:24:28.3877689Z   cache-read-only: true
+2027-01-02T19:24:28.3878426Z   cache-write-only: false
+2027-01-02T19:24:28.3879212Z   cache-overwrite-existing: false
+2027-01-02T19:24:28.3880031Z   cache-cleanup: on-success
+2027-01-02T19:24:28.3880895Z   gradle-home-cache-includes: caches
 notifications
 
-2027-01-02T19:03:12.6263295Z   add-job-summary: always
-2027-01-02T19:03:12.6263589Z   add-job-summary-as-pr-comment: never
-2027-01-02T19:03:12.6263900Z   dependency-graph: disabled
-2027-01-02T19:03:12.6264236Z   dependency-graph-report-dir: dependency-graph-reports
-2027-01-02T19:03:12.6264594Z   dependency-graph-continue-on-failure: true
-2027-01-02T19:03:12.6264914Z   build-scan-publish: false
-2027-01-02T19:03:12.6265179Z   validate-wrappers: true
-2027-01-02T19:03:12.6265683Z   allow-snapshot-wrappers: false
-2027-01-02T19:03:12.6265980Z   gradle-home-cache-strict-match: false
-2027-01-02T19:03:12.6266387Z   workflow-job-context: {
+2027-01-02T19:24:28.3881828Z   add-job-summary: always
+2027-01-02T19:24:28.3882655Z   add-job-summary-as-pr-comment: never
+2027-01-02T19:24:28.3883527Z   dependency-graph: disabled
+2027-01-02T19:24:28.3884446Z   dependency-graph-report-dir: dependency-graph-reports
+2027-01-02T19:24:28.3885481Z   dependency-graph-continue-on-failure: true
+2027-01-02T19:24:28.3886460Z   build-scan-publish: false
+2027-01-02T19:24:28.3887242Z   validate-wrappers: true
+2027-01-02T19:24:28.3888258Z   allow-snapshot-wrappers: false
+2027-01-02T19:24:28.3889102Z   gradle-home-cache-strict-match: false
+2027-01-02T19:24:28.3890183Z   workflow-job-context: {
   "case": "case-01",
   "stage": "Assemble Release"
 }
-2027-01-02T19:03:12.6268866Z   github-token: ***
-2027-01-02T19:03:12.6269049Z env:
-2027-01-02T19:03:12.6269284Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:12.6269851Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:12.6270148Z ##[endgroup]
-2027-01-02T19:03:15.0238191Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
-2027-01-02T19:03:15.0240780Z ##[group]Restore Gradle state from cache
-2027-01-02T19:03:15.2639767Z Gradle User Home cache not found. Will initialize empty.
-2027-01-02T19:03:15.2640499Z ##[endgroup]
-2027-01-02T19:03:15.2701633Z ##[group]All Gradle Wrapper jars are valid
-2027-01-02T19:03:15.2702122Z 
-2027-01-02T19:03:15.2702341Z ##[endgroup]
-2027-01-02T19:03:15.3314195Z ##[group]Provision Gradle 8.10.2
-2027-01-02T19:03:20.4974778Z Gradle distribution 8.10.2 not found in cache. Will download.
-2027-01-02T19:03:21.4123082Z Downloaded https://services.gradle.org/distributions/gradle-8.10.2-bin.zip to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip (size 136715430)
-2027-01-02T19:03:21.4137214Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
-2027-01-02T19:03:22.2708739Z Extracted Gradle 8.10.2 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2
-2027-01-02T19:03:22.2709820Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2/bin/gradle
-2027-01-02T19:03:22.2711374Z ##[endgroup]
-2027-01-02T19:03:22.2831598Z ##[group]Run bash scripts/setup.sh "case-01"
-2027-01-02T19:03:22.2831985Z [36;1mbash scripts/setup.sh "case-01"[0m
-2027-01-02T19:03:22.4698128Z shell: /usr/bin/bash -e {0}
-2027-01-02T19:03:22.4698446Z env:
-2027-01-02T19:03:22.4698708Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:22.4699079Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:22.4699397Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
-2027-01-02T19:03:22.4699849Z   GRADLE_USER_HOME: /home/runner/.gradle
-2027-01-02T19:03:22.4700074Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
-2027-01-02T19:03:22.4700298Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
-2027-01-02T19:03:22.4700632Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
-2027-01-02T19:03:22.4700975Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
-2027-01-02T19:03:22.4701214Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
-2027-01-02T19:03:22.4701483Z ##[endgroup]
-2027-01-02T19:03:23.3172193Z ##[group]Run bash "$RUNNER_TEMP/step.sh" 2>&1
-2027-01-02T19:03:23.3172504Z [36;1mbash "$RUNNER_TEMP/step.sh" 2>&1[0m
-2027-01-02T19:03:23.3201220Z shell: /usr/bin/bash -e {0}
-2027-01-02T19:03:23.3201491Z env:
-2027-01-02T19:03:23.3201724Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:23.3202092Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:23.3202424Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
-2027-01-02T19:03:23.3202658Z   GRADLE_USER_HOME: /home/runner/.gradle
-2027-01-02T19:03:23.3202877Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
-2027-01-02T19:03:23.3203102Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
-2027-01-02T19:03:23.3203429Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
-2027-01-02T19:03:23.3203784Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
-2027-01-02T19:03:23.3204021Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
-2027-01-02T19:03:23.3204255Z ##[endgroup]
-2027-01-02T19:03:23.7858807Z 
-2027-01-02T19:03:23.7872933Z Welcome to Gradle 8.10.2!
-2027-01-02T19:03:23.7874195Z 
-2027-01-02T19:03:23.7875467Z Here are the highlights of this release:
-2027-01-02T19:03:23.7875962Z  - Support for Java 23
-2027-01-02T19:03:23.7876414Z  - Faster configuration cache
-2027-01-02T19:03:23.7876813Z  - Better configuration cache reports
-2027-01-02T19:03:23.7877115Z 
-2027-01-02T19:03:23.7877454Z For more details see https://docs.gradle.org/8.10.2/release-notes.html
-2027-01-02T19:03:23.7877997Z 
-2027-01-02T19:03:23.8881577Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-2027-01-02T19:03:24.8858989Z Daemon will be stopped at the end of the build 
-2027-01-02T19:03:59.9907706Z > Task :app:preBuild UP-TO-DATE
-2027-01-02T19:03:59.9931239Z > Task :app:preReleaseBuild UP-TO-DATE
-2027-01-02T19:04:00.0890912Z > Task :app:javaPreCompileRelease
-2027-01-02T19:04:00.0918285Z > Task :app:checkReleaseAarMetadata
-2027-01-02T19:04:00.0921131Z > Task :app:generateReleaseResValues
-2027-01-02T19:04:00.1860825Z > Task :app:mapReleaseSourceSetPaths
-2027-01-02T19:04:00.1863475Z > Task :app:generateReleaseResources
-2027-01-02T19:04:00.1872342Z > Task :app:mergeReleaseResources
-2027-01-02T19:04:00.2851371Z > Task :app:packageReleaseResources
-2027-01-02T19:04:01.4873307Z > Task :app:createReleaseCompatibleScreenManifests
-2027-01-02T19:04:01.4892609Z > Task :app:extractDeepLinksRelease
-2027-01-02T19:04:01.5880938Z > Task :app:parseReleaseLocalResources
-2027-01-02T19:04:01.5881642Z > Task :app:processReleaseMainManifest
-2027-01-02T19:04:01.6851218Z > Task :app:processReleaseManifest
-2027-01-02T19:04:01.6851757Z > Task :app:extractProguardFiles
-2027-01-02T19:04:01.6852167Z > Task :app:mergeReleaseJniLibFolders
-2027-01-02T19:04:01.6852541Z > Task :app:mergeReleaseNativeLibs NO-SOURCE
-2027-01-02T19:04:01.6853028Z > Task :app:stripReleaseDebugSymbols NO-SOURCE
-2027-01-02T19:04:01.6853423Z > Task :app:extractReleaseNativeSymbolTables NO-SOURCE
-2027-01-02T19:04:01.6853872Z > Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
-2027-01-02T19:04:01.6854283Z > Task :app:processReleaseManifestForPackage
-2027-01-02T19:04:01.7849716Z > Task :app:checkReleaseDuplicateClasses
-2027-01-02T19:04:02.0873677Z > Task :app:desugarReleaseFileDependencies
-2027-01-02T19:04:02.0874394Z > Task :app:mergeReleaseStartupProfile
-2027-01-02T19:04:02.0874967Z > Task :app:mergeReleaseArtProfile
-2027-01-02T19:04:02.0875472Z > Task :app:mergeReleaseShaders
-2027-01-02T19:04:02.0875891Z > Task :app:mergeExtDexRelease
-2027-01-02T19:04:02.0876297Z > Task :app:compileReleaseShaders NO-SOURCE
-2027-01-02T19:04:02.0876782Z > Task :app:generateReleaseAssets UP-TO-DATE
-2027-01-02T19:04:02.0877239Z > Task :app:mergeReleaseAssets
-2027-01-02T19:04:02.0877632Z > Task :app:compressReleaseAssets
-2027-01-02T19:04:02.1850285Z > Task :app:extractReleaseVersionControlInfo
-2027-01-02T19:04:02.1850670Z > Task :app:processReleaseJavaRes NO-SOURCE
-2027-01-02T19:04:02.2861131Z > Task :app:collectReleaseDependencies
-2027-01-02T19:04:02.2881082Z > Task :app:processReleaseResources
-2027-01-02T19:04:02.2881496Z > Task :app:mergeReleaseJavaResource
-2027-01-02T19:04:02.2881800Z > Task :app:sdkReleaseDependencyData
-2027-01-02T19:04:05.2850472Z > Task :app:compileReleaseJavaWithJavac
-2027-01-02T19:04:05.7852901Z > Task :app:generateReleaseLintVitalReportModel
-2027-01-02T19:04:09.6876142Z > Task :app:dexBuilderRelease
-2027-01-02T19:04:09.6876890Z > Task :app:mergeReleaseGlobalSynthetics
-2027-01-02T19:04:09.7871175Z > Task :app:validateSigningRelease
-2027-01-02T19:04:09.7875210Z > Task :app:writeReleaseAppMetadata
-2027-01-02T19:04:09.7900797Z > Task :app:writeReleaseSigningConfigVersions
-2027-01-02T19:04:09.7920900Z > Task :app:optimizeReleaseResources
-2027-01-02T19:04:09.7921410Z > Task :app:mergeDexRelease
-2027-01-02T19:04:09.7924028Z > Task :app:compileReleaseArtProfile
-2027-01-02T19:04:09.8852457Z > Task :app:packageRelease FAILED
-2027-01-02T19:04:13.3891221Z > Task :app:lintVitalAnalyzeRelease
-2027-01-02T19:04:13.3892021Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798916608051.json
-2027-01-02T19:04:13.3893019Z 
-2027-01-02T19:04:13.3915076Z FAILURE: Build failed with an exception.
-2027-01-02T19:04:13.3926962Z 
-2027-01-02T19:04:13.3957976Z * What went wrong:
-2027-01-02T19:04:13.3980652Z Execution failed for task ':app:packageRelease'.
-2027-01-02T19:04:13.3981609Z > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
-2027-01-02T19:04:13.3982621Z    > com.android.ide.common.signing.KeytoolException: Failed to read key fi-release from store "/home/runner/work/_temp/app-release.jks": toDerInputStream rejects tag type -37
-2027-01-02T19:04:13.3983264Z 
-2027-01-02T19:04:13.3983427Z * Try:
-2027-01-02T19:04:13.3983817Z > Run with --stacktrace option to get the stack trace.
-2027-01-02T19:04:13.3984288Z > Run with --info or --debug option to get more log output.
-2027-01-02T19:04:13.3984758Z > Run with --scan to get full insights.
-2027-01-02T19:04:13.3985224Z > Get more help at https://help.gradle.org.
-2027-01-02T19:04:13.3985495Z 
-2027-01-02T19:04:13.3985663Z BUILD FAILED in 49s
-2027-01-02T19:04:13.3985951Z 40 actionable tasks: 40 executed
-2027-01-02T19:04:13.6208741Z ##[error]Process completed with exit code 1.
-2027-01-02T19:04:13.6351090Z Post job cleanup.
-2027-01-02T19:04:13.8159520Z In post-action step
-2027-01-02T19:04:13.8165216Z Cache is read-only: will not save state for use in subsequent builds.
-2027-01-02T19:04:13.8169038Z Generating Job Summary
-2027-01-02T19:04:13.8182028Z Completed post-action step
-2027-01-02T19:04:13.8316175Z Post job cleanup.
-2027-01-02T19:04:13.9374185Z (node:2790) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-2027-01-02T19:04:13.9375164Z (Use `node --trace-deprecation ...` to show where the warning was created)
-2027-01-02T19:04:13.9542805Z Post job cleanup.
-2027-01-02T19:04:14.0280695Z [command]/usr/bin/git version
-2027-01-02T19:04:14.0300279Z git version 2.56.1
-2027-01-02T19:04:14.0350737Z Temporarily overriding HOME='/home/runner/work/_temp/ce07a38d-75d1-4b90-904f-b5a9b8ec209e' before making global git config changes
-2027-01-02T19:04:14.0360641Z Adding repository directory to the temporary git global config as a safe directory
-2027-01-02T19:04:14.0361916Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
-2027-01-02T19:04:14.0393123Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-2027-01-02T19:04:14.0436630Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-2027-01-02T19:04:14.0720553Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-2027-01-02T19:04:14.0772730Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-2027-01-02T19:04:14.1053802Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2027-01-02T19:04:14.1116962Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2027-01-02T19:04:14.1415113Z Cleaning up orphan processes
-2027-01-02T19:04:14.1665708Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, gradle/actions/setup-gradle@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+2027-01-02T19:24:28.3896457Z   github-token: ***
+2027-01-02T19:24:28.3897139Z env:
+2027-01-02T19:24:28.3898157Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:28.3899488Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:28.3900539Z ##[endgroup]
+2027-01-02T19:24:30.1769894Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
+2027-01-02T19:24:30.1773470Z ##[group]Restore Gradle state from cache
+2027-01-02T19:24:30.2327510Z Gradle User Home cache not found. Will initialize empty.
+2027-01-02T19:24:30.2328233Z ##[endgroup]
+2027-01-02T19:24:30.2380498Z ##[group]All Gradle Wrapper jars are valid
+2027-01-02T19:24:30.2381179Z 
+2027-01-02T19:24:30.2397443Z ##[endgroup]
+2027-01-02T19:24:30.2845816Z ##[group]Provision Gradle 8.10.2
+2027-01-02T19:24:35.1827622Z Gradle distribution 8.10.2 not found in cache. Will download.
+2027-01-02T19:24:36.0035366Z Downloaded https://services.gradle.org/distributions/gradle-8.10.2-bin.zip to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip (size 136715430)
+2027-01-02T19:24:36.0055258Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
+2027-01-02T19:24:36.8411141Z Extracted Gradle 8.10.2 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2
+2027-01-02T19:24:36.8412096Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2/bin/gradle
+2027-01-02T19:24:36.8413707Z ##[endgroup]
+2027-01-02T19:24:36.8602420Z ##[group]Run bash scripts/setup.sh "case-01"
+2027-01-02T19:24:36.8602798Z [36;1mbash scripts/setup.sh "case-01"[0m
+2027-01-02T19:24:36.8662918Z shell: /usr/bin/bash -e {0}
+2027-01-02T19:24:36.8663210Z env:
+2027-01-02T19:24:36.8663482Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:36.8663883Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:36.8664225Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2027-01-02T19:24:36.8664483Z   GRADLE_USER_HOME: /home/runner/.gradle
+2027-01-02T19:24:36.8664718Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2027-01-02T19:24:36.8664980Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+2027-01-02T19:24:36.8665325Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2027-01-02T19:24:36.8665708Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2027-01-02T19:24:36.8665966Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2027-01-02T19:24:36.8666257Z ##[endgroup]
+2027-01-02T19:24:37.9135046Z ##[group]Run bash "$RUNNER_TEMP/step.sh" 2>&1
+2027-01-02T19:24:37.9135399Z [36;1mbash "$RUNNER_TEMP/step.sh" 2>&1[0m
+2027-01-02T19:24:37.9173024Z shell: /usr/bin/bash -e {0}
+2027-01-02T19:24:37.9173274Z env:
+2027-01-02T19:24:37.9173533Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:37.9173928Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:37.9174273Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2027-01-02T19:24:37.9174520Z   GRADLE_USER_HOME: /home/runner/.gradle
+2027-01-02T19:24:37.9174757Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2027-01-02T19:24:37.9175002Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+2027-01-02T19:24:37.9175347Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2027-01-02T19:24:37.9175721Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2027-01-02T19:24:37.9175978Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2027-01-02T19:24:37.9176230Z ##[endgroup]
+2027-01-02T19:24:38.4515707Z 
+2027-01-02T19:24:38.4523686Z Welcome to Gradle 8.10.2!
+2027-01-02T19:24:38.4524191Z 
+2027-01-02T19:24:38.4524780Z Here are the highlights of this release:
+2027-01-02T19:24:38.4525172Z  - Support for Java 23
+2027-01-02T19:24:38.4525479Z  - Faster configuration cache
+2027-01-02T19:24:38.4525812Z  - Better configuration cache reports
+2027-01-02T19:24:38.4526047Z 
+2027-01-02T19:24:38.4526448Z For more details see https://docs.gradle.org/8.10.2/release-notes.html
+2027-01-02T19:24:38.4526802Z 
+2027-01-02T19:24:38.5505083Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+2027-01-02T19:24:39.9488924Z Daemon will be stopped at the end of the build 
+2027-01-02T19:25:19.0507618Z > Task :app:preBuild UP-TO-DATE
+2027-01-02T19:25:19.0508324Z > Task :app:preReleaseBuild UP-TO-DATE
+2027-01-02T19:25:19.1477464Z > Task :app:checkReleaseAarMetadata
+2027-01-02T19:25:19.1497093Z > Task :app:javaPreCompileRelease
+2027-01-02T19:25:19.1497540Z > Task :app:generateReleaseResValues
+2027-01-02T19:25:19.1498061Z > Task :app:mapReleaseSourceSetPaths
+2027-01-02T19:25:19.1525721Z > Task :app:generateReleaseResources
+2027-01-02T19:25:19.2474922Z > Task :app:mergeReleaseResources
+2027-01-02T19:25:19.2475366Z > Task :app:packageReleaseResources
+2027-01-02T19:25:20.2481195Z > Task :app:createReleaseCompatibleScreenManifests
+2027-01-02T19:25:20.2514275Z > Task :app:extractDeepLinksRelease
+2027-01-02T19:25:20.2537155Z > Task :app:parseReleaseLocalResources
+2027-01-02T19:25:20.2537914Z > Task :app:processReleaseMainManifest
+2027-01-02T19:25:20.3499215Z > Task :app:processReleaseManifest
+2027-01-02T19:25:20.3506966Z > Task :app:extractProguardFiles
+2027-01-02T19:25:20.4479175Z > Task :app:mergeReleaseJniLibFolders
+2027-01-02T19:25:20.4479970Z > Task :app:mergeReleaseNativeLibs NO-SOURCE
+2027-01-02T19:25:20.4483253Z > Task :app:stripReleaseDebugSymbols NO-SOURCE
+2027-01-02T19:25:20.4483881Z > Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+2027-01-02T19:25:20.4484506Z > Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+2027-01-02T19:25:20.4485094Z > Task :app:checkReleaseDuplicateClasses
+2027-01-02T19:25:20.4485820Z > Task :app:desugarReleaseFileDependencies
+2027-01-02T19:25:20.4495504Z > Task :app:mergeReleaseStartupProfile
+2027-01-02T19:25:20.4496100Z > Task :app:processReleaseManifestForPackage
+2027-01-02T19:25:20.4496815Z > Task :app:mergeExtDexRelease
+2027-01-02T19:25:20.7477863Z > Task :app:mergeReleaseArtProfile
+2027-01-02T19:25:20.7507142Z > Task :app:mergeReleaseShaders
+2027-01-02T19:25:20.7537140Z > Task :app:compileReleaseShaders NO-SOURCE
+2027-01-02T19:25:20.7566714Z > Task :app:generateReleaseAssets UP-TO-DATE
+2027-01-02T19:25:20.7567312Z > Task :app:mergeReleaseAssets
+2027-01-02T19:25:20.7599029Z > Task :app:compressReleaseAssets
+2027-01-02T19:25:20.8483064Z > Task :app:extractReleaseVersionControlInfo
+2027-01-02T19:25:20.8488324Z > Task :app:processReleaseJavaRes NO-SOURCE
+2027-01-02T19:25:20.8488620Z > Task :app:collectReleaseDependencies
+2027-01-02T19:25:20.9491449Z > Task :app:processReleaseResources
+2027-01-02T19:25:20.9517071Z > Task :app:mergeReleaseJavaResource
+2027-01-02T19:25:20.9546997Z > Task :app:sdkReleaseDependencyData
+2027-01-02T19:25:24.5487507Z > Task :app:compileReleaseJavaWithJavac
+2027-01-02T19:25:25.0476779Z > Task :app:generateReleaseLintVitalReportModel
+2027-01-02T19:25:29.2499985Z > Task :app:dexBuilderRelease
+2027-01-02T19:25:29.3477605Z > Task :app:mergeReleaseGlobalSynthetics
+2027-01-02T19:25:29.3517124Z > Task :app:validateSigningRelease
+2027-01-02T19:25:29.3527147Z > Task :app:writeReleaseAppMetadata
+2027-01-02T19:25:29.3527663Z > Task :app:writeReleaseSigningConfigVersions
+2027-01-02T19:25:29.3528253Z > Task :app:optimizeReleaseResources
+2027-01-02T19:25:29.3528844Z > Task :app:mergeDexRelease
+2027-01-02T19:25:29.3529354Z > Task :app:compileReleaseArtProfile
+2027-01-02T19:25:29.4475452Z > Task :app:packageRelease FAILED
+2027-01-02T19:25:32.1482001Z > Task :app:lintVitalAnalyzeRelease
+2027-01-02T19:25:32.1483107Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798917883800.json
+2027-01-02T19:25:32.2478992Z 
+2027-01-02T19:25:32.2517583Z FAILURE: Build failed with an exception.
+2027-01-02T19:25:32.2576996Z 
+2027-01-02T19:25:32.2607206Z * What went wrong:
+2027-01-02T19:25:32.2613457Z Execution failed for task ':app:packageRelease'.
+2027-01-02T19:25:32.2637261Z > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+2027-01-02T19:25:32.2642529Z    > com.android.ide.common.signing.KeytoolException: Failed to read key fi-release from store "/home/runner/work/_temp/app-release.jks": toDerInputStream rejects tag type 80
+2027-01-02T19:25:32.2643581Z 
+2027-01-02T19:25:32.2643864Z * Try:
+2027-01-02T19:25:32.2644355Z > Run with --stacktrace option to get the stack trace.
+2027-01-02T19:25:32.2645159Z > Run with --info or --debug option to get more log output.
+2027-01-02T19:25:32.2646903Z > Run with --scan to get full insights.
+2027-01-02T19:25:32.2647486Z > Get more help at https://help.gradle.org.
+2027-01-02T19:25:32.2676954Z 
+2027-01-02T19:25:32.2710908Z BUILD FAILED in 54s
+2027-01-02T19:25:32.2714733Z 40 actionable tasks: 40 executed
+2027-01-02T19:25:32.4422290Z ##[error]Process completed with exit code 1.
+2027-01-02T19:25:32.4575919Z Post job cleanup.
+2027-01-02T19:25:32.6539256Z In post-action step
+2027-01-02T19:25:32.6546877Z Cache is read-only: will not save state for use in subsequent builds.
+2027-01-02T19:25:32.6551689Z Generating Job Summary
+2027-01-02T19:25:32.6566605Z Completed post-action step
+2027-01-02T19:25:32.6686812Z Post job cleanup.
+2027-01-02T19:25:32.7894140Z (node:2651) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2027-01-02T19:25:32.7894711Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2027-01-02T19:25:32.8043839Z Post job cleanup.
+2027-01-02T19:25:32.8796952Z [command]/usr/bin/git version
+2027-01-02T19:25:32.8848335Z git version 2.56.1
+2027-01-02T19:25:32.8925143Z Temporarily overriding HOME='/home/runner/work/_temp/ce3e4d16-ee84-4057-adc4-2a1e721be92c' before making global git config changes
+2027-01-02T19:25:32.8934391Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:25:32.8935512Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:25:32.8938525Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:25:32.8978132Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:25:32.9358935Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:25:32.9417870Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:25:32.9768788Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:25:32.9805402Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:25:33.0198955Z Cleaning up orphan processes
+2027-01-02T19:25:33.0529866Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, gradle/actions/setup-gradle@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

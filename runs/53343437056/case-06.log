@@ -1,353 +1,353 @@
-﻿2027-01-02T19:02:52.8417684Z Current runner version: '2.338.2'
-2027-01-02T19:02:52.8443626Z ##[group]Runner Image Provisioner
-2027-01-02T19:02:52.8444538Z Hosted Compute Agent
-2027-01-02T19:02:52.8445152Z Version: 20261216.650
-2027-01-02T19:02:52.8445743Z Commit: 986ba954cf47196e0e30b8eb79190c7831863610
-2027-01-02T19:02:52.8446446Z Build Date: 2026-12-16T19:58:31Z
-2027-01-02T19:02:52.8447123Z Worker ID: {a46a197b-afb0-4165-b3aa-3b7e38215e4b}
-2027-01-02T19:02:52.8447790Z Region: eastus3
-2027-01-02T19:02:52.8448352Z Cloud: Azure
-2027-01-02T19:02:52.8448846Z ##[endgroup]
-2027-01-02T19:02:52.8450120Z ##[group]Operating System
-2027-01-02T19:02:52.8450732Z Ubuntu
-2027-01-02T19:02:52.8451292Z 26.04.1
-2027-01-02T19:02:52.8451773Z LTS
-2027-01-02T19:02:52.8452270Z ##[endgroup]
-2027-01-02T19:02:52.8453074Z ##[group]Runner Image
-2027-01-02T19:02:52.8453873Z Image: ubuntu-26.04
-2027-01-02T19:02:52.8454401Z Version: 20261220.41.1
-2027-01-02T19:02:52.8455734Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261220.41/images/ubuntu/Ubuntu2604-Readme.md
-2027-01-02T19:02:52.8457196Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261220.41
-2027-01-02T19:02:52.8458099Z ##[endgroup]
-2027-01-02T19:02:52.8459148Z ##[group]GITHUB_TOKEN Permissions
-2027-01-02T19:02:52.8461163Z Contents: read
-2027-01-02T19:02:52.8461762Z Metadata: read
-2027-01-02T19:02:52.8462287Z ##[endgroup]
-2027-01-02T19:02:52.8464741Z Secret source: Actions
-2027-01-02T19:02:52.8465981Z Cache mode: write
-2027-01-02T19:02:52.8466738Z Prepare workflow directory
-2027-01-02T19:02:52.8840995Z Prepare all required actions
-2027-01-02T19:02:52.8938641Z Getting action download info
-2027-01-02T19:02:53.1757300Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
-2027-01-02T19:02:53.2668301Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
-2027-01-02T19:02:53.6695933Z Download action repository 'gradle/actions@v4' (SHA:ed408507eac070d1f99cc633dbcf757c94c7933a)
-2027-01-02T19:02:54.7865921Z Complete job name: case-06
-2027-01-02T19:02:54.8722228Z ##[group]Run actions/checkout@v4
-2027-01-02T19:02:54.8723568Z with:
-2027-01-02T19:02:54.8724147Z   persist-credentials: false
-2027-01-02T19:02:54.8724869Z   repository: omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:02:54.8728919Z   token: ***
-2027-01-02T19:02:54.8729564Z   ssh-strict: true
-2027-01-02T19:02:54.8730104Z   ssh-user: git
-2027-01-02T19:02:54.8730635Z   clean: true
-2027-01-02T19:02:54.8731220Z   sparse-checkout-cone-mode: true
-2027-01-02T19:02:54.8731823Z   fetch-depth: 1
-2027-01-02T19:02:54.8732349Z   fetch-tags: false
-2027-01-02T19:02:54.8733214Z   show-progress: true
-2027-01-02T19:02:54.8733775Z   lfs: false
-2027-01-02T19:02:54.8734298Z   submodules: false
-2027-01-02T19:02:54.8734851Z   set-safe-directory: true
-2027-01-02T19:02:54.8735743Z   allow-unsafe-pr-checkout: false
-2027-01-02T19:02:54.8736694Z ##[endgroup]
-2027-01-02T19:02:54.9803918Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:02:54.9807542Z ##[group]Getting Git version info
-2027-01-02T19:02:54.9810093Z Working directory is '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
-2027-01-02T19:02:54.9811960Z [command]/usr/bin/git version
-2027-01-02T19:02:54.9813080Z git version 2.56.1
-2027-01-02T19:02:54.9815793Z ##[endgroup]
-2027-01-02T19:02:54.9824460Z Temporarily overriding HOME='/home/runner/work/_temp/5714bf7f-cfd3-482e-9679-ec4a03a46789' before making global git config changes
-2027-01-02T19:02:54.9826549Z Adding repository directory to the temporary git global config as a safe directory
-2027-01-02T19:02:54.9830612Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
-2027-01-02T19:02:54.9892269Z Deleting the contents of '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
-2027-01-02T19:02:54.9895135Z ##[group]Initializing the repository
-2027-01-02T19:02:54.9900667Z [command]/usr/bin/git init /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
-2027-01-02T19:02:54.9997826Z hint: Using 'master' as the name for the initial branch. This default branch name
-2027-01-02T19:02:54.9998747Z hint: will change to "main" in Git 3.0. To configure the initial branch name
-2027-01-02T19:02:54.9999679Z hint: to use in all of your new repositories, which will suppress this warning,
-2027-01-02T19:02:55.0000356Z hint: call:
-2027-01-02T19:02:55.0001081Z hint:
-2027-01-02T19:02:55.0001748Z hint: 	git config --global init.defaultBranch <name>
-2027-01-02T19:02:55.0002376Z hint:
-2027-01-02T19:02:55.0003335Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-2027-01-02T19:02:55.0004508Z hint: 'development'. The just-created branch can be renamed via this command:
-2027-01-02T19:02:55.0005198Z hint:
-2027-01-02T19:02:55.0005738Z hint: 	git branch -m <name>
-2027-01-02T19:02:55.0006247Z hint:
-2027-01-02T19:02:55.0007035Z hint: Disable this message with "git config set advice.defaultBranchName false"
-2027-01-02T19:02:55.0013957Z Initialized empty Git repository in /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
-2027-01-02T19:02:55.0024414Z [command]/usr/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:02:55.0091975Z ##[endgroup]
-2027-01-02T19:02:55.0093258Z ##[group]Disabling automatic garbage collection
-2027-01-02T19:02:55.0096428Z [command]/usr/bin/git config --local gc.auto 0
-2027-01-02T19:02:55.0132324Z ##[endgroup]
-2027-01-02T19:02:55.0133476Z ##[group]Setting up auth
-2027-01-02T19:02:55.0140315Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-2027-01-02T19:02:55.0172002Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-2027-01-02T19:02:55.0613928Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-2027-01-02T19:02:55.0646331Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-2027-01-02T19:02:55.0881074Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2027-01-02T19:02:55.0914486Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2027-01-02T19:02:55.1140736Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
-2027-01-02T19:02:55.1184167Z ##[endgroup]
-2027-01-02T19:02:55.1185810Z ##[group]Fetching the repository
-2027-01-02T19:02:55.1194710Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
-2027-01-02T19:02:55.3603210Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
-2027-01-02T19:02:55.3604353Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
-2027-01-02T19:02:55.3606826Z ##[endgroup]
-2027-01-02T19:02:55.3607767Z ##[group]Determining the checkout info
-2027-01-02T19:02:55.3610097Z ##[endgroup]
-2027-01-02T19:02:55.3616673Z [command]/usr/bin/git sparse-checkout disable
-2027-01-02T19:02:55.3672246Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
-2027-01-02T19:02:55.3703494Z ##[group]Checking out the ref
-2027-01-02T19:02:55.3708461Z [command]/usr/bin/git checkout --progress --force -B next refs/remotes/origin/next
-2027-01-02T19:02:55.3790448Z Switched to a new branch 'next'
-2027-01-02T19:02:55.3795169Z branch 'next' set up to track 'origin/next'.
-2027-01-02T19:02:55.3800821Z ##[endgroup]
-2027-01-02T19:02:55.3840565Z [command]/usr/bin/git log -1 --format=%H
-2027-01-02T19:02:55.3862464Z 47ad85808b5b08dc897ac8950c231d144a3f9915
-2027-01-02T19:02:55.3870283Z ##[group]Removing auth
-2027-01-02T19:02:55.3874422Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-2027-01-02T19:02:55.3899968Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-2027-01-02T19:02:55.4132427Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-2027-01-02T19:02:55.4153053Z http.https://github.com/.extraheader
-2027-01-02T19:02:55.4160628Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
-2027-01-02T19:02:55.4192270Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-2027-01-02T19:02:55.4416509Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2027-01-02T19:02:55.4443330Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2027-01-02T19:02:55.4659831Z ##[endgroup]
-2027-01-02T19:02:55.4935361Z ##[group]Run actions/setup-java@v4
-2027-01-02T19:02:55.4935839Z with:
-2027-01-02T19:02:55.4936242Z   distribution: temurin
-2027-01-02T19:02:55.4936664Z   java-version: 17
-2027-01-02T19:02:55.4937083Z   java-package: jdk
-2027-01-02T19:02:55.4937481Z   check-latest: false
-2027-01-02T19:02:55.4937864Z   server-id: github
-2027-01-02T19:02:55.4938271Z   server-username: GITHUB_ACTOR
-2027-01-02T19:02:55.4938703Z   server-password: GITHUB_TOKEN
-2027-01-02T19:02:55.4939079Z   overwrite-settings: true
-2027-01-02T19:02:55.4939530Z   job-status: success
-2027-01-02T19:02:55.4942267Z   token: ***
-2027-01-02T19:02:55.4942648Z ##[endgroup]
-2027-01-02T19:02:55.6643103Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
-2027-01-02T19:02:55.6650020Z ##[group]Installed distributions
-2027-01-02T19:02:55.6678379Z Resolved Java 17.0.21+2 from tool-cache
-2027-01-02T19:02:55.6679118Z Setting Java 17.0.21+2 as the default
-2027-01-02T19:02:55.6687161Z (node:2410) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-2027-01-02T19:02:55.6688084Z (Use `node --trace-deprecation ...` to show where the warning was created)
-2027-01-02T19:02:55.6690859Z Creating toolchains.xml for JDK version 17 from temurin
-2027-01-02T19:02:55.6759876Z Writing to /home/runner/.m2/toolchains.xml
-2027-01-02T19:02:55.6760415Z 
-2027-01-02T19:02:55.6760969Z Java configuration:
-2027-01-02T19:02:55.6761487Z   Distribution: temurin
-2027-01-02T19:02:55.6762022Z   Version: 17.0.21+2
-2027-01-02T19:02:55.6762833Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:02:55.6763216Z 
-2027-01-02T19:02:55.6763732Z ##[endgroup]
-2027-01-02T19:02:55.6783125Z Creating settings.xml with server-id: github
-2027-01-02T19:02:55.6810635Z Writing to /home/runner/.m2/settings.xml
-2027-01-02T19:02:55.7191142Z ##[group]Run gradle/actions/setup-gradle@v4
-2027-01-02T19:02:55.7191812Z with:
-2027-01-02T19:02:55.7192314Z   gradle-version: 8.10.2
-2027-01-02T19:02:55.7193032Z   cache-disabled: false
-2027-01-02T19:02:55.7193534Z   cache-read-only: true
-2027-01-02T19:02:55.7194057Z   cache-write-only: false
-2027-01-02T19:02:55.7194461Z   cache-overwrite-existing: false
-2027-01-02T19:02:55.7194858Z   cache-cleanup: on-success
-2027-01-02T19:02:55.7195299Z   gradle-home-cache-includes: caches
+﻿2027-01-02T19:24:27.1836984Z Current runner version: '2.338.2'
+2027-01-02T19:24:27.1861705Z ##[group]Runner Image Provisioner
+2027-01-02T19:24:27.1862803Z Hosted Compute Agent
+2027-01-02T19:24:27.1863488Z Version: 20261216.650
+2027-01-02T19:24:27.1864123Z Commit: 986ba954cf47196e0e30b8eb79190c7831863610
+2027-01-02T19:24:27.1864875Z Build Date: 2026-12-16T19:58:31Z
+2027-01-02T19:24:27.1865630Z Worker ID: {8684d9c5-9e4b-4e54-9257-08c2c14d1741}
+2027-01-02T19:24:27.1866333Z Region: westus
+2027-01-02T19:24:27.1866952Z Cloud: Azure
+2027-01-02T19:24:27.1867485Z ##[endgroup]
+2027-01-02T19:24:27.1868974Z ##[group]Operating System
+2027-01-02T19:24:27.1869744Z Ubuntu
+2027-01-02T19:24:27.1870261Z 26.04.1
+2027-01-02T19:24:27.1870805Z LTS
+2027-01-02T19:24:27.1871349Z ##[endgroup]
+2027-01-02T19:24:27.1871922Z ##[group]Runner Image
+2027-01-02T19:24:27.1872765Z Image: ubuntu-26.04
+2027-01-02T19:24:27.1873352Z Version: 20261220.41.1
+2027-01-02T19:24:27.1874668Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261220.41/images/ubuntu/Ubuntu2604-Readme.md
+2027-01-02T19:24:27.1876259Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261220.41
+2027-01-02T19:24:27.1877289Z ##[endgroup]
+2027-01-02T19:24:27.1878394Z ##[group]GITHUB_TOKEN Permissions
+2027-01-02T19:24:27.1880282Z Contents: read
+2027-01-02T19:24:27.1880968Z Metadata: read
+2027-01-02T19:24:27.1881634Z ##[endgroup]
+2027-01-02T19:24:27.1883924Z Secret source: Actions
+2027-01-02T19:24:27.1885310Z Cache mode: write
+2027-01-02T19:24:27.1886107Z Prepare workflow directory
+2027-01-02T19:24:27.2249796Z Prepare all required actions
+2027-01-02T19:24:27.2356046Z Getting action download info
+2027-01-02T19:24:27.6433351Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2027-01-02T19:24:27.7476022Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2027-01-02T19:24:28.1400138Z Download action repository 'gradle/actions@v4' (SHA:ed408507eac070d1f99cc633dbcf757c94c7933a)
+2027-01-02T19:24:28.9770221Z Complete job name: case-06
+2027-01-02T19:24:29.0764157Z ##[group]Run actions/checkout@v4
+2027-01-02T19:24:29.0765625Z with:
+2027-01-02T19:24:29.0766525Z   persist-credentials: false
+2027-01-02T19:24:29.0767815Z   repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:29.0777371Z   token: ***
+2027-01-02T19:24:29.0778270Z   ssh-strict: true
+2027-01-02T19:24:29.0779172Z   ssh-user: git
+2027-01-02T19:24:29.0780046Z   clean: true
+2027-01-02T19:24:29.0781187Z   sparse-checkout-cone-mode: true
+2027-01-02T19:24:29.0782989Z   fetch-depth: 1
+2027-01-02T19:24:29.0784296Z   fetch-tags: false
+2027-01-02T19:24:29.0785717Z   show-progress: true
+2027-01-02T19:24:29.0787259Z   lfs: false
+2027-01-02T19:24:29.0788658Z   submodules: false
+2027-01-02T19:24:29.0790167Z   set-safe-directory: true
+2027-01-02T19:24:29.0791301Z   allow-unsafe-pr-checkout: false
+2027-01-02T19:24:29.0793204Z ##[endgroup]
+2027-01-02T19:24:29.1908207Z Syncing repository: omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:29.1913254Z ##[group]Getting Git version info
+2027-01-02T19:24:29.1916518Z Working directory is '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:24:29.1920865Z [command]/usr/bin/git version
+2027-01-02T19:24:29.1922879Z git version 2.56.1
+2027-01-02T19:24:29.1930190Z ##[endgroup]
+2027-01-02T19:24:29.1940210Z Temporarily overriding HOME='/home/runner/work/_temp/34c503da-283b-4524-bcf9-fafbd19b8d46' before making global git config changes
+2027-01-02T19:24:29.1946199Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:24:29.1951846Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:24:29.2020621Z Deleting the contents of '/home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection'
+2027-01-02T19:24:29.2025597Z ##[group]Initializing the repository
+2027-01-02T19:24:29.2032953Z [command]/usr/bin/git init /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:24:29.2154883Z hint: Using 'master' as the name for the initial branch. This default branch name
+2027-01-02T19:24:29.2158750Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2027-01-02T19:24:29.2162890Z hint: to use in all of your new repositories, which will suppress this warning,
+2027-01-02T19:24:29.2184228Z hint: call:
+2027-01-02T19:24:29.2186003Z hint:
+2027-01-02T19:24:29.2187972Z hint: 	git config --global init.defaultBranch <name>
+2027-01-02T19:24:29.2190705Z hint:
+2027-01-02T19:24:29.2193539Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2027-01-02T19:24:29.2196958Z hint: 'development'. The just-created branch can be renamed via this command:
+2027-01-02T19:24:29.2199866Z hint:
+2027-01-02T19:24:29.2201596Z hint: 	git branch -m <name>
+2027-01-02T19:24:29.2203818Z hint:
+2027-01-02T19:24:29.2206702Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2027-01-02T19:24:29.2211667Z Initialized empty Git repository in /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection/.git/
+2027-01-02T19:24:29.2218993Z [command]/usr/bin/git remote add origin https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:29.2262336Z ##[endgroup]
+2027-01-02T19:24:29.2265533Z ##[group]Disabling automatic garbage collection
+2027-01-02T19:24:29.2268088Z [command]/usr/bin/git config --local gc.auto 0
+2027-01-02T19:24:29.2324410Z ##[endgroup]
+2027-01-02T19:24:29.2326744Z ##[group]Setting up auth
+2027-01-02T19:24:29.2331518Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:24:29.2387168Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:24:29.3066161Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:24:29.3113585Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:24:29.3401126Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:24:29.3438832Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:24:29.3717377Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2027-01-02T19:24:29.3761663Z ##[endgroup]
+2027-01-02T19:24:29.3764204Z ##[group]Fetching the repository
+2027-01-02T19:24:29.3771946Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +47ad85808b5b08dc897ac8950c231d144a3f9915:refs/remotes/origin/next
+2027-01-02T19:24:29.6971903Z From https://github.com/omerfarukfildisi/mobilecicd-fault-injection
+2027-01-02T19:24:29.6974429Z  * [new ref]         47ad85808b5b08dc897ac8950c231d144a3f9915 -> origin/next
+2027-01-02T19:24:29.6979649Z ##[endgroup]
+2027-01-02T19:24:29.6981741Z ##[group]Determining the checkout info
+2027-01-02T19:24:29.6984333Z ##[endgroup]
+2027-01-02T19:24:29.6985711Z [command]/usr/bin/git sparse-checkout disable
+2027-01-02T19:24:29.7045100Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2027-01-02T19:24:29.7079604Z ##[group]Checking out the ref
+2027-01-02T19:24:29.7082094Z [command]/usr/bin/git checkout --progress --force -B next refs/remotes/origin/next
+2027-01-02T19:24:29.7186421Z Switched to a new branch 'next'
+2027-01-02T19:24:29.7193246Z branch 'next' set up to track 'origin/next'.
+2027-01-02T19:24:29.7200621Z ##[endgroup]
+2027-01-02T19:24:29.7245318Z [command]/usr/bin/git log -1 --format=%H
+2027-01-02T19:24:29.7270695Z 47ad85808b5b08dc897ac8950c231d144a3f9915
+2027-01-02T19:24:29.7280956Z ##[group]Removing auth
+2027-01-02T19:24:29.7284730Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:24:29.7329535Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:24:29.7608128Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:24:29.7635052Z http.https://github.com/.extraheader
+2027-01-02T19:24:29.7642498Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-02T19:24:29.7676308Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:24:29.7947790Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:24:29.7980559Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:24:29.8342355Z ##[endgroup]
+2027-01-02T19:24:29.8655471Z ##[group]Run actions/setup-java@v4
+2027-01-02T19:24:29.8656559Z with:
+2027-01-02T19:24:29.8657383Z   distribution: temurin
+2027-01-02T19:24:29.8658311Z   java-version: 17
+2027-01-02T19:24:29.8659185Z   java-package: jdk
+2027-01-02T19:24:29.8660070Z   check-latest: false
+2027-01-02T19:24:29.8660961Z   server-id: github
+2027-01-02T19:24:29.8661869Z   server-username: GITHUB_ACTOR
+2027-01-02T19:24:29.8663073Z   server-password: GITHUB_TOKEN
+2027-01-02T19:24:29.8664122Z   overwrite-settings: true
+2027-01-02T19:24:29.8665100Z   job-status: success
+2027-01-02T19:24:29.8673801Z   token: ***
+2027-01-02T19:24:29.8674654Z ##[endgroup]
+2027-01-02T19:24:30.0461117Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2027-01-02T19:24:30.0474413Z ##[group]Installed distributions
+2027-01-02T19:24:30.0601430Z Resolved Java 17.0.21+2 from tool-cache
+2027-01-02T19:24:30.0602923Z Setting Java 17.0.21+2 as the default
+2027-01-02T19:24:30.0613533Z (node:2441) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2027-01-02T19:24:30.0617223Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2027-01-02T19:24:30.0619593Z Creating toolchains.xml for JDK version 17 from temurin
+2027-01-02T19:24:30.0694233Z Writing to /home/runner/.m2/toolchains.xml
+2027-01-02T19:24:30.0695578Z 
+2027-01-02T19:24:30.0696109Z Java configuration:
+2027-01-02T19:24:30.0697102Z   Distribution: temurin
+2027-01-02T19:24:30.0698026Z   Version: 17.0.21+2
+2027-01-02T19:24:30.0699390Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:30.0700591Z 
+2027-01-02T19:24:30.0701754Z ##[endgroup]
+2027-01-02T19:24:30.0722854Z Creating settings.xml with server-id: github
+2027-01-02T19:24:30.0755139Z Writing to /home/runner/.m2/settings.xml
+2027-01-02T19:24:30.1400194Z ##[group]Run gradle/actions/setup-gradle@v4
+2027-01-02T19:24:30.1401380Z with:
+2027-01-02T19:24:30.1402197Z   gradle-version: 8.10.2
+2027-01-02T19:24:30.1403300Z   cache-disabled: false
+2027-01-02T19:24:30.1404229Z   cache-read-only: true
+2027-01-02T19:24:30.1405167Z   cache-write-only: false
+2027-01-02T19:24:30.1406178Z   cache-overwrite-existing: false
+2027-01-02T19:24:30.1407237Z   cache-cleanup: on-success
+2027-01-02T19:24:30.1408364Z   gradle-home-cache-includes: caches
 notifications
 
-2027-01-02T19:02:55.7195761Z   add-job-summary: always
-2027-01-02T19:02:55.7196182Z   add-job-summary-as-pr-comment: never
-2027-01-02T19:02:55.7196615Z   dependency-graph: disabled
-2027-01-02T19:02:55.7197043Z   dependency-graph-report-dir: dependency-graph-reports
-2027-01-02T19:02:55.7197542Z   dependency-graph-continue-on-failure: true
-2027-01-02T19:02:55.7197974Z   build-scan-publish: false
-2027-01-02T19:02:55.7198364Z   validate-wrappers: true
-2027-01-02T19:02:55.7199053Z   allow-snapshot-wrappers: false
-2027-01-02T19:02:55.7199473Z   gradle-home-cache-strict-match: false
-2027-01-02T19:02:55.7200108Z   workflow-job-context: {
+2027-01-02T19:24:30.1409612Z   add-job-summary: always
+2027-01-02T19:24:30.1410633Z   add-job-summary-as-pr-comment: never
+2027-01-02T19:24:30.1411755Z   dependency-graph: disabled
+2027-01-02T19:24:30.1413051Z   dependency-graph-report-dir: dependency-graph-reports
+2027-01-02T19:24:30.1414445Z   dependency-graph-continue-on-failure: true
+2027-01-02T19:24:30.1415632Z   build-scan-publish: false
+2027-01-02T19:24:30.1416619Z   validate-wrappers: true
+2027-01-02T19:24:30.1417884Z   allow-snapshot-wrappers: false
+2027-01-02T19:24:30.1418969Z   gradle-home-cache-strict-match: false
+2027-01-02T19:24:30.1420448Z   workflow-job-context: {
   "case": "case-06",
   "stage": "Play Store Check"
 }
-2027-01-02T19:02:55.7203973Z   github-token: ***
-2027-01-02T19:02:55.7204510Z env:
-2027-01-02T19:02:55.7205119Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:02:55.7206444Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:02:55.7207170Z ##[endgroup]
-2027-01-02T19:02:56.1446046Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
-2027-01-02T19:02:56.1454513Z ##[group]Restore Gradle state from cache
-2027-01-02T19:02:56.2541596Z Gradle User Home cache not found. Will initialize empty.
-2027-01-02T19:02:56.2542789Z ##[endgroup]
-2027-01-02T19:02:56.2619172Z ##[group]All Gradle Wrapper jars are valid
-2027-01-02T19:02:56.2620246Z 
-2027-01-02T19:02:56.2620746Z ##[endgroup]
-2027-01-02T19:02:56.3241976Z ##[group]Provision Gradle 8.10.2
-2027-01-02T19:02:59.6506899Z Gradle distribution 8.10.2 not found in cache. Will download.
-2027-01-02T19:03:00.2267756Z Downloaded https://services.gradle.org/distributions/gradle-8.10.2-bin.zip to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip (size 136715430)
-2027-01-02T19:03:00.2287219Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
-2027-01-02T19:03:01.3009003Z Extracted Gradle 8.10.2 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2
-2027-01-02T19:03:01.3010263Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2/bin/gradle
-2027-01-02T19:03:01.3011946Z ##[endgroup]
-2027-01-02T19:03:01.3921878Z ##[group]Run bash scripts/setup.sh "case-06"
-2027-01-02T19:03:01.3922334Z [36;1mbash scripts/setup.sh "case-06"[0m
-2027-01-02T19:03:01.4346971Z shell: /usr/bin/bash -e {0}
-2027-01-02T19:03:01.4347363Z env:
-2027-01-02T19:03:01.4347716Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:01.4348192Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:01.4348591Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
-2027-01-02T19:03:01.4348897Z   GRADLE_USER_HOME: /home/runner/.gradle
-2027-01-02T19:03:01.4349212Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
-2027-01-02T19:03:01.4349539Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
-2027-01-02T19:03:01.4349960Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
-2027-01-02T19:03:01.4350416Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
-2027-01-02T19:03:01.4350734Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
-2027-01-02T19:03:01.4351079Z ##[endgroup]
-2027-01-02T19:03:22.8876631Z ##[group]Run bash "$RUNNER_TEMP/step.sh" 2>&1
-2027-01-02T19:03:22.8877033Z [36;1mbash "$RUNNER_TEMP/step.sh" 2>&1[0m
-2027-01-02T19:03:22.8903935Z shell: /usr/bin/bash -e {0}
-2027-01-02T19:03:22.8904284Z env:
-2027-01-02T19:03:22.8904649Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:22.8905210Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
-2027-01-02T19:03:22.8905678Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
-2027-01-02T19:03:22.8906062Z   GRADLE_USER_HOME: /home/runner/.gradle
-2027-01-02T19:03:22.8906342Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
-2027-01-02T19:03:22.8906674Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
-2027-01-02T19:03:22.8907133Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
-2027-01-02T19:03:22.8907597Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
-2027-01-02T19:03:22.8907919Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
-2027-01-02T19:03:22.8908234Z ##[endgroup]
-2027-01-02T19:03:23.8859318Z [19:03:23]: [33mGet started using a Gemfile for fastlane https://docs.fastlane.tools/getting-started/ios/setup/#use-a-gemfile[0m
-2027-01-02T19:03:23.8860605Z [19:03:23]: fastlane 2.243.1 (Ruby 3.3.8, gem)
-2027-01-02T19:03:23.8861635Z [19:03:23]: [33mWARNING: Support for your Ruby version (3.3.8) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
-2027-01-02T19:03:24.4027062Z [19:03:24]: Sending anonymous analytics information
-2027-01-02T19:03:24.4027882Z [19:03:24]: Learn more at https://docs.fastlane.tools/#metrics
-2027-01-02T19:03:24.4028468Z [19:03:24]: No personal or sensitive data is sent.
-2027-01-02T19:03:24.4029117Z [19:03:24]: You can disable this by adding `opt_out_usage` at the top of your Fastfile
-2027-01-02T19:03:24.4077776Z [19:03:24]: [32m----------------------------------[0m
-2027-01-02T19:03:24.4078578Z [19:03:24]: [32m--- Step: upload_to_play_store ---[0m
-2027-01-02T19:03:24.4079303Z [19:03:24]: [32m----------------------------------[0m
-2027-01-02T19:03:24.4079761Z 
-2027-01-02T19:03:24.4096550Z +----------------------------------------------------------------------------------------+
-2027-01-02T19:03:24.4097604Z |                               [32mSummary for supply 2.243.1[0m                               |
-2027-01-02T19:03:24.4098332Z +------------------------------------+---------------------------------------------------+
-2027-01-02T19:03:24.4099080Z | package_name                       | com.example.fi.app                                |
-2027-01-02T19:03:24.4099780Z | track                              | internal                                          |
-2027-01-02T19:03:24.4100446Z | aab                                | /home/runner/work/_temp/app-release.aab           |
-2027-01-02T19:03:24.4101171Z | validate_only                      | true                                              |
-2027-01-02T19:03:24.4101923Z | json_key                           | /home/runner/work/_temp/play-service-account.json |
-2027-01-02T19:03:24.4102822Z | release_status                     | completed                                         |
-2027-01-02T19:03:24.4103624Z | skip_upload_apk                    | false                                             |
-2027-01-02T19:03:24.4104437Z | skip_upload_aab                    | false                                             |
-2027-01-02T19:03:24.4105354Z | skip_upload_metadata               | false                                             |
-2027-01-02T19:03:24.4106157Z | skip_upload_changelogs             | false                                             |
-2027-01-02T19:03:24.4106950Z | skip_upload_images                 | false                                             |
-2027-01-02T19:03:24.4107679Z | skip_upload_screenshots            | false                                             |
-2027-01-02T19:03:24.4108409Z | sync_image_upload                  | false                                             |
-2027-01-02T19:03:24.4109540Z | track_promote_release_status       | completed                                         |
-2027-01-02T19:03:24.4110323Z | track_promote_force                | false                                             |
-2027-01-02T19:03:24.4111058Z | check_superseded_tracks            | false                                             |
-2027-01-02T19:03:24.4111763Z | timeout                            | 300                                               |
-2027-01-02T19:03:24.4112467Z | deactivate_on_promote              | true                                              |
-2027-01-02T19:03:24.4113434Z | changes_not_sent_for_review        | false                                             |
-2027-01-02T19:03:24.4114178Z | rescue_changes_not_sent_for_review | true                                              |
-2027-01-02T19:03:24.4114998Z | ack_bundle_installation_warning    | false                                             |
-2027-01-02T19:03:24.4115788Z +------------------------------------+---------------------------------------------------+
-2027-01-02T19:03:24.4116250Z 
-2027-01-02T19:03:24.4827784Z 
-2027-01-02T19:03:24.4828628Z Looking for related GitHub issues on fastlane/fastlane...
-2027-01-02T19:03:24.4829514Z 
-2027-01-02T19:03:24.8246611Z ➡️  [33mFastlane supply failed[0m
-2027-01-02T19:03:24.8247238Z     https://github.com/fastlane/fastlane/issues/20791 [[32mclosed[0m] 5 💬
-2027-01-02T19:03:24.8248994Z     12 Jul 2026
-2027-01-02T19:03:24.8249187Z 
-2027-01-02T19:03:24.8728409Z [19:03:24]: [33mWARNING: Support for your Ruby version (3.3.8) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
-2027-01-02T19:03:24.8730316Z /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:130:in `rescue in retry_with_error': [31m[!] Authorization failed.  Server message: (Google::Auth::AuthorizationError)
-2027-01-02T19:03:24.8731233Z {"error":"invalid_grant","error_description":"Invalid grant: account not found"}[0m
-2027-01-02T19:03:24.8731828Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:125:in `retry_with_error'
-2027-01-02T19:03:24.8732458Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:78:in `fetch_access_token!'
-2027-01-02T19:03:24.8733319Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:201:in `fetch_access_token!'
-2027-01-02T19:03:24.8733930Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/base_client.rb:33:in `apply!'
-2027-01-02T19:03:24.8734488Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:228:in `apply!'
-2027-01-02T19:03:24.8735050Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:85:in `initialize'
-2027-01-02T19:03:24.8735604Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `new'
-2027-01-02T19:03:24.8736165Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `make_from_config'
-2027-01-02T19:03:24.8736769Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:578:in `client'
-2027-01-02T19:03:24.8737333Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:11:in `perform_upload'
-2027-01-02T19:03:24.8737954Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/upload_to_play_store.rb:33:in `run'
-2027-01-02T19:03:24.8738655Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:265:in `block (2 levels) in execute_action'
-2027-01-02T19:03:24.8739410Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/actions_helper.rb:69:in `execute_action'
-2027-01-02T19:03:24.8740118Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:257:in `block in execute_action'
-2027-01-02T19:03:24.8740775Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `chdir'
-2027-01-02T19:03:24.8741373Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `execute_action'
-2027-01-02T19:03:24.8742363Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:42:in `run'
-2027-01-02T19:03:24.8743080Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:22:in `execute'
-2027-01-02T19:03:24.8743737Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:232:in `block (2 levels) in run'
-2027-01-02T19:03:24.8744363Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:204:in `call'
-2027-01-02T19:03:24.8744851Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:176:in `run'
-2027-01-02T19:03:24.8745383Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/runner.rb:424:in `run_active_command'
-2027-01-02T19:03:24.8746084Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane_core/lib/fastlane_core/ui/fastlane_runner.rb:129:in `run!'
-2027-01-02T19:03:24.8746680Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/delegates.rb:25:in `run!'
-2027-01-02T19:03:24.8747250Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:372:in `run'
-2027-01-02T19:03:24.8747867Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:43:in `start'
-2027-01-02T19:03:24.8748589Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/cli_tools_distributor.rb:144:in `take_off'
-2027-01-02T19:03:24.8749150Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/bin/fastlane:25:in `<top (required)>'
-2027-01-02T19:03:24.8749534Z 	from /usr/local/bin/fastlane:25:in `load'
-2027-01-02T19:03:24.8749821Z 	from /usr/local/bin/fastlane:25:in `<main>'
-2027-01-02T19:03:24.8750503Z /var/lib/gems/3.3.0/gems/signet-0.22.6/lib/signet/oauth_2/client.rb:1108:in `fetch_access_token': Authorization failed.  Server message: (Signet::AuthorizationError)
-2027-01-02T19:03:24.8751231Z {"error":"invalid_grant","error_description":"Invalid grant: account not found"}
-2027-01-02T19:03:24.8751790Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:192:in `fetch_access_token'
-2027-01-02T19:03:24.8752388Z 	from /var/lib/gems/3.3.0/gems/signet-0.22.6/lib/signet/oauth_2/client.rb:1123:in `fetch_access_token!'
-2027-01-02T19:03:24.8753126Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:79:in `block in fetch_access_token!'
-2027-01-02T19:03:24.8753718Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:126:in `retry_with_error'
-2027-01-02T19:03:24.8754286Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:78:in `fetch_access_token!'
-2027-01-02T19:03:24.8754886Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:201:in `fetch_access_token!'
-2027-01-02T19:03:24.8755464Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/base_client.rb:33:in `apply!'
-2027-01-02T19:03:24.8756008Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:228:in `apply!'
-2027-01-02T19:03:24.8756573Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:85:in `initialize'
-2027-01-02T19:03:24.8757091Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `new'
-2027-01-02T19:03:24.8757634Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `make_from_config'
-2027-01-02T19:03:24.8758191Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:578:in `client'
-2027-01-02T19:03:24.8758729Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:11:in `perform_upload'
-2027-01-02T19:03:24.8759353Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/upload_to_play_store.rb:33:in `run'
-2027-01-02T19:03:24.8760047Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:265:in `block (2 levels) in execute_action'
-2027-01-02T19:03:24.8760745Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/actions_helper.rb:69:in `execute_action'
-2027-01-02T19:03:24.8761469Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:257:in `block in execute_action'
-2027-01-02T19:03:24.8762058Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `chdir'
-2027-01-02T19:03:24.8762623Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `execute_action'
-2027-01-02T19:03:24.8763313Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:42:in `run'
-2027-01-02T19:03:24.8763846Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:22:in `execute'
-2027-01-02T19:03:24.8764493Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:232:in `block (2 levels) in run'
-2027-01-02T19:03:24.8765102Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:204:in `call'
-2027-01-02T19:03:24.8765583Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:176:in `run'
-2027-01-02T19:03:24.8766111Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/runner.rb:424:in `run_active_command'
-2027-01-02T19:03:24.8766731Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane_core/lib/fastlane_core/ui/fastlane_runner.rb:129:in `run!'
-2027-01-02T19:03:24.8767382Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/delegates.rb:25:in `run!'
-2027-01-02T19:03:24.8767952Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:372:in `run'
-2027-01-02T19:03:24.8768557Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:43:in `start'
-2027-01-02T19:03:24.8769205Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/cli_tools_distributor.rb:144:in `take_off'
-2027-01-02T19:03:24.8769929Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/bin/fastlane:25:in `<top (required)>'
-2027-01-02T19:03:24.8770385Z 	from /usr/local/bin/fastlane:25:in `load'
-2027-01-02T19:03:24.8770701Z 	from /usr/local/bin/fastlane:25:in `<main>'
-2027-01-02T19:03:24.8884786Z ##[error]Process completed with exit code 1.
-2027-01-02T19:03:24.9064965Z Post job cleanup.
-2027-01-02T19:03:25.1515447Z In post-action step
-2027-01-02T19:03:25.1521821Z Cache is read-only: will not save state for use in subsequent builds.
-2027-01-02T19:03:25.1527509Z Generating Job Summary
-2027-01-02T19:03:25.1543006Z Completed post-action step
-2027-01-02T19:03:25.1721267Z Post job cleanup.
-2027-01-02T19:03:25.3126419Z (node:3468) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-2027-01-02T19:03:25.3127296Z (Use `node --trace-deprecation ...` to show where the warning was created)
-2027-01-02T19:03:25.3272379Z Post job cleanup.
-2027-01-02T19:03:25.4237360Z [command]/usr/bin/git version
-2027-01-02T19:03:25.4299151Z git version 2.56.1
-2027-01-02T19:03:25.4347908Z Temporarily overriding HOME='/home/runner/work/_temp/dd894157-b7dc-4cf5-b0c6-77608f0be8da' before making global git config changes
-2027-01-02T19:03:25.4349169Z Adding repository directory to the temporary git global config as a safe directory
-2027-01-02T19:03:25.4356495Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
-2027-01-02T19:03:25.4411493Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-2027-01-02T19:03:25.4467168Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-2027-01-02T19:03:25.4784943Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-2027-01-02T19:03:25.4819965Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-2027-01-02T19:03:25.5170986Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2027-01-02T19:03:25.5204466Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2027-01-02T19:03:25.5656473Z Cleaning up orphan processes
-2027-01-02T19:03:25.5974054Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, gradle/actions/setup-gradle@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+2027-01-02T19:24:30.1429717Z   github-token: ***
+2027-01-02T19:24:30.1430573Z env:
+2027-01-02T19:24:30.1431700Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:30.1433639Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:30.1435107Z ##[endgroup]
+2027-01-02T19:24:31.8249155Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
+2027-01-02T19:24:31.8252532Z ##[group]Restore Gradle state from cache
+2027-01-02T19:24:32.0738339Z Gradle User Home cache not found. Will initialize empty.
+2027-01-02T19:24:32.0739561Z ##[endgroup]
+2027-01-02T19:24:32.0845665Z ##[group]All Gradle Wrapper jars are valid
+2027-01-02T19:24:32.0847495Z 
+2027-01-02T19:24:32.0848208Z ##[endgroup]
+2027-01-02T19:24:32.1230752Z ##[group]Provision Gradle 8.10.2
+2027-01-02T19:24:36.8329638Z Gradle distribution 8.10.2 not found in cache. Will download.
+2027-01-02T19:24:37.6277608Z Downloaded https://services.gradle.org/distributions/gradle-8.10.2-bin.zip to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip (size 136715430)
+2027-01-02T19:24:37.6303171Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
+2027-01-02T19:24:38.6035592Z Extracted Gradle 8.10.2 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2
+2027-01-02T19:24:38.6036912Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2/bin/gradle
+2027-01-02T19:24:38.6037819Z ##[endgroup]
+2027-01-02T19:24:38.6283866Z ##[group]Run bash scripts/setup.sh "case-06"
+2027-01-02T19:24:38.6284309Z [36;1mbash scripts/setup.sh "case-06"[0m
+2027-01-02T19:24:38.6357127Z shell: /usr/bin/bash -e {0}
+2027-01-02T19:24:38.6357464Z env:
+2027-01-02T19:24:38.6357788Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:38.6358322Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:24:38.6358760Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2027-01-02T19:24:38.6359071Z   GRADLE_USER_HOME: /home/runner/.gradle
+2027-01-02T19:24:38.6359362Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2027-01-02T19:24:38.6359672Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+2027-01-02T19:24:38.6360123Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2027-01-02T19:24:38.6360604Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2027-01-02T19:24:38.6360937Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2027-01-02T19:24:38.6361259Z ##[endgroup]
+2027-01-02T19:25:02.3635150Z ##[group]Run bash "$RUNNER_TEMP/step.sh" 2>&1
+2027-01-02T19:25:02.3635570Z [36;1mbash "$RUNNER_TEMP/step.sh" 2>&1[0m
+2027-01-02T19:25:02.3677868Z shell: /usr/bin/bash -e {0}
+2027-01-02T19:25:02.3678180Z env:
+2027-01-02T19:25:02.3678503Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:25:02.3679028Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2027-01-02T19:25:02.3679454Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2027-01-02T19:25:02.3679760Z   GRADLE_USER_HOME: /home/runner/.gradle
+2027-01-02T19:25:02.3680048Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2027-01-02T19:25:02.3680346Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+2027-01-02T19:25:02.3680781Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2027-01-02T19:25:02.3681255Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2027-01-02T19:25:02.3681576Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2027-01-02T19:25:02.3681889Z ##[endgroup]
+2027-01-02T19:25:03.7328510Z [19:25:03]: [33mGet started using a Gemfile for fastlane https://docs.fastlane.tools/getting-started/ios/setup/#use-a-gemfile[0m
+2027-01-02T19:25:03.7330007Z [19:25:03]: fastlane 2.243.1 (Ruby 3.3.8, gem)
+2027-01-02T19:25:03.7355364Z [19:25:03]: [33mWARNING: Support for your Ruby version (3.3.8) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
+2027-01-02T19:25:04.3351115Z [19:25:04]: Sending anonymous analytics information
+2027-01-02T19:25:04.3351889Z [19:25:04]: Learn more at https://docs.fastlane.tools/#metrics
+2027-01-02T19:25:04.3352801Z [19:25:04]: No personal or sensitive data is sent.
+2027-01-02T19:25:04.3354961Z [19:25:04]: You can disable this by adding `opt_out_usage` at the top of your Fastfile
+2027-01-02T19:25:04.3412442Z [19:25:04]: [32m----------------------------------[0m
+2027-01-02T19:25:04.3413671Z [19:25:04]: [32m--- Step: upload_to_play_store ---[0m
+2027-01-02T19:25:04.3414630Z [19:25:04]: [32m----------------------------------[0m
+2027-01-02T19:25:04.3415365Z 
+2027-01-02T19:25:04.3431066Z +----------------------------------------------------------------------------------------+
+2027-01-02T19:25:04.3432310Z |                               [32mSummary for supply 2.243.1[0m                               |
+2027-01-02T19:25:04.3433509Z +------------------------------------+---------------------------------------------------+
+2027-01-02T19:25:04.3434493Z | package_name                       | com.example.fi.app                                |
+2027-01-02T19:25:04.3435427Z | track                              | internal                                          |
+2027-01-02T19:25:04.3436337Z | aab                                | /home/runner/work/_temp/app-release.aab           |
+2027-01-02T19:25:04.3437229Z | validate_only                      | true                                              |
+2027-01-02T19:25:04.3438135Z | json_key                           | /home/runner/work/_temp/play-service-account.json |
+2027-01-02T19:25:04.3439088Z | release_status                     | completed                                         |
+2027-01-02T19:25:04.3439951Z | skip_upload_apk                    | false                                             |
+2027-01-02T19:25:04.3440833Z | skip_upload_aab                    | false                                             |
+2027-01-02T19:25:04.3441719Z | skip_upload_metadata               | false                                             |
+2027-01-02T19:25:04.3442825Z | skip_upload_changelogs             | false                                             |
+2027-01-02T19:25:04.3443753Z | skip_upload_images                 | false                                             |
+2027-01-02T19:25:04.3444657Z | skip_upload_screenshots            | false                                             |
+2027-01-02T19:25:04.3445516Z | sync_image_upload                  | false                                             |
+2027-01-02T19:25:04.3446804Z | track_promote_release_status       | completed                                         |
+2027-01-02T19:25:04.3447800Z | track_promote_force                | false                                             |
+2027-01-02T19:25:04.3448728Z | check_superseded_tracks            | false                                             |
+2027-01-02T19:25:04.3449597Z | timeout                            | 300                                               |
+2027-01-02T19:25:04.3450439Z | deactivate_on_promote              | true                                              |
+2027-01-02T19:25:04.3451380Z | changes_not_sent_for_review        | false                                             |
+2027-01-02T19:25:04.3452364Z | rescue_changes_not_sent_for_review | true                                              |
+2027-01-02T19:25:04.3453709Z | ack_bundle_installation_warning    | false                                             |
+2027-01-02T19:25:04.3454617Z +------------------------------------+---------------------------------------------------+
+2027-01-02T19:25:04.3455168Z 
+2027-01-02T19:25:04.4692970Z 
+2027-01-02T19:25:04.4693618Z Looking for related GitHub issues on fastlane/fastlane...
+2027-01-02T19:25:04.4694108Z 
+2027-01-02T19:25:04.9119847Z ➡️  [33mFastlane supply failed[0m
+2027-01-02T19:25:04.9120636Z     https://github.com/fastlane/fastlane/issues/20791 [[32mclosed[0m] 5 💬
+2027-01-02T19:25:04.9122407Z     12 Jul 2026
+2027-01-02T19:25:04.9122820Z 
+2027-01-02T19:25:04.9796137Z [19:25:04]: [33mWARNING: Support for your Ruby version (3.3.8) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
+2027-01-02T19:25:04.9798777Z /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:130:in `rescue in retry_with_error': [31m[!] Authorization failed.  Server message: (Google::Auth::AuthorizationError)
+2027-01-02T19:25:04.9800488Z {"error":"invalid_grant","error_description":"Invalid grant: account not found"}[0m
+2027-01-02T19:25:04.9801294Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:125:in `retry_with_error'
+2027-01-02T19:25:04.9802102Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:78:in `fetch_access_token!'
+2027-01-02T19:25:04.9803188Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:201:in `fetch_access_token!'
+2027-01-02T19:25:04.9803889Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/base_client.rb:33:in `apply!'
+2027-01-02T19:25:04.9804541Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:228:in `apply!'
+2027-01-02T19:25:04.9805187Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:85:in `initialize'
+2027-01-02T19:25:04.9805796Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `new'
+2027-01-02T19:25:04.9806422Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `make_from_config'
+2027-01-02T19:25:04.9807075Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:578:in `client'
+2027-01-02T19:25:04.9807723Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:11:in `perform_upload'
+2027-01-02T19:25:04.9808447Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/upload_to_play_store.rb:33:in `run'
+2027-01-02T19:25:04.9809268Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:265:in `block (2 levels) in execute_action'
+2027-01-02T19:25:04.9810082Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/actions_helper.rb:69:in `execute_action'
+2027-01-02T19:25:04.9810860Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:257:in `block in execute_action'
+2027-01-02T19:25:04.9811540Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `chdir'
+2027-01-02T19:25:04.9812191Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `execute_action'
+2027-01-02T19:25:04.9813388Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:42:in `run'
+2027-01-02T19:25:04.9814047Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:22:in `execute'
+2027-01-02T19:25:04.9814768Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:232:in `block (2 levels) in run'
+2027-01-02T19:25:04.9815557Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:204:in `call'
+2027-01-02T19:25:04.9816093Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:176:in `run'
+2027-01-02T19:25:04.9816651Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/runner.rb:424:in `run_active_command'
+2027-01-02T19:25:04.9817315Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane_core/lib/fastlane_core/ui/fastlane_runner.rb:129:in `run!'
+2027-01-02T19:25:04.9817939Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/delegates.rb:25:in `run!'
+2027-01-02T19:25:04.9818537Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:372:in `run'
+2027-01-02T19:25:04.9819192Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:43:in `start'
+2027-01-02T19:25:04.9820037Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/cli_tools_distributor.rb:144:in `take_off'
+2027-01-02T19:25:04.9820662Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/bin/fastlane:25:in `<top (required)>'
+2027-01-02T19:25:04.9821106Z 	from /usr/local/bin/fastlane:25:in `load'
+2027-01-02T19:25:04.9821415Z 	from /usr/local/bin/fastlane:25:in `<main>'
+2027-01-02T19:25:04.9822141Z /var/lib/gems/3.3.0/gems/signet-0.22.6/lib/signet/oauth_2/client.rb:1108:in `fetch_access_token': Authorization failed.  Server message: (Signet::AuthorizationError)
+2027-01-02T19:25:04.9823183Z {"error":"invalid_grant","error_description":"Invalid grant: account not found"}
+2027-01-02T19:25:04.9823810Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:192:in `fetch_access_token'
+2027-01-02T19:25:04.9824481Z 	from /var/lib/gems/3.3.0/gems/signet-0.22.6/lib/signet/oauth_2/client.rb:1123:in `fetch_access_token!'
+2027-01-02T19:25:04.9825157Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:79:in `block in fetch_access_token!'
+2027-01-02T19:25:04.9825810Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:126:in `retry_with_error'
+2027-01-02T19:25:04.9826431Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/signet.rb:78:in `fetch_access_token!'
+2027-01-02T19:25:04.9827086Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:201:in `fetch_access_token!'
+2027-01-02T19:25:04.9827722Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/base_client.rb:33:in `apply!'
+2027-01-02T19:25:04.9828329Z 	from /var/lib/gems/3.3.0/gems/googleauth-1.18.0/lib/googleauth/service_account.rb:228:in `apply!'
+2027-01-02T19:25:04.9829045Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:85:in `initialize'
+2027-01-02T19:25:04.9829612Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `new'
+2027-01-02T19:25:04.9830201Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/client.rb:21:in `make_from_config'
+2027-01-02T19:25:04.9830803Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:578:in `client'
+2027-01-02T19:25:04.9831407Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/supply/lib/supply/uploader.rb:11:in `perform_upload'
+2027-01-02T19:25:04.9832078Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/upload_to_play_store.rb:33:in `run'
+2027-01-02T19:25:04.9833049Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:265:in `block (2 levels) in execute_action'
+2027-01-02T19:25:04.9833843Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/actions/actions_helper.rb:69:in `execute_action'
+2027-01-02T19:25:04.9834713Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:257:in `block in execute_action'
+2027-01-02T19:25:04.9835364Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `chdir'
+2027-01-02T19:25:04.9835976Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/runner.rb:231:in `execute_action'
+2027-01-02T19:25:04.9836573Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:42:in `run'
+2027-01-02T19:25:04.9837158Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/one_off.rb:22:in `execute'
+2027-01-02T19:25:04.9837841Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:232:in `block (2 levels) in run'
+2027-01-02T19:25:04.9838495Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:204:in `call'
+2027-01-02T19:25:04.9839018Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/command.rb:176:in `run'
+2027-01-02T19:25:04.9839581Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/runner.rb:424:in `run_active_command'
+2027-01-02T19:25:04.9840242Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane_core/lib/fastlane_core/ui/fastlane_runner.rb:129:in `run!'
+2027-01-02T19:25:04.9840992Z 	from /var/lib/gems/3.3.0/gems/commander-6.0.0/lib/commander/delegates.rb:25:in `run!'
+2027-01-02T19:25:04.9841672Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:372:in `run'
+2027-01-02T19:25:04.9842365Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/commands_generator.rb:43:in `start'
+2027-01-02T19:25:04.9843337Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/fastlane/lib/fastlane/cli_tools_distributor.rb:144:in `take_off'
+2027-01-02T19:25:04.9843955Z 	from /var/lib/gems/3.3.0/gems/fastlane-2.243.1/bin/fastlane:25:in `<top (required)>'
+2027-01-02T19:25:04.9844372Z 	from /usr/local/bin/fastlane:25:in `load'
+2027-01-02T19:25:04.9844684Z 	from /usr/local/bin/fastlane:25:in `<main>'
+2027-01-02T19:25:04.9985617Z ##[error]Process completed with exit code 1.
+2027-01-02T19:25:05.0176124Z Post job cleanup.
+2027-01-02T19:25:05.2638089Z In post-action step
+2027-01-02T19:25:05.2647351Z Cache is read-only: will not save state for use in subsequent builds.
+2027-01-02T19:25:05.2652726Z Generating Job Summary
+2027-01-02T19:25:05.2670008Z Completed post-action step
+2027-01-02T19:25:05.2866904Z Post job cleanup.
+2027-01-02T19:25:05.4397297Z (node:3492) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2027-01-02T19:25:05.4398908Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2027-01-02T19:25:05.4622371Z Post job cleanup.
+2027-01-02T19:25:05.5603761Z [command]/usr/bin/git version
+2027-01-02T19:25:05.5645147Z git version 2.56.1
+2027-01-02T19:25:05.5691554Z Temporarily overriding HOME='/home/runner/work/_temp/fdb87766-fb98-4465-ae28-cef79bf74285' before making global git config changes
+2027-01-02T19:25:05.5693405Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-02T19:25:05.5698257Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mobilecicd-fault-injection/mobilecicd-fault-injection
+2027-01-02T19:25:05.5744456Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-02T19:25:05.5783704Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-02T19:25:05.6153385Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-02T19:25:05.6209121Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-02T19:25:05.6573410Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-02T19:25:05.6616597Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-02T19:25:05.7069766Z Cleaning up orphan processes
+2027-01-02T19:25:05.7446547Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, gradle/actions/setup-gradle@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
